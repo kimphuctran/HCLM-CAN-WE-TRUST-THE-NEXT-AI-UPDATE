@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HCLM · Learning Mechanics Lab</title><style>:root{color-scheme:light;--ink:#152638;--muted:#52697d;--line:#dce5eb;--bg:#f4f7f9;--green:#007e72;--blue:#497bc5;--gold:#bd7a1b;--pink:#c74864}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}header{height:74px;padding:0 max(calc((100vw - 1300px)/2),5%);background:#102b3c;color:white;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:12px}.brand strong{font-size:21px;letter-spacing:1px}.brand small{display:block;color:#9eb4c2;font-size:12px}.mark{width:42px;height:42px;border:1px solid #5ecdbb;border-radius:12px;color:#7ce6ce;display:grid;place-items:center;font-size:26px;font-weight:800}nav{display:flex;gap:24px}nav a{font-size:14px;color:#d9e7ee;text-decoration:none}a{color:var(--green)}main{max-width:1360px;margin:auto;padding:0 40px}.hero{padding:60px 0 42px;display:grid;grid-template-columns:1.15fr 1fr;gap:48px;align-items:center}.eyebrow{font-size:11px;letter-spacing:1.8px;font-weight:800;color:var(--green);margin:0 0 10px}.hero h1{font-size:clamp(36px,4.2vw,58px);letter-spacing:-2.7px;line-height:1.08;margin:0 0 20px;font-weight:790}.lead{font-size:18px;color:var(--muted);max-width:600px}.author{color:var(--muted);font-size:13px;margin:20px 0 0}.heroactions{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}.primary,button.primary{background:var(--green);color:white;border-color:var(--green);padding:11px 17px;border-radius:8px;font-weight:700;text-decoration:none;border:1px solid var(--green)}.secondary{background:white;border:1px solid var(--line);border-radius:8px;padding:10px 17px;text-decoration:none;font-weight:650}.heroformula{background:#122d3c;color:#eef6fa;border-radius:18px;padding:24px 28px;box-shadow:0 16px 38px #12324414}.formula-head{display:flex;justify-content:space-between;gap:10px;font-size:10px;letter-spacing:1px;color:#b1c8d7}.live{color:#7ce6ce;letter-spacing:0}.eq{font-size:clamp(22px,2.4vw,36px);padding:22px 0;border-bottom:1px solid #37505e;font-weight:650;letter-spacing:-1px}.eq b{color:#7ce6ce}.term{display:flex;align-items:center;gap:9px;padding:12px 0;border-bottom:1px solid #37505e;font-size:12px}.term code{margin-left:auto;color:#d5ecf2;font:12px monospace;text-align:right}.dot{width:9px;height:9px;border-radius:50%;flex:none}.task,.blue{background:var(--blue)}.fixed,.gold{background:var(--gold)}.risk,.pink{background:var(--pink)}.hclm,.green{background:var(--green)}.subtle{font-size:11px;color:#a8beca;margin:16px 0 0}section{scroll-margin:20px}.sectionhead{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin:24px 0 18px}.sectionhead p:not(.eyebrow){font-size:13px;color:var(--muted);margin:0}h2{font-size:29px;letter-spacing:-.8px;margin:0}h3{margin:0;font-size:16px}h4{margin:0;font-size:13px;color:var(--muted)}.workflow{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 22px 22px}.specbox{border:1px solid #75c4ba;background:#e8f6f3;padding:10px 16px;border-radius:8px;text-align:center}.specbox strong,.flowrow strong,.outcomes strong{display:block;font-size:14px}.specbox span,.flowrow span,.outcomes span{font-size:12px;color:#50697a}.down{text-align:center;color:var(--green);font-size:21px}.flowrow{display:flex;align-items:center;gap:10px}.flowrow>div{flex:1;background:#f2f6f9;border:1px solid #dfe6ec;border-radius:8px;padding:14px;min-height:84px}.flowrow i{font-style:normal;color:var(--green);font-size:20px}.outcomes{display:flex;gap:12px;margin-top:12px}.outcomes div{flex:1;border-radius:8px;padding:10px 14px}.yes{background:#e5f5f0;color:#006d5c}.no{background:#fff1e0;color:#8f571d}.lab{display:grid;grid-template-columns:260px minmax(0,1fr);gap:18px}.panel{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px}.controls{height:fit-content;position:sticky;top:15px;display:flex;flex-direction:column;gap:17px}.controls label{font-size:13px;font-weight:650;display:block}.controls output{float:right;color:var(--green);font-variant-numeric:tabular-nums}.controls input[type=range]{width:100%;margin:12px 0 0;accent-color:var(--green)}select{display:block;width:100%;margin-top:7px;padding:9px;border:1px solid var(--line);border-radius:7px;background:white;font:inherit}.auth{display:flex;gap:8px;align-items:center;margin-top:7px;font-weight:400}.auth input{accent-color:var(--green)}button{cursor:pointer;background:white;border:1px solid var(--line);border-radius:7px;font:inherit;font-weight:650;color:var(--ink);padding:9px 10px}button:hover{border-color:var(--green)}.presets{display:flex;flex-wrap:wrap;gap:5px}.presets button{font-size:11px;padding:6px 8px}.presets .selected{background:#e5f5f0;border-color:#94cfc5;color:var(--green)}.full{width:100%}.two{display:flex;gap:8px}.two button{flex:1}.hint{font-size:11px;color:var(--muted);margin:0}.workspace{display:flex;flex-direction:column;gap:13px}.status{border:1px solid #89cdbf;background:#e5f6ef;color:#006c5e;padding:11px 16px;border-radius:9px;font-weight:650;font-size:13px}.status.warn{border-color:#e8c99a;background:#fff3e1;color:#8c5317}.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.metrics div{background:white;border:1px solid var(--line);border-radius:10px;padding:12px}.metrics span,.metrics small{display:block;color:var(--muted);font-size:11px}.metrics strong{font-size:25px;letter-spacing:-.7px;font-variant-numeric:tabular-nums}.panelhead{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px}.panelhead p{font-size:11px;color:var(--muted);margin:3px 0 0}.statuspill{background:#e4f6ed;color:#006d5e;border-radius:20px;padding:5px 10px;font-size:11px;font-weight:700}.statuspill.warn{background:#fff1df;color:#905818}canvas{width:100%;display:block;height:auto}.geometry canvas{max-height:325px}.legend{display:flex;gap:12px;flex-wrap:wrap;font-size:11px;color:var(--muted);align-items:center}.legend span{display:flex;align-items:center;gap:5px}.swatch{display:inline-block;width:10px;height:10px;border-radius:2px}.charts{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.auditrow{display:grid;grid-template-columns:1fr auto;gap:12px;border-top:1px solid var(--line);padding:9px 0;font-size:13px}.auditrow small{color:var(--muted)}.pass{color:var(--green);font-weight:700}.fail{color:#a95915;font-weight:700}.research{display:grid;grid-template-columns:1fr 1fr;gap:35px;margin:42px 0}.research p{color:var(--muted)}footer{border-top:1px solid var(--line);padding:24px 5%;font-size:12px;color:var(--muted);display:flex;justify-content:space-between}@media(max-width:850px){main{padding:0 20px}.hero{grid-template-columns:1fr;gap:25px;padding-top:35px}.lab{grid-template-columns:1fr}.controls{position:static}.sectionhead{align-items:flex-start;flex-direction:column}.flowrow{display:grid;grid-template-columns:1fr}.flowrow i{transform:rotate(90deg);text-align:center}.charts{grid-template-columns:1fr}.research{grid-template-columns:1fr}.metrics{grid-template-columns:repeat(2,1fr)}nav a:first-child,nav a:nth-child(2){display:none}.term{flex-wrap:wrap}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.geometry canvas{width:min(100%,640px);max-height:none;margin:auto;aspect-ratio:640/325}.flowrow{align-items:stretch}.flowrow>i{align-self:center}.outcomes div{position:relative}.outcomes div:before{content:'↓';display:block;text-align:center;font-size:17px;line-height:1;margin-top:-3px;margin-bottom:5px}
+</style></head>
+<body><header><div class="brand"><div class="mark">H</div><div><strong>HCLM</strong><small>Research laboratory</small></div></div><nav><a href="#lab">Interactive lab</a><a href="#mechanism">Mechanism</a><a href="https://arxiv.org/abs/2605.22940v3" target="_blank" rel="noopener">Read paper ↗</a></nav></header>
+<main><section class="hero"><div><p class="eyebrow">HUMAN-CENTERED LEARNING MECHANICS</p><h1>Learning under<br>human-defined constraints.</h1><p class="lead">Explore how task progress, representation information, observability and protected risks jointly govern a model update.</p><div class="heroactions"><a class="primary" href="#lab">Explore the simulator ↓</a><a class="secondary" href="https://arxiv.org/abs/2605.22940v3" target="_blank" rel="noopener">arXiv:2605.22940v3 ↗</a></div><p class="author">Kim Phuc Tran · ENSAIT, Université de Lille · GEMTEX</p></div><div class="heroformula"><div class="formula-head"><span>CONTROLLED LEARNING</span><span class="live">● governed update</span></div><div class="eq">θ<sub>t+1</sub> = θ<sub>t</sub> + η(−g + <b>u</b>)</div><div class="term"><span class="dot task"></span><span>Task descent</span><code>g · u ≤ (1−κ)‖g‖²</code></div><div class="term"><span class="dot fixed"></span><span>Information request</span><code>h · u ≤ g · h − r</code></div><div class="term"><span class="dot risk"></span><span>Protected risk</span><code>k · (−g+u) ≤ γ(τ−R)</code></div><div class="term"><span class="dot hclm"></span><span>Admissible action</span><code>u ∈ U, ‖u‖ ≤ B</code></div><p class="subtle">Euclidean illustration of the general metric framework.</p></div></section>
+<section id="mechanism"><div class="sectionhead"><div><p class="eyebrow">THE MECHANISM</p><h2>A reviewable learning loop</h2></div><p>Change the specification, not the outcome after the fact.</p></div>
+<div class="workflow"><div class="specbox"><strong>Human specification</strong><span>Task fraction κ · entropy request r · risk limit τ · budget B · permitted subspace</span></div><div class="down">↓</div><div class="flowrow"><div><strong>Observe</strong><span>Task loss, covariance, protected risk</span></div><i>→</i><div><strong>Compute forces</strong><span>Gradients g, h, k and observable directions</span></div><i>→</i><div><strong>Check feasibility</strong><span>Intersect constraints and intervention budget</span></div><i>→</i><div><strong>Finite-step audit</strong><span>Evaluate proposed update and authorization</span></div></div><div class="outcomes"><div class="yes"><strong>✓ Release update</strong><span>Every declared check passes → observe again</span></div><div class="no"><strong>◼ Hold approved state</strong><span>Conflict, rejected step or paused authorization → human review</span></div></div></div></section>
+<section id="lab"><div class="sectionhead"><div><p class="eyebrow">INTERACTIVE EXPERIMENT</p><h2>Decision and feasibility lab</h2></div><p>Deterministic, two-parameter synthetic learning model.</p></div>
+<div class="lab"><aside class="panel controls"><h3>Human specification</h3><div class="presets"><button data-preset="balanced" class="selected">Balanced</button><button data-preset="strict">Strict risk</button><button data-preset="limited">Limited probe</button></div>
+<label>Task preservation κ <output id="kappa-val"></output><input id="kappa" type="range" min="0.05" max=".95" step=".05" value=".35"></label>
+<label>Entropy decrease r <output id="rate-val"></output><input id="rate" type="range" min="0" max=".25" step=".01" value=".05"></label>
+<label>Risk threshold τ <output id="cap-val"></output><input id="cap" type="range" min=".07" max=".85" step=".01" value=".24"></label>
+<label>Intervention budget B <output id="budget-val"></output><input id="budget" type="range" min="0" max="2" step=".05" value=".9"></label>
+<label>Observable subspace<select id="probe"><option value="full">Full observable plane</option><option value="x">Only θ₁ observable</option><option value="y">Only θ₂ observable</option></select></label>
+<label>Release authority <span class="auth"><input type="checkbox" id="authorized" checked> Authorized</span></label>
+<p class="hint">Changing any specification resets comparison trajectories to the same initial state.</p><button class="primary full" id="run">Run 60 updates</button><div class="two"><button id="step">Single step</button><button id="reset">Reset</button></div><button id="download" class="full">↓ Export current CSV</button></aside>
+<div class="workspace"><div id="status" class="status"></div><div class="metrics"><div><span>Task loss</span><strong id="loss"></strong><small>HCLM · lower is better</small></div><div><span>Entropy proxy</span><strong id="entropy"></strong><small>nats / coordinate</small></div><div><span>Protected risk</span><strong id="risk"></strong><small id="riskcap"></small></div><div><span>Released updates</span><strong id="accepted"></strong><small id="held"></small></div></div>
+<div class="panel geometry"><div class="panelhead"><div><h3>Admissible interventions</h3><p>Current state · next candidate</p></div><span id="feasible" class="statuspill"></span></div>
+<canvas id="geometry" width="640" height="325" role="img" aria-label="Intervention halfspaces, budget disk and feasible region"></canvas><div class="legend"><span><i class="swatch green"></i>Feasible region</span><span><i class="swatch blue"></i>Task</span><span><i class="swatch gold"></i>Entropy</span><span><i class="swatch pink"></i>Risk</span><span>● proposal · ◆ candidate</span></div><p id="geometry-info" class="hint"></p></div>
+<div class="panel traces"><div class="panelhead"><div><h3>Learning trajectories</h3><p>Same initial model · same attempt count</p></div><div class="legend"><span><i class="swatch blue"></i>Task-only</span><span><i class="swatch gold"></i>Fixed β</span><span><i class="swatch green"></i>HCLM</span></div></div><div class="charts"><div><h4>Task loss</h4><canvas id="chart-loss" width="350" height="180" role="img" aria-label="Task loss trajectory"></canvas></div><div><h4>Entropy proxy</h4><canvas id="chart-entropy" width="350" height="180" role="img" aria-label="Entropy trajectory"></canvas></div><div><h4>Protected risk</h4><canvas id="chart-risk" width="350" height="180" role="img" aria-label="Protected risk trajectory and cap"></canvas></div></div></div>
+<div class="panel audit"><div class="panelhead"><div><h3>Update audit</h3><p>Last attempted HCLM update</p></div><span id="counter"></span></div><div id="auditrows"></div></div></div></div></section>
+<section class="research"><div><p class="eyebrow">RESEARCH CONTEXT</p><h2>What this demonstration establishes</h2><p>HCLM separates the information objective from protected outcomes. A fixed entropy penalty cannot enforce a risk threshold by itself; a feasible intervention may need to be declined when the requests conflict. This example evaluates known analytic functions, not a population-risk certificate or a reproduction of the paper's neural studies.</p></div><div class="panel"><h3>Reference</h3><p>Tran, K. P. (2026). <em>Human-Centered Learning Mechanics: Observable Entropy Control under Protected-Risk Constraints.</em> arXiv:2605.22940v3.</p><a href="https://doi.org/10.48550/arXiv.2605.22940" target="_blank" rel="noopener">DOI · 10.48550/arXiv.2605.22940 ↗</a><p><a href="https://github.com/kimphuctran/hclm">Source code and reproduction instructions ↗</a></p></div></section></main>
+<footer>HCLM · Kim Phuc Tran <span>Research demonstrator · synthetic data only</span></footer><script>/* HCLM analytic demonstrator: mirrors hclm.py, no dependencies. */
+const EPS=1e-10, INITIAL=[.35,1.05], MODES=['task','fixed','hclm'];
+const dot=(a,b)=>a[0]*b[0]+a[1]*b[1], add=(a,b)=>[a[0]+b[0],a[1]+b[1]],
+ scale=(a,s)=>[a[0]*s,a[1]*s], sub=(a,b)=>add(a,scale(b,-1)), norm=a=>Math.hypot(...a);
+const DEFAULT={kappa:.35,rate:.05,cap:.24,budget:.9,probe:'full',beta:1.2,step:.12,gamma:2,authorized:true};
+function state([x,y]){return {loss:.5*((x-1.45)**2+(y-.12)**2),
+ entropy:.25*(Math.log1p(x*x/.4)+Math.log1p(y*y/.4)),risk:.5*((x-.3)**2+(y-.7)**2),
+ g:[x-1.45,y-.12],h:[.5*x/(.4+x*x),.5*y/(.4+y*y)],k:[x-.3,y-.7]}}
+function rows(theta,s){let m=state(theta);return [[m.g,(1-s.kappa)*dot(m.g,m.g),'task'],
+ [m.h,dot(m.g,m.h)-s.rate,'entropy'],[m.k,s.gamma*(s.cap-m.risk)+dot(m.k,m.g),'risk']]}
+function project(q,rr,B,probe){
+ if(probe!=='full'){let j=probe==='x'?0:1,lo=-B,hi=B;for(const [d,t] of rr){
+ let a=d[j];if(Math.abs(a)<EPS){if(t < -EPS)return null}else if(a>0)hi=Math.min(hi,t/a);else lo=Math.max(lo,t/a)}
+ if(lo>hi+EPS)return null;let u=Math.min(hi,Math.max(lo,q[j]));return j===0?[u,0]:[0,u]}
+ let cs=[[0,0],q];if(norm(q)>EPS)cs.push(scale(q,B/norm(q)));
+ for(const [d,t] of rr){let dd=dot(d,d);if(dd<EPS**2)continue;
+ cs.push(sub(q,scale(d,(dot(d,q)-t)/dd)));
+ let f=scale(d,t/dd),rem=B*B-dot(f,f);
+ if(rem>=-EPS){let v=scale([-d[1],d[0]],Math.sqrt(Math.max(0,rem)/dd));cs.push(add(f,v),sub(f,v));}}
+ for(let i=0;i<rr.length;i++)for(let j=i+1;j<rr.length;j++){let [a,b]=rr[i],[c,d]=rr[j],det=a[0]*c[1]-a[1]*c[0];if(Math.abs(det)>EPS)cs.push([(b*c[1]-a[1]*d)/det,(a[0]*d-b*c[0])/det])}
+ let valid=cs.filter(u=>norm(u)<=B+EPS&&rr.every(([d,t])=>dot(d,u)<=t+EPS));
+ valid.sort((a,b)=>dot(sub(a,q),sub(a,q))-dot(sub(b,q),sub(b,q)));return valid[0]||null
+}
+function advance(theta,s,mode){
+ let m=state(theta),{g,h}=m,q=scale(h,-s.beta),rr=rows(theta,s);
+ const event=(theta,status,u=[0,0],eta=0)=>({theta,status,u,eta,slack:Object.fromEntries(rr.map(([d,t,l])=>[l,t-dot(d,u)])),...state(theta)});
+ let u;
+ if(mode==='hclm'){
+ if(!s.authorized)return event(theta,'authorization paused');
+ if(m.risk>s.cap+EPS)return event(theta,'initial risk exceeds cap');
+ u=project(q,rr,s.budget,s.probe);if(!u)return event(theta,'infeasible local request');
+ }else u=mode==='fixed'?q:[0,0];
+ let w=add(scale(g,-1),u),eta=s.step;
+ if(mode!=='hclm')return event(add(theta,scale(w,eta)),'baseline',u,eta);
+ for(let k=0;k<24;k++){let next=add(theta,scale(w,eta)),v=state(next);
+ if(v.risk<=s.cap+EPS&&v.loss<=m.loss-.5*eta*s.kappa*dot(g,g)+EPS&&v.entropy<=m.entropy-.5*eta*s.rate+EPS)return event(next,'accepted',u,eta);
+ eta*=.5}
+ return event(theta,'finite-step rejected',u)
+}
+function initial(){return {theta:INITIAL.slice(),status:'initial',eta:0,u:[0,0],slack:{},...state(INITIAL)}}
+function simulate(s=DEFAULT,steps=60){return Object.fromEntries(MODES.map(mode=>{
+ let seq=[initial()];for(let i=0;i<steps;i++)seq.push(advance(seq.at(-1).theta,s,mode));return [mode,seq]}))}
+if(typeof module!=='undefined')module.exports={state,rows,project,advance,simulate,DEFAULT};
+
+const $=id=>document.getElementById(id);
+const COLORS={task:'#497bc5',fixed:'#bd7a1b',hclm:'#007e72',risk:'#c74864',entropy:'#bd7a1b'};
+const fmt=x=>Number(x).toFixed(3);
+let config={...DEFAULT},series={},n=0,timer=null;
+const controls=['kappa','rate','cap','budget','probe','authorized'];
+function read(){for(const k of controls)config[k]=k==='authorized'?$(k).checked:k==='probe'?$(k).value:Number($(k).value);
+ for(const k of controls.slice(0,4))$(k+'-val').textContent=config[k].toFixed(2)}
+function stop(){if(timer){clearInterval(timer);timer=null}$('run').textContent='Run 60 updates'}
+function reset(){stop();read();series=Object.fromEntries(MODES.map(m=>[m,[initial()]]));n=0;render()}
+function step(){if(n>=60){stop();return}
+ for(const m of MODES)series[m].push(advance(series[m].at(-1).theta,config,m));n++;render();if(n>=60)stop()}
+function preset(name){let p={...DEFAULT};if(name==='strict')Object.assign(p,{cap:.10,rate:.02});if(name==='limited')Object.assign(p,{probe:'x',rate:.08});
+ for(const k of controls){if(k==='authorized')$(k).checked=p[k];else $(k).value=p[k]}
+ document.querySelectorAll('[data-preset]').forEach(x=>x.classList.toggle('selected',x.dataset.preset===name));reset()}
+for(const k of controls)$(k).addEventListener('input',()=>{document.querySelectorAll('[data-preset]').forEach(x=>x.classList.remove('selected'));reset()});
+document.querySelectorAll('[data-preset]').forEach(x=>x.onclick=()=>preset(x.dataset.preset));
+$('step').onclick=()=>{stop();step()};$('reset').onclick=reset;
+$('run').onclick=()=>{if(timer){stop();return}if(n>=60)reset();$('run').textContent='Pause simulation';timer=setInterval(step,65)};
+$('download').onclick=()=>{let lines=['mode,iteration,loss,entropy,risk,status,eta,x,y,u_x,u_y'];
+ for(const m of MODES)series[m].forEach((e,i)=>lines.push([m,i,e.loss,e.entropy,e.risk,e.status,e.eta,...e.theta,...e.u].join(',')));
+ let a=document.createElement('a');let uri=URL.createObjectURL(new Blob([lines.join('\n')+'\n'],{type:'text/csv'}));a.href=uri;a.download='hclm-trajectory.csv';a.click();setTimeout(()=>URL.revokeObjectURL(uri),1000)};
+function plotChart(id,key){
+ const cv=$(id),ctx=cv.getContext('2d'),W=cv.width,H=cv.height,p={l:42,r:14,t:14,b:28},x=i=>p.l+i/60*(W-p.l-p.r);
+ let max=Math.max(.1,...MODES.flatMap(m=>series[m].map(e=>e[key])),key==='risk'?config.cap:0)*1.12;
+ const y=v=>H-p.b-v/max*(H-p.t-p.b);
+ ctx.clearRect(0,0,W,H);ctx.font='11px system-ui';ctx.lineWidth=1;
+ for(let j=0;j<=4;j++){let v=max*j/4;ctx.strokeStyle='#e3e9ee';ctx.beginPath();ctx.moveTo(p.l,y(v));ctx.lineTo(W-p.r,y(v));ctx.stroke();ctx.fillStyle='#607386';ctx.textAlign='right';ctx.fillText(v.toFixed(2),p.l-6,y(v)+4)}
+ for(let j=0;j<=3;j++){ctx.textAlign='center';ctx.fillText(j*20,x(j*20),H-8)}
+ if(key==='risk'){ctx.strokeStyle=COLORS.risk;ctx.setLineDash([5,4]);ctx.beginPath();ctx.moveTo(p.l,y(config.cap));ctx.lineTo(W-p.r,y(config.cap));ctx.stroke();ctx.setLineDash([]);ctx.fillStyle=COLORS.risk;ctx.textAlign='right';ctx.fillText('limit',W-p.r,y(config.cap)-5)}
+ for(const m of MODES){ctx.strokeStyle=COLORS[m];ctx.fillStyle=COLORS[m];ctx.lineWidth=m==='hclm'?3:1.9;ctx.beginPath();series[m].forEach((e,i)=>i?ctx.lineTo(x(i),y(e[key])):ctx.moveTo(x(i),y(e[key])));ctx.stroke();ctx.beginPath();ctx.arc(x(n),y(series[m].at(-1)[key]),3.2,0,Math.PI*2);ctx.fill()}
+}
+function geometry(theta){
+ let cv=$('geometry'),c=cv.getContext('2d'),W=cv.width,H=cv.height,m=state(theta),rr=rows(theta,config),
+ q=scale(m.h,-config.beta),B=config.budget,u=project(q,rr,B,config.probe);
+ let s=Math.max(.65,B*1.22,norm(q)*1.2),cx=W/2,cy=H/2,px=(H-56)/(2*s),X=x=>cx+x*px,Y=y=>cy-y*px;
+ c.clearRect(0,0,W,H);c.fillStyle='#f8fafb';c.fillRect(0,0,W,H);c.font='11px system-ui';c.textAlign='center';
+ // Grid and axes
+ for(let j=-4;j<=4;j++){let v=j*s/4;c.strokeStyle='#e4eaee';c.beginPath();c.moveTo(X(v),Y(s));c.lineTo(X(v),Y(-s));c.moveTo(X(-s),Y(v));c.lineTo(X(s),Y(v));c.stroke()}
+ c.strokeStyle='#b8c7d0';c.beginPath();c.moveTo(X(-s),cy);c.lineTo(X(s),cy);c.moveTo(cx,Y(-s));c.lineTo(cx,Y(s));c.stroke();
+ c.fillStyle='#607386';c.fillText('u₁',X(s)+15,cy+4);c.fillText('u₂',cx+14,Y(s)+3);
+ // Raster visualization of the continuous feasible set; axis probes use a line.
+ c.fillStyle='#9fdecf';const unit=2*s/160;
+ for(let i=0;i<160;i++)for(let j=0;j<160;j++){let p=[-s+(i+.5)*unit,-s+(j+.5)*unit];
+ if(norm(p)<=B&&rr.every(([d,t])=>dot(d,p)<=t)&&
+ (config.probe==='full'||Math.abs(p[config.probe==='x'?1:0])<=unit/2+EPS))
+ c.fillRect(X(p[0])-px*unit/2,Y(p[1])-px*unit/2,px*unit+1,px*unit+1)}
+ c.strokeStyle='#567383';c.lineWidth=1.5;c.setLineDash([5,4]);c.beginPath();c.arc(cx,cy,B*px,0,Math.PI*2);c.stroke();c.setLineDash([]);
+ for(const [d,t,l] of rr){
+ let d2=dot(d,d);if(d2<EPS**2)continue;
+ let f=scale(d,t/d2),a=scale([-d[1],d[0]],s*3/Math.sqrt(d2));
+ let p=add(f,a),r=sub(f,a);c.save();c.beginPath();c.rect(X(-s),Y(s),2*s*px,2*s*px);c.clip();c.lineWidth=2;c.strokeStyle=COLORS[l];c.beginPath();c.moveTo(X(p[0]),Y(p[1]));c.lineTo(X(r[0]),Y(r[1]));c.stroke();c.restore();}
+ function point(p,color,diamond){if(!p)return;c.fillStyle=color;c.strokeStyle='#fff';c.lineWidth=1.7;c.beginPath();if(diamond){let x=X(p[0]),y=Y(p[1]);c.moveTo(x,y-7);c.lineTo(x+7,y);c.lineTo(x,y+7);c.lineTo(x-7,y);c.closePath()}else c.arc(X(p[0]),Y(p[1]),5.5,0,Math.PI*2);c.fill();c.stroke()}
+ point(q,'#334155',false);point(u,'#007e72',true);
+ $('feasible').textContent=u?'Intersection exists':'Empty intersection';$('feasible').classList.toggle('warn',!u);
+ $('geometry-info').textContent='Budget disk radius '+fmt(B)+' · θ = ('+theta.map(fmt).join(', ')+') · '+(u?'Candidate u = ('+u.map(fmt).join(', ')+')':'No admissible intervention in the declared space');
+ return u
+}
+function render(){
+ let e=series.hclm.at(-1),accepted=series.hclm.filter(x=>x.status==='accepted').length,held=n-accepted,prev=series.hclm[Math.max(0,n-1)],status=e.status;
+ const messages={initial:'Ready — specify your constraints, then run or step.',accepted:'Released — finite-update and authority checks passed.', 'infeasible local request':'Held — task, entropy, risk and budget requirements conflict.', 'finite-step rejected':'Held — candidate failed finite-step audit.', 'authorization paused':'Held — release authority is paused.', 'initial risk exceeds cap':'Held — current state is outside the specified risk threshold.'};
+ $('status').textContent=messages[status];$('status').classList.toggle('warn',!['initial','accepted'].includes(status));
+ $('loss').textContent=fmt(e.loss);$('entropy').textContent=fmt(e.entropy);$('risk').textContent=fmt(e.risk);$('riskcap').textContent='limit '+fmt(config.cap);$('accepted').textContent=accepted+' / '+n;$('held').textContent=held+' held';
+ geometry(e.theta);for(const key of ['loss','entropy','risk'])plotChart('chart-'+key,key);
+ $('counter').textContent='Attempt '+n+' / 60';$('auditrows').replaceChildren();
+ const sl=e.slack,checked=status==='accepted'||status==='finite-step rejected';
+ const audit=[['Task rate',checked?fmt(sl.task):'—',checked?sl.task>=-EPS:null],['Entropy rate',checked?fmt(sl.entropy):'—',checked?sl.entropy>=-EPS:null],['Risk rate',checked?fmt(sl.risk):'—',checked?sl.risk>=-EPS:null],['Finite-step audit',status==='accepted'?'Passed':status==='finite-step rejected'?'Rejected':'Not reached',status==='accepted'?true:status==='finite-step rejected'?false:null],['Release authority',config.authorized?'Authorized':'Paused',config.authorized]];
+ for(const [label,value,pass] of audit){let div=document.createElement('div');div.className='auditrow';let text=document.createElement('span');text.textContent=label+(label.includes('rate')?' · slack':'');let v=document.createElement('span');v.textContent=value;v.className=pass===true?'pass':pass===false?'fail':'';div.append(text,v);$('auditrows').append(div)}
+}
+reset();
+</script></body></html>
