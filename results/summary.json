@@ -1,0 +1,26 @@
+{
+  "task": {
+    "final_loss": 2.2588522921551146e-07,
+    "final_entropy": 0.46715124383138223,
+    "max_risk": 0.8286082626127367,
+    "risk_violations": 54,
+    "accepted": 0,
+    "held": 0
+  },
+  "fixed": {
+    "final_loss": 0.09287865340696683,
+    "final_entropy": 0.3235286582950213,
+    "max_risk": 0.47527950053030676,
+    "risk_violations": 52,
+    "accepted": 0,
+    "held": 0
+  },
+  "hclm": {
+    "final_loss": 0.31656625520970566,
+    "final_entropy": 0.2498666610195534,
+    "max_risk": 0.14375977260842826,
+    "risk_violations": 0,
+    "accepted": 6,
+    "held": 54
+  }
+}
