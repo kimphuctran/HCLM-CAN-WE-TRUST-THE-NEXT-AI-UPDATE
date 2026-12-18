@@ -4,7 +4,7 @@
 
 Kim Phuc Tran · ENSAIT – Université de Lille · GEMTEX
 
-[Read the paper](https://arxiv.org/abs/2605.22940v3) · [DOI](https://doi.org/10.48550/arXiv.2605.22940) · [Interactive laboratory](https://kimphuctran.github.io/hclm/)
+[Read the paper](https://arxiv.org/abs/2605.22940v3) · [DOI](https://doi.org/10.48550/arXiv.2605.22940) · [Interactive laboratory (GitHub Pages)](https://kimphuctran.github.io/hclm/) · [Standalone HTML download](https://raw.githubusercontent.com/kimphuctran/hclm/master/docs/HCLM_Lab.html)
 
 HCLM is a framework for governed model adaptation: information control is constrained by task progress, observable directions, protected outcomes, and human release authority.
 
@@ -30,7 +30,9 @@ python run_experiment.py
 python -m http.server 8000 --directory docs
 ```
 
-Open http://localhost:8000. Alternatively, open `docs/index.html` directly.
+Open http://localhost:8000. Alternatively, download and open `docs/HCLM_Lab.html` (single offline HTML file), or open `docs/index.html` from the cloned repository.
+
+![Feasible intervention geometry at initialization](docs/feasible-preview.png)
 
 **Interactive controls:** task preservation, entropy-decrease rate, protected-risk cap, intervention budget, observable subspace, and release authorization. Run the same 60 update attempts for task-only gradient descent, fixed entropy regularization, and HCLM. The dashboard displays actual trajectory values, local feasibility geometry, update status, and exports CSV data.
 
