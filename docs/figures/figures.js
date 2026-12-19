@@ -108,5 +108,115 @@ const figures = [
     "details": "The constraint is |x/5 + u| ≤ 0.2. Rectangles show allowed commands and circles show nearby actuator settings. The original controller can choose any integer between −2 and 2. Increasing the range cannot fill the gap at x = −2. The half-step grid is an illustrative change in resolution.",
     "url": "https://github.com/kimphuctran/exact-digital-actuation-budgets/blob/master/examples/residue_counterexample.json",
     "lab": null
+  },
+  {
+    "id": "xai-design",
+    "tag": "Explainable AI by design",
+    "title": "Can we reconstruct an alarm from its parts?",
+    "caption": "The model’s own terms reproduce the score. It exceeds the alarm limit by 0.0529.",
+    "alt": "Five signal terms sum to 0.5819 and ten relationship terms to 0.8991. The detector flags 1.4810 above 1.4281. The largest pair term links earlier orders to current shipments.",
+    "sourceName": "Additive detector · Simulated supply chain · Seed 3400, sample 7462",
+    "details": "The detector learns seasonal patterns and time lags from normal observations. It scores deviations in five signals and in their ten pairwise relationships. The contribution from earlier orders and current shipments is already included in the relationship total. Adding it again would count it twice. The decomposition identifies evidence behind the score. A separate investigation is needed to establish the physical cause.",
+    "url": "https://github.com/kimphuctran/Forecasting_Anomaly_Detection_Auto_LSTM/blob/master/XAI.md",
+    "lab": null
+  },
+  {
+    "id": "ml-charts",
+    "tag": "Machine learning for control charts",
+    "title": "How can a chart learn its alarm limit?",
+    "caption": "An alarm occurs when a smoothed point falls outside the learned region.",
+    "alt": "Two alternative transforms represent proportions. Exponential smoothing gives recent observations more weight. A support vector data description learns a boundary in feature space. The new point lies outside it.",
+    "sourceName": "Nguyen et al. · Computers & Industrial Engineering 201 (2025), 110865",
+    "details": "The multivariate exponentially weighted moving average (MEWMA) carries information forward in time. Support vector data description (SVDD) fits a boundary to in-control observations. The illustration shows the principle. The study evaluates detection delay through the average run length after a shift. Thi Thuy Van Nguyen, Cédric Heuchenne, Kim Duc Tran, Guillaume Tartare and Kim Phuc Tran (2025). SVDD control charts based on MEWMA technique for monitoring compositional data. Computers & Industrial Engineering, 201, 110865.",
+    "url": "https://doi.org/10.1016/j.cie.2025.110865",
+    "lab": null
+  },
+  {
+    "id": "chart-diagnosis",
+    "tag": "Control charts · Signal interpretation",
+    "title": "Which share triggered the alarm?",
+    "caption": "The chart flags a shift. A recurrent network helps decide which share to inspect.",
+    "alt": "An alarm concerns the joint distribution of five states’ shares of oil production. In this case the recurrent neural network identified the shifted component with 93.5% accuracy.",
+    "sourceName": "Imran et al. · Quality and Reliability Engineering International (2026)",
+    "details": "The production shares are those of Alaska, Arkansas, Arizona, Colorado and California. The multivariate exponentially weighted moving average (MEWMA) chart monitors the composition. The recurrent neural network interprets the signal. The reported accuracy concerns component identification after an alarm. Muhammad Imran, Zhen He, Fatima Sehar Zaidi, Kim Phuc Tran and XueLong Hu (2026). Recurrent Neural Network-Driven Interpretation of Anomalous Signals in Compositional Data Using MEWMA Control Charts. Quality and Reliability Engineering International.",
+    "url": "https://doi.org/10.1002/qre.70261",
+    "lab": null
+  },
+  {
+    "id": "chart-selection",
+    "tag": "Adaptive control charts · Review budgets",
+    "title": "Which runs need a review?",
+    "caption": "A selective policy can reserve reviews for runs that inform later chart choices.",
+    "alt": "A planner can ask for feedback after a run or reserve a review. A synthetic replay of 24-run campaigns gives an average of 2.272 reviews under selective planning, four under periodic planning and zero without reviews.",
+    "sourceName": "Kim Phuc Tran · Budgeted post-run review · Synthetic replay",
+    "details": "The planner chooses a chart using its belief about the operating regime. A review can refine that belief before the next run. The replay compares policies on the same 100 campaigns for each of five synthetic tasks. The chart shows mean use of the review budget across these 500 campaigns. These counts alone do not measure performance. Kim Phuc Tran. Budgeted post-run review for adaptive control-chart selection. Quality and Reliability Engineering International, in press. Example data in docs/replay-dashboard.html.",
+    "url": "https://github.com/kimphuctran/budgeted-post-run-review",
+    "lab": null
+  },
+  {
+    "id": "smart-health",
+    "tag": "Smart healthcare · AnoFed",
+    "title": "Which part of an ECG merits review?",
+    "caption": "The highlighted window shows where the model had most trouble reproducing the signal.",
+    "alt": "AnoFed flags reconstruction error vectors outside its learned boundary. Of 14 windows per ECG, windows 14, 6 and 10 had the largest reconstruction loss in the three examples.",
+    "sourceName": "Raza, Tran, Koehl & Li (2023) · AnoFed · Figure 13",
+    "details": "The federated Transformer model learns from local recordings. Support vector data description (SVDD) uses reconstruction errors to learn a boundary around normal examples. The highlighted windows help a reviewer inspect the signal. Their location alone cannot establish a diagnosis. Ali Raza, Kim Phuc Tran, Ludovic Koehl and Shujun Li (2023). AnoFed: Adaptive anomaly detection for digital health using transformer-based federated learning and support vector data description. Engineering Applications of Artificial Intelligence, 121, 106051, §5.3 and Figure 13.",
+    "url": "https://doi.org/10.1016/j.engappai.2023.106051",
+    "lab": null
+  },
+  {
+    "id": "wearable",
+    "tag": "Wearable technology · Activity recognition",
+    "title": "How can a wearable recognise movement?",
+    "caption": "The voting ensemble gained 0.85 percentage points on MHEALTH and 1.62 on USC-HAD.",
+    "alt": "Five-second windows yield features for a voting ensemble. Accuracy rose from 93.87% to 94.72% on MHEALTH and from 85.28% to 86.90% on USC-HAD relative to the comparison method.",
+    "sourceName": "Nguyen, Tran, Zeng, Koehl & Tartare (2019) · Table II",
+    "details": "The study divided sensor signals into five-second windows and combined classifier votes to recognise activities such as walking and sitting. For MHEALTH, the team used acceleration, angular velocity and magnetic field measurements. The curves illustrate the windowing step. The accuracy values come from the study. H. D. Nguyen, K. P. Tran, X. Zeng, L. Koehl and G. Tartare (2019). Wearable Sensor Data Based Human Activity Recognition using Machine Learning: A new approach. arXiv 1905.03809, §4 and Table II.",
+    "url": "https://arxiv.org/abs/1905.03809",
+    "lab": null
+  },
+  {
+    "id": "ugent-hclm",
+    "tag": "HCLM · Smart textiles at Ghent University",
+    "title": "Did the wearer change, the sensor, or both?",
+    "caption": "The study will test whether a sensing fault hides a real change in assembly performance.",
+    "alt": "Dongxu Shen’s doctoral project at Ghent University combines muscle activity and motion data. It considers four combinations of performance and sensing conditions, including a change and fault together.",
+    "sourceName": "Sidharta Gautama (supervisor) · Kim Phuc Tran (co-supervisor)",
+    "details": "Dongxu Shen’s doctoral project, Reliable Smart Textile Sensing for Human Centred Assembly, is supervised by Sidharta Gautama and co-supervised by Kim Phuc Tran. The planned study combines textile surface electromyography (sEMG), two inertial sensors and assembly records. Independent measurements will check whether performance and signal quality changed. Human-Centered Learning Mechanics (HCLM) constrains candidate updates to limit false alerts and missed changes. Process failure mode and effects analysis (pFMEA) guides the next inspection.",
+    "url": "https://arxiv.org/abs/2605.22940v3",
+    "lab": "https://kimphuctran.github.io/hclm/"
+  },
+  {
+    "id": "chatbot",
+    "tag": "Human–AI psychology · Hypothesis testing",
+    "title": "Would you still test the scanner?",
+    "caption": "A reminder can change the decision to test even when the team’s belief stays fixed.",
+    "alt": "A team assigns a 60% chance to a label fault. Over twelve replies, the modelled gain from testing falls from 25 to 4.70 points. A reminder at reply six raises the final gain to 10.84, above the eight-point test cost.",
+    "sourceName": "Kim Phuc Tran · Chatbot Premise Lab · Hypothetical model",
+    "details": "Kim Phuc Tran, “When Chatbots Turn Hypotheses into Premises”. In this hypothetical model a correct repair earns 100 points. An 85% accurate test initially adds 25 expected points. Each reply reduces the chance of acting on an alternative by 13% of its remaining value. A reminder resets that chance at reply six. Each point represents a separate decision before any test evidence arrives. The curves illustrate an assumption about behaviour.",
+    "url": "https://github.com/kimphuctran/chatbot-premise-lab/blob/master/model.js",
+    "lab": "https://kimphuctran.github.io/chatbot-premise-lab/"
+  },
+  {
+    "id": "cognitive-friction",
+    "tag": "Cognitive friction · Learning with AI",
+    "title": "How long should students check AI advice?",
+    "caption": "In this model, longer checks can leave too little time for independent practice.",
+    "alt": "After checks of zero, five or ten minutes, unaided scores on familiar tasks are 25.0%, 67.2% and 44.5%. On new tasks the scores are 25.0%, 54.5% and 38.6%. These are simulations.",
+    "sourceName": "Kim Phuc Tran and Thi Anh Dao Nguyen · Cognitive Friction Lab",
+    "details": "Kim Phuc Tran and Thi Anh Dao Nguyen, “Cognitive Friction as a Pedagogical Philosophy for Critical Thinking in the Age of Generative AI: A Human-Centered Framework for Engineering, Economics and Management Education”. Students check a production schedule against constraints. In the model, six minutes covers all checks and each minute reduces practice time. Independent skill starts at 25%, gains halve every 30 days and the new task shares 70% of the original skills. The examples compare three time allocations under these assumptions.",
+    "url": "https://github.com/kimphuctran/ai-delegation-lab/blob/master/experiments/cognitive-friction-lab/model.js",
+    "lab": "https://kimphuctran.github.io/ai-delegation-lab/experiments/cognitive-friction-lab/"
+  },
+  {
+    "id": "functional-access",
+    "tag": "AI cognition · Functional access",
+    "title": "Did the machine remember or recompute?",
+    "caption": "Erasing selected memories can distinguish two ways of giving the same answer.",
+    "alt": "One sorter stores the result, the other stores the inputs. Both achieve 51.15% accuracy after five ticks. Erasing half of the stored results lowers retrieval accuracy to 38.08% and leaves recomputation unchanged.",
+    "sourceName": "Kim Phuc Tran · Memory and Functional Access Lab · Simulation",
+    "details": "Kim Phuc Tran, “Unconscious Processing and Conscious Access in Artificial Intelligence: Memory, reasoning and social interaction”. Each tick erases a stored decision with probability 19% or each independent mark with probability 10%. Retaining both marks is as likely as retaining one decision. The extra erasure targets only the decision. This toy task probes when a result becomes functionally available. It cannot establish subjective experience.",
+    "url": "https://github.com/kimphuctran/ai-access-lab/blob/master/model.js",
+    "lab": "https://kimphuctran.github.io/ai-access-lab/"
   }
 ];
