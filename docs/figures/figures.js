@@ -218,5 +218,115 @@ const figures = [
     "details": "Kim Phuc Tran, “Unconscious Processing and Conscious Access in Artificial Intelligence: Memory, reasoning and social interaction”. Each tick erases a stored decision with probability 19% or each independent mark with probability 10%. Retaining both marks is as likely as retaining one decision. The extra erasure targets only the decision. This toy task probes when a result becomes functionally available. It cannot establish subjective experience.",
     "url": "https://github.com/kimphuctran/ai-access-lab/blob/master/model.js",
     "lab": "https://kimphuctran.github.io/ai-access-lab/"
+  },
+  {
+    "id": "ba-decision",
+    "tag": "Business analytics · Pricing",
+    "title": "How does limited stock change pricing?",
+    "caption": "With 800 units to sell, the most profitable price on the grid rises from €86 to €92.",
+    "alt": "Two profit curves compare prices with and without a stock limit. At €86 the shop can sell only 800 of the 878 units requested. At €92 it sells about 778 units and earns €29,989, the highest profit with this stock limit.",
+    "sourceName": "Kim Phuc Tran · Business Analytics Lab · Hypothetical stock limit",
+    "details": "The pricing lab assumes 1,000 sales at €80 and a constant demand elasticity of −1.8. For a price p in euros, demand equals 1,000 × (p / 80)^(−1.8). This illustration adds a hypothetical limit of 800 units. Sales equal the smaller of demand and stock. Profit equals (price − €38) × sales − €12,000. Raising the price from €86 to €90 keeps sales at 800. At €92 the higher margin still outweighs the drop in volume. The calculation uses unrounded quantities and assumes no cost for unsold stock. These results depend on the assumed price elasticity.",
+    "url": "https://github.com/kimphuctran/business-analytics-lab",
+    "lab": "https://kimphuctran.github.io/business-analytics-lab/"
+  },
+  {
+    "id": "ai-forecast",
+    "tag": "Explainable AI in business · Forecasting",
+    "title": "Which forecast wins when stock runs out?",
+    "caption": "The seasonal forecast is closer to sales. Gradient boosting is closer to demand.",
+    "alt": "In Paris, 55 of 92 sweater requests were filled. The seasonal forecast of 52 misses sales by 3 units and demand by 40. The boosting forecast of 86.07 misses sales by 31.07 and demand by 5.93. The ranking reverses.",
+    "sourceName": "Kim Phuc Tran · Demand Forecasting in SCM with AI · Synthetic data",
+    "details": "The Paris store sold all 55 black sweaters in stock. Its sales record alone cannot reveal how many more shoppers wanted one. In this simulation, 92 requests are available for a retrospective check. The seasonal reference repeats sales from 52 weeks earlier. The gradient boosting model predicts sales one week ahead. A planner deciding how many sweaters to order should check whether stock limited past sales before choosing a model. This single week illustrates a ranking reversal. Source data appear in data/replay.js for origin 136, Paris, Black, horizon 1.",
+    "url": "https://github.com/kimphuctran/demand-forecasting-scm-ai",
+    "lab": null
+  },
+  {
+    "id": "ai-innovation",
+    "tag": "AI for innovation · Investment under uncertainty",
+    "title": "When should the factory invest?",
+    "caption": "With the same AI forecast, one team invests in Q4. The other keeps waiting.",
+    "alt": "The factory forecasts a 6% annual return and the AI forecasts 16%. With a target AI weight of 75%, the combined estimate rises from 10.34% in quarter three to 11.13% in quarter four. A 40% target never clears the 11% hurdle.",
+    "sourceName": "Kim-Phuc Tran · AI forecasts and investment confidence · Simulation",
+    "details": "Kim-Phuc Tran, “AI, Confidence, and Irreversible Investment under Fundamental Uncertainty: A Computational Economics Framework” (manuscript under review). The factory cannot recover half the cost of the new line. With demand uncertainty set at 60%, the model adds three percentage points to the 8% financing rate. Each quarter managers close a quarter of the gap between the current AI weight and its target. The curves show what managers would expect if they kept evaluating the project for twelve quarters. Actual returns are unknown.",
+    "url": "https://github.com/kimphuctran/ai-investment-confidence/blob/master/model.js",
+    "lab": "https://kimphuctran.github.io/ai-investment-confidence/"
+  },
+  {
+    "id": "ai-strategy",
+    "tag": "AI strategy · Delegation and staff skills",
+    "title": "Is AI drafting worth the fee?",
+    "caption": "As staff improve, even the fastest service can lose its advantage after fees.",
+    "alt": "For a team that puts 82.6% weight on speed, the fast service is worth 30.43 credits before fees. After the fee and a three-credit improvement in unaided work it leads by 6.43. A 17-credit improvement puts it 7.57 credits behind.",
+    "sourceName": "Kim Phuc Tran · The value of AI delegation · Simulation",
+    "details": "Kim Phuc Tran, “Adaptive Behavioural Economics: Endogenous Valuation and the Demand for AI Delegation” (manuscript under review). The team initially gives speed and thoroughness equal weight. Each round the weight on speed closes 20% of the gap to an 85% target. The two benefit scores for each service stay fixed. Their weighted average gives the value in credits before deducting the fee and the gain from practising without AI. Both scenarios assume the same priorities and different gains from practice.",
+    "url": "https://github.com/kimphuctran/ai-delegation-lab/blob/master/model.js",
+    "lab": "https://kimphuctran.github.io/ai-delegation-lab/"
+  },
+  {
+    "id": "creative-output",
+    "tag": "AI and innovation · Design evaluation",
+    "title": "Did AI feedback lead to more original ideas?",
+    "caption": "The groups would tie if about 37.9% of the unrated ideas met the originality standard.",
+    "alt": "Of 100 briefs, 42 submissions receive a rating, 28 await review and 30 yield no idea. The expected number that meet the standard ranges from 29.4 to 57.4. The unaided group has 40.",
+    "sourceName": "Kim Phuc Tran · Creative Feedback Lab · Simulation",
+    "details": "A studio gives one design brief to each team member. Judges apply a fixed originality standard. In this example, 42 × 0.70 gives 29.4 qualifying ideas in expectation. If all 28 remaining submissions qualify, the total rises to 57.4. The unaided team has complete ratings and 40 qualifying ideas per 100 briefs. The comparison depends on which submissions the judges have yet to review. Try changing participation and rating coverage in the lab.",
+    "url": "https://github.com/kimphuctran/ai-delegation-lab/blob/master/experiments/creative-feedback-lab/model.js",
+    "lab": "https://kimphuctran.github.io/ai-delegation-lab/experiments/creative-feedback-lab/"
+  },
+  {
+    "id": "ai-marketing",
+    "tag": "Marketing analytics · AI personalisation",
+    "title": "Does the higher-rated ad win more votes?",
+    "caption": "The personalised ad earns a higher mean score, yet only 40% of viewers prefer it.",
+    "alt": "Three out of ten viewers raise their rating by three points, two give the same rating and five reduce it by one point. The mean rises 0.40. With both viewing orders balanced, 40% prefer the personalised ad, 50% the generic ad and 10% tie.",
+    "sourceName": "Kim Phuc Tran · AI advertising and audience response · Simulation",
+    "details": "Before seeing a second ad, the mean difference is 0.30 × 3 + 0.20 × 0 − 0.50 × 1 = 0.40 points. Each matched panel gives a small bonus to the ad seen second. This splits the initially neutral 20% equally between the ads. The campaign team can choose a metric that reflects its objective, then test whether the ratings predict purchases. The lab lets you change the panel mix and viewing order.",
+    "url": "https://github.com/kimphuctran/chatbot-premise-lab/blob/master/experiments/personalised-advertising-lab/model.js",
+    "lab": "https://kimphuctran.github.io/chatbot-premise-lab/experiments/personalised-advertising-lab/"
+  },
+  {
+    "id": "critical-infrastructure",
+    "tag": "Cybersecurity · Critical infrastructure",
+    "title": "Can the operator accept a cooling request?",
+    "caption": "An old reading or revoked permission can stop an approved model’s request.",
+    "alt": "The simulated upper temperature bound reaches 8.00 °C at two seconds and 8.10 °C at four seconds. The older reading fails the limit. Revoking permission also blocks the request at two seconds.",
+    "sourceName": "Kim Phuc Tran · CyberLab §9.6 · Simulated cooling system",
+    "details": "The proposed 5 °C setting differs from the estimated current temperature. In this simulation, the operator allows for a 0.20 °C measurement error, warming of up to 0.05 °C per second and a two-second delay. A reading aged two seconds gives an upper bound of 7.60 + 0.20 + 0.05 × (2 + 2) = 8.00 °C. The operator also checks approval of the model and permission for this specific setting. These limits belong to this teaching example.",
+    "url": "https://github.com/kimphuctran/cybersecurity-engineering-for-ai-systems/blob/master/web/learning.js#L135-L169",
+    "lab": null
+  },
+  {
+    "id": "enterprise-security",
+    "tag": "Enterprise cybersecurity · ERP payments",
+    "title": "Which payments need a second look?",
+    "caption": "Two swaps together improve the review list. No single swap passes the same test.",
+    "alt": "Six payments keep their review slots, including critical supplier payment 31. Records 24 and 38 replace 11 and 16. The model subtracts €452.52 from €549.36 for a conditional lower bound of €96.84.",
+    "sourceName": "Kim Phuc Tran · ERP Payment Review · Synthetic example",
+    "details": "After mandatory controls, the finance team has eight additional human checks for 48 synthetic payments. It compares proposed lists under a shared uncertainty budget. At the default settings no individual swap gives a positive lower bound. Replacing two records together does, while keeping the critical supplier on the list. The €96.84 estimate depends on the model assumptions. The simulator recommends a review list and cannot authorise payments.",
+    "url": "https://github.com/kimphuctran/erp-payment-review",
+    "lab": null
+  },
+  {
+    "id": "ai-rollout",
+    "tag": "AI governance · Business value",
+    "title": "Should the company expand its AI pilot?",
+    "caption": "One unauthorised order would halt expansion even with €720 in monthly savings.",
+    "alt": "A pilot saves €3,000 in staff time per month. Rework costs €1,080 and controls cost €1,200. Under the pilot rule, positive savings and zero unauthorised orders allow the team to consider expansion.",
+    "sourceName": "Kim Phuc Tran · CyberLab §14.4 · Simulated pilot",
+    "details": "The model values five minutes saved on each of 1,000 orders at €0.60 per minute. At a 12% exception rate, staff spend 1,800 minutes resolving exceptions. After control costs, the estimated monthly benefit is €720. At 20% exceptions, the benefit would fall to zero. The team checks separately whether staff acted within their mandate. The example excludes transition costs and losses during disruptions.",
+    "url": "https://github.com/kimphuctran/cybersecurity-engineering-for-ai-systems/blob/master/web/trust.js#L187-L216",
+    "lab": null
+  },
+  {
+    "id": "cyber-recovery",
+    "tag": "Enterprise cybersecurity · Business continuity",
+    "title": "Which orders can resume after an incident?",
+    "caption": "The warehouse can release 76 orders and hold 20. Four were already fulfilled.",
+    "alt": "Of 100 orders, four had already been fulfilled, 72 are ready, four more are cleared and 20 stay on hold. The modelled cost is €768 for a restricted restart versus €2,880 for pausing new releases.",
+    "sourceName": "Kim Phuc Tran · CyberLab §13.7 · Synthetic ERP recovery exercise",
+    "details": "The warehouse checks all 120 requests at €1 each. It then reconciles eight receipts at €6 each. Four orders were already fulfilled and four can now proceed. Twenty remain blocked because the data or permissions are insufficient. Each unserved order costs €30 in this example. All counts and costs describe one simulated shift.",
+    "url": "https://github.com/kimphuctran/cybersecurity-engineering-for-ai-systems/blob/master/web/recovery.js#L174-L207",
+    "lab": null
   }
 ];

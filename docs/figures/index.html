@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Research in figures · Kim Phuc Tran</title>
-<meta name="description" content="Explore 20 research figures on HCLM, explainable AI, control charts, smart healthcare, wearables, human–AI interaction and cognition.">
+<meta name="description" content="Explore 30 research figures on HCLM, explainable AI, health, cognition, business analytics, innovation, strategy and cybersecurity.">
 <link rel="preload" href="hclm.svg" as="image">
 <style>
 *{box-sizing:border-box}
@@ -61,7 +61,7 @@ h1,.embed h1{font-size:clamp(23px,6.8vw,32px);line-height:1.13;margin:16px 0}
 <script>if(self!==top)document.documentElement.classList.add('embed')</script>
 </head>
 <body>
-<header><strong>Research in figures</strong><div class="links"><a href="./all.html">View all 20</a><a href="https://sites.google.com/view/kim-phuc-tran#h.c37eo3cqvhiy" target="_blank" rel="noopener">Kim Phuc Tran ↗</a></div></header>
+<header><strong>Research in figures</strong><div class="links"><a href="./all.html">View all 30</a><a href="https://sites.google.com/view/kim-phuc-tran#h.c37eo3cqvhiy" target="_blank" rel="noopener">Kim Phuc Tran ↗</a></div></header>
 <main>
 <nav class="toolbar" aria-label="Research figures">
 <div class="tools"><small id="count"></small><select aria-label="Choose a research figure" id="choice"></select></div>
@@ -76,20 +76,21 @@ h1,.embed h1{font-size:clamp(23px,6.8vw,32px);line-height:1.13;margin:16px 0}
 <figcaption id="message">People set the goals and risk limits. The model stays put if any condition fails.</figcaption>
 </figure>
 <footer>
-<div class="links"><a id="lab" href="../" target="_blank" rel="noopener">Open lab ↗</a><a id="source" href="https://arxiv.org/abs/2605.22940v3" target="_blank" rel="noopener">Source ↗</a><a class="mini" id="open" target="_blank" rel="noopener">Full view ↗</a></div>
+<div class="links"><a id="lab" href="../" target="_blank" rel="noopener">Open lab ↗</a><a id="source" href="https://arxiv.org/abs/2605.22940v3" target="_blank" rel="noopener">Source ↗</a><a class="mini" href="all.html" target="_blank" rel="noopener">All figures ↗</a><a class="mini" id="open" target="_blank" rel="noopener">Full view ↗</a></div>
 <div class="links"><span>Download</span><a id="svg" download href="hclm.svg" target="_blank" rel="noopener">SVG</a><a id="png" download href="hclm.png" target="_blank" rel="noopener">PNG</a></div>
 </footer>
 <details id="more"><summary>How to read this figure</summary><p id="description"></p><p id="credit"></p></details>
 <noscript><p>Browse the <a href="./all.html">complete set of figures</a>.</p></noscript>
 </main>
-<script src="figures.js?v=20"></script>
+<script src="figures.js?v=30"></script>
 <script>
 const el=id=>document.getElementById(id), num=v=>String(v).padStart(2,'0');
 const titles=['HCLM · The decision','HCLM · Feasibility','AI sovereignty','Human–AI co-adaptation','Adaptive intelligence','Task-relative intelligence','Explainable anomalies','Federated learning','AI supplier choice','Digital control',
   'Explainable AI by design','ML charts · Detection','ML charts · Diagnosis','ML charts · Selection',
   'Smart healthcare · ECG','Wearable technology','HCLM · UGent PhD',
-  'Chatbot psychology','Cognitive friction','AI cognition · Access'];
-const sections={0:'Learning and decisions',6:'Industrial AI and control',10:'Explainability and control charts',14:'Health and smart textiles',17:'Psychology and AI cognition'};
+  'Chatbot psychology','Cognitive friction','AI cognition · Access',
+  "Business analytics · Pricing", "AI · Demand forecasts", "AI · Investment timing", "AI strategy · Delegation", "Creative output", "AI in marketing", "Critical infrastructure", "ERP payment review", "AI pilot · Business value", "Cyber incident recovery"];
+const sections={"0": "Learning and decisions", "6": "Industrial AI and control", "10": "Explainability and control charts", "14": "Health and smart textiles", "17": "Psychology and AI cognition", "20": "Business analytics", "22": "AI, innovation and strategy", "26": "Cybersecurity and AI governance"};
 let group;
 figures.forEach((f,i)=>{
   if(sections[i]){
