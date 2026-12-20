@@ -303,9 +303,9 @@ const figures = [
     "caption": "Two swaps together improve the review list. No single swap passes the same test.",
     "alt": "Six payments keep their review slots, including critical supplier payment 31. Records 24 and 38 replace 11 and 16. The model subtracts €452.52 from €549.36 for a conditional lower bound of €96.84.",
     "sourceName": "Kim Phuc Tran · ERP Payment Review · Synthetic example",
-    "details": "After mandatory controls, the finance team has eight additional human checks for 48 synthetic payments. It compares proposed lists under a shared uncertainty budget. At the default settings no individual swap gives a positive lower bound. Replacing two records together does, while keeping the critical supplier on the list. The €96.84 estimate depends on the model assumptions. The simulator recommends a review list and cannot authorise payments.",
-    "url": "https://github.com/kimphuctran/erp-payment-review",
-    "lab": null
+    "details": "After mandatory controls, the finance team has eight additional human checks for 48 synthetic payments. It compares proposed lists under a shared uncertainty budget. At the default settings no individual swap gives a positive lower bound. Replacing two records together does, while keeping the critical supplier on the list. The €96.84 estimate depends on the model assumptions. The simulator recommends a review list and cannot authorise payments. The linked dashboard extends this example to pooled audits, incident limits and continuous risks. With a correctly specified logistic model, a pair bound allowed 162 revisions across 4,000 simulated batches, versus 17 with individual bounds. Neither method increased expected incident loss in these trials.",
+    "url": "https://github.com/kimphuctran/erp-payment-review/tree/master/pooled-audits",
+    "lab": "https://kimphuctran.github.io/hclm/figures/erp-review.html"
   },
   {
     "id": "ai-rollout",

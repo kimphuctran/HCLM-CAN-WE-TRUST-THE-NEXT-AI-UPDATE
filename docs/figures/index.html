@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Research in figures · Kim Phuc Tran</title>
-<meta name="description" content="Explore 30 research figures on HCLM, explainable AI, health, cognition, business analytics, innovation, strategy and cybersecurity.">
-<link rel="preload" href="hclm.svg" as="image">
+<meta name="description" content="Explore six research areas and 30 figures on HCLM, explainable AI, health, cognition, business analytics, innovation, strategy and cybersecurity.">
+<link rel="preload" href="research-map.svg" as="image">
 <style>
 *{box-sizing:border-box}
 :root{color:#14334a;background:#f2f5f4;font:16px/1.45 Arial,Helvetica,sans-serif;--accent:#006e68;--hair:#d1dfdf;--paper:#fbfcfa}
@@ -57,23 +57,67 @@ h1,.embed h1{font-size:clamp(23px,6.8vw,32px);line-height:1.13;margin:16px 0}
 @media print{body{padding:0}header,.toolbar,footer,details{display:none!important}.panels{display:grid;grid-template-columns:1fr 1fr}.panel{break-inside:avoid}main{border:0}h1{font-size:26px}}
 @media(max-width:709px){.embed body{max-width:510px}.embed .toolbar{position:sticky;top:0;background:var(--paper);padding:4px 0;z-index:3}.embed h1{margin-top:8px}.embed main{padding-top:2px}}
 @media(min-width:710px){.embed .toolbar{position:sticky;top:0;background:var(--paper);z-index:2}}
+
+[hidden]{display:none!important}
+#overview{position:relative;margin:18px 0 0}
+#overview img{display:block;width:100%;height:auto}
+#overview .topics{position:absolute;inset:42% 0 16% 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1%}
+#overview .topic{display:grid;grid-template-rows:1fr 1fr}
+#overview .topic a{display:block;text-decoration:none;border-radius:6px;border:2px solid transparent}
+#overview .topic a:hover,#overview .topic a:focus-visible{background:rgba(0,110,104,.045);border-color:#228479}
+#overview .topic h2,#overview .topic a span,#overview .loop,main.overview #question{position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap;margin:0}
+main.overview figcaption{font-size:16px;font-weight:400;padding:8px 12px;margin:6px 0 0}
+.embed #overview{margin:8px 0 0}
+.embed main.overview{padding-top:8px}
+.embed main.overview footer{margin-top:8px}
+.embed main.overview details{margin-top:8px;padding-top:6px}
+@media(min-width:710px) and (max-height:700px){.embed main.overview{max-width:min(100%,max(730px,calc(220vh - 425px)))}}
+@media(max-width:709px){
+ #overview img{display:none}
+ #overview .topics,#overview .topic,#overview .topic h2,#overview .topic a span,#overview .loop,main.overview #question{position:static;width:auto;height:auto;white-space:normal;clip-path:none;overflow:visible;display:block}
+ main.overview #question{margin:14px 0 16px;font-size:clamp(23px,5vw,29px);letter-spacing:-.3px}
+ #overview .topic{border-left:3px solid var(--tone);margin:0 0 12px;padding:0 0 0 10px}
+ #overview .topic h2{color:var(--tone);font-size:1.08rem;margin:0 0 4px}
+ #overview .topic a{padding:5px 3px;color:inherit;line-height:1.3}
+ #overview .topic a span{font-size:.91rem;color:#395365}
+ #overview .topic a .name{font-size:1rem;font-weight:600;color:#123147;margin-bottom:3px;text-decoration:underline;text-underline-offset:2px;text-decoration-color:#9bb8bc}
+ #overview .loop{color:#006c68;font-weight:600;margin:9px 0}
+ main.overview figcaption{font-size:.93rem}
+}
 </style>
 <script>if(self!==top)document.documentElement.classList.add('embed')</script>
 </head>
 <body>
 <header><strong>Research in figures</strong><div class="links"><a href="./all.html">View all 30</a><a href="https://sites.google.com/view/kim-phuc-tran#h.c37eo3cqvhiy" target="_blank" rel="noopener">Kim Phuc Tran ↗</a></div></header>
-<main>
+<main class="overview">
 <nav class="toolbar" aria-label="Research figures">
 <div class="tools"><small id="count"></small><select aria-label="Choose a research figure" id="choice"></select></div>
 <div class="actions"><button id="prev" title="Previous figure" aria-label="Previous figure"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button><button id="next" title="Next figure" aria-label="Next figure"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></div>
 </nav>
 <figure>
-<h1 id="question" aria-live="polite">When should a model accept an update?</h1>
-<div class="panels" role="img" id="view" aria-label="Human-Centered Learning Mechanics">
+<h1 id="question" aria-live="polite">How can AI improve decisions under uncertainty while people and organisations retain the judgement and authority to change course?</h1>
+<div id="overview">
+<img src="research-map.svg" width="1280" height="576" alt="">
+<div class="topics"><div class="topic" style="--tone:#006c68"><h2>Assess the evidence</h2>
+<a href="https://sites.google.com/view/kim-phuc-tran#h.xpab413r4ldb" target="_blank" rel="noopener" title="Industrial monitoring and explainable anomaly detection"><span class="name">Industrial monitoring and explainable anomaly detection</span><span>Trace an alarm to its source.</span></a>
+<a href="https://sites.google.com/view/kim-phuc-tran#h.969jjdfmlg8z" target="_blank" rel="noopener" title="Cybersecurity, federated learning and digital health"><span class="name">Cybersecurity, federated learning and digital health</span><span>Test the reliability of shared signals.</span></a>
+</div>
+<div class="topic" style="--tone:#2d54a0"><h2>Choose an action</h2>
+<a href="https://sites.google.com/view/kim-phuc-tran#h.ae66bw8kzxko" target="_blank" rel="noopener" title="Decision theory, optimisation and control"><span class="name">Decision theory, optimisation and control</span><span>Find actions within safety limits.</span></a>
+<a href="https://sites.google.com/view/kim-phuc-tran#h.pfgb50t1gbj4" target="_blank" rel="noopener" title="Business analytics, supply chains and public investment"><span class="name">Business analytics, supply chains and public investment</span><span>Allocate limited time and capital.</span></a>
+</div>
+<div class="topic" style="--tone:#88411f"><h2>Learn from outcomes</h2>
+<a href="https://sites.google.com/view/kim-phuc-tran#h.pn9y7tn2dxp9" target="_blank" rel="noopener" title="Philosophy, psychology and cognitive science of AI"><span class="name">Philosophy, psychology and cognitive science of AI</span><span>Test how advice shapes judgement.</span></a>
+<a href="https://sites.google.com/view/kim-phuc-tran#h.qvhagmi0ub80" target="_blank" rel="noopener" title="Human-centred AI and collective learning"><span class="name">Human-centred AI and collective learning</span><span>Share lessons and revise procedures.</span></a>
+</div>
+</div>
+<p class="loop">What teams learn changes what they measure and when they intervene.</p>
+</div>
+<div class="panels" hidden role="img" id="view" aria-label="Human-Centered Learning Mechanics">
 <div class="panel"><img src="hclm.svg" alt=""></div>
 <div class="panel"><img src="hclm.svg" alt=""></div>
 </div>
-<figcaption id="message">People set the goals and risk limits. The model stays put if any condition fails.</figcaption>
+<figcaption id="message">Select a research area to open its projects. The return path shows how experience changes the next decision.</figcaption>
 </figure>
 <footer>
 <div class="links"><a id="lab" href="../" target="_blank" rel="noopener">Open lab ↗</a><a id="source" href="https://arxiv.org/abs/2605.22940v3" target="_blank" rel="noopener">Source ↗</a><a class="mini" href="all.html" target="_blank" rel="noopener">All figures ↗</a><a class="mini" id="open" target="_blank" rel="noopener">Full view ↗</a></div>
@@ -82,7 +126,7 @@ h1,.embed h1{font-size:clamp(23px,6.8vw,32px);line-height:1.13;margin:16px 0}
 <details id="more"><summary>How to read this figure</summary><p id="description"></p><p id="credit"></p></details>
 <noscript><p>Browse the <a href="./all.html">complete set of figures</a>.</p></noscript>
 </main>
-<script src="figures.js?v=30"></script>
+<script src="figures.js?v=30-map-1"></script>
 <script>
 const el=id=>document.getElementById(id), num=v=>String(v).padStart(2,'0');
 const titles=['HCLM · The decision','HCLM · Feasibility','AI sovereignty','Human–AI co-adaptation','Adaptive intelligence','Task-relative intelligence','Explainable anomalies','Federated learning','AI supplier choice','Digital control',
@@ -91,6 +135,7 @@ const titles=['HCLM · The decision','HCLM · Feasibility','AI sovereignty','Hum
   'Chatbot psychology','Cognitive friction','AI cognition · Access',
   "Business analytics · Pricing", "AI · Demand forecasts", "AI · Investment timing", "AI strategy · Delegation", "Creative output", "AI in marketing", "Critical infrastructure", "ERP payment review", "AI pilot · Business value", "Cyber incident recovery"];
 const sections={"0": "Learning and decisions", "6": "Industrial AI and control", "10": "Explainability and control charts", "14": "Health and smart textiles", "17": "Psychology and AI cognition", "20": "Business analytics", "22": "AI, innovation and strategy", "26": "Cybersecurity and AI governance"};
+el('choice').append(new Option('Research overview','overview'));
 let group;
 figures.forEach((f,i)=>{
   if(sections[i]){
@@ -100,9 +145,37 @@ figures.forEach((f,i)=>{
   }
   group.append(new Option(titles[i],f.id));
 });
-let idx=0;
+let idx=-1;
+const main=document.querySelector('main');
+function overview(remember=true){
+  idx=-1;
+  main.classList.add('overview');
+  el('choice').value='overview';
+  el('count').textContent='Six themes';
+  el('question').textContent="How can AI improve decisions under uncertainty while people and organisations retain the judgement and authority to change course?";
+  el('message').textContent="Select a research area to open its projects. The return path shows how experience changes the next decision.";
+  el('overview').hidden=false;
+  el('view').hidden=true;
+  el('lab').hidden=false;
+  el('lab').href='erp-review.html';
+  el('lab').textContent='ERP application';
+  el('source').href='https://sites.google.com/view/kim-phuc-tran#h.c37eo3cqvhiy';
+  el('source').textContent='Research interests';
+  el('description').textContent="A factory alarm, a payment flagged for review and an unusual ECG reading pose a common problem. Someone must judge whether the evidence is reliable, decide whether to intervene and retain the authority to change course. I study how the consequences of that choice can improve the next decision. Human-Centered Learning Mechanics gives me a way to study when a model should update under explicit risk limits.";
+  el('credit').textContent='Kim Phuc Tran · Research programme';
+  el('more').open=false;
+  for(const suffix of ['svg','png'])el(suffix).href='research-map.'+suffix;
+  el('open').href=new URL('./#overview',location.href);
+  document.title='Research overview · Kim Phuc Tran';
+  if(remember){try{history.replaceState(null,'','#overview')}catch(e){}}
+}
 function show(i,remember=true){
-  idx=(i+figures.length)%figures.length;
+  if(i===-1 || i===figures.length)return overview(remember);
+  idx=i===-2 ? figures.length-1 : (i+figures.length)%figures.length;
+  main.classList.remove('overview');
+  el('overview').hidden=true;
+  el('view').hidden=false;
+  el('lab').textContent=figures[idx].id==='enterprise-security'?'ERP dashboard':'Open lab';
   const f=figures[idx], ext=f.id;
   el('choice').value=ext;el('count').textContent='Figure '+(idx+1)+' of '+figures.length;
   el('question').textContent=f.title;el('message').textContent=f.caption;
@@ -117,9 +190,9 @@ function show(i,remember=true){
   document.title=f.tag+' · Kim Phuc Tran';
   if(remember){try{history.replaceState(null,'','#'+ext)}catch(e){}}
 }
-const readHash=()=>show(Math.max(0,figures.findIndex(f=>f.id===location.hash.slice(1))),false);
+const readHash=()=>show(figures.findIndex(f=>f.id===location.hash.slice(1)),false);
 readHash();window.addEventListener('hashchange',readHash);
-el('choice').onchange=()=>show(el('choice').selectedIndex);
+el('choice').onchange=()=>show(el('choice').selectedIndex-1);
 el('next').onclick=()=>show(idx+1);el('prev').onclick=()=>show(idx-1);
 document.addEventListener('keydown',e=>{if(e.altKey||e.ctrlKey||e.metaKey||e.target.tagName==='SELECT')return;if(e.key==='ArrowRight')show(idx+1);if(e.key==='ArrowLeft')show(idx-1)});
 </script>
