@@ -84,6 +84,14 @@ main.overview figcaption{font-size:16px;font-weight:400;padding:8px 12px;margin:
  #overview .loop{color:#006c68;font-weight:600;margin:9px 0}
  main.overview figcaption{font-size:.93rem}
 }
+#erpStart,#erpClose{width:auto;padding:0 10px;font-weight:600;white-space:nowrap;color:#006e68;background:#e4f4ef;border-color:#94cabe}
+#erpStart:hover,#erpClose:hover{background:#c9e8df}
+#erpDialog{width:100%;height:100%;max-width:1180px;max-height:100%;border:0;padding:0;margin:auto;background:#f2f6f5}
+#erpDialog::backdrop{background:#102d40ad}
+#erpDialog div{display:flex;align-items:center;justify-content:space-between;padding:6px 12px;background:white;font-size:15px}
+#erpFrame{width:100%;height:calc(100% - 52px);border:none;display:block}
+html:has(#erpDialog[open]){overflow:hidden}
+@media(max-width:550px){.toolbar{flex-wrap:wrap}.tools{flex-basis:100%}.actions{width:100%}#erpStart{margin-right:auto}}
 </style>
 <script>if(self!==top)document.documentElement.classList.add('embed')</script>
 </head>
@@ -92,7 +100,7 @@ main.overview figcaption{font-size:16px;font-weight:400;padding:8px 12px;margin:
 <main class="overview">
 <nav class="toolbar" aria-label="Research figures">
 <div class="tools"><small id="count"></small><select aria-label="Choose a research figure" id="choice"></select></div>
-<div class="actions"><button id="prev" title="Previous figure" aria-label="Previous figure"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button><button id="next" title="Next figure" aria-label="Next figure"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></div>
+<div class="actions"><button id="erpStart" aria-haspopup="dialog">ERP demo</button><button id="prev" title="Previous figure" aria-label="Previous figure"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button><button id="next" title="Next figure" aria-label="Next figure"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></div>
 </nav>
 <figure>
 <h1 id="question" aria-live="polite">How can AI improve decisions under uncertainty while people and organisations retain the judgement and authority to change course?</h1>
@@ -126,6 +134,10 @@ main.overview figcaption{font-size:16px;font-weight:400;padding:8px 12px;margin:
 <details id="more"><summary>How to read this figure</summary><p id="description"></p><p id="credit"></p></details>
 <noscript><p>Browse the <a href="./all.html">complete set of figures</a>.</p></noscript>
 </main>
+<dialog id="erpDialog" aria-label="ERP payment review">
+<div><button id="erpClose" autofocus>← Back to figures</button><a href="erp-review.html" target="_blank" rel="noopener">Full view ↗</a></div>
+<iframe id="erpFrame" title="ERP payment review dashboard"></iframe>
+</dialog>
 <script src="figures.js?v=30-map-1"></script>
 <script>
 const el=id=>document.getElementById(id), num=v=>String(v).padStart(2,'0');
@@ -194,6 +206,11 @@ const readHash=()=>show(figures.findIndex(f=>f.id===location.hash.slice(1)),fals
 readHash();window.addEventListener('hashchange',readHash);
 el('choice').onchange=()=>show(el('choice').selectedIndex-1);
 el('next').onclick=()=>show(idx+1);el('prev').onclick=()=>show(idx-1);
-document.addEventListener('keydown',e=>{if(e.altKey||e.ctrlKey||e.metaKey||e.target.tagName==='SELECT')return;if(e.key==='ArrowRight')show(idx+1);if(e.key==='ArrowLeft')show(idx-1)});
+el('erpStart').onclick=()=>{
+ if(!el('erpFrame').src)el('erpFrame').src='erp-review.html';
+ el('erpDialog').showModal();
+};
+el('erpClose').onclick=()=>el('erpDialog').close();
+document.addEventListener('keydown',e=>{if(el('erpDialog').open)return;if(e.altKey||e.ctrlKey||e.metaKey||e.target.tagName==='SELECT')return;if(e.key==='ArrowRight')show(idx+1);if(e.key==='ArrowLeft')show(idx-1)});
 </script>
 </body></html>
