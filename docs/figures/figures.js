@@ -66,6 +66,17 @@ const figures = [
     "lab": "https://kimphuctran.github.io/task-relative-intelligence/"
   },
   {
+    "id": "tex-know",
+    "tag": "TEX-KNOW · Scientific discovery",
+    "title": "Why did the woven composite lose strength?",
+    "caption": "XAI explains the choice of test. The researcher can approve it, defer it or challenge the result.",
+    "alt": "Fibre damage starts at 40%, weave distortion at 35% and a weak interface at 25%. A negative yarn test moves weave distortion into first place at 55.5%. The next proposed test is weave imaging.",
+    "sourceName": "Kim Phuc Tran · TEX-KNOW · Synthetic textile experiment",
+    "details": "TEX-KNOW compares four tests by the expected reduction in decision error after accounting for cost. With six credits and a penalty of 0.03 per credit, the yarn test ranks first. Its expected error is 30.6% across both outcomes. If it detects no anomaly, the probability of fibre damage falls to 4.8% and weave imaging becomes the next proposal. Human-Centered Learning Mechanics (HCLM) keeps each test subject to review. Try the opposite outcome in the lab, then consider what would need replication on a new batch.",
+    "url": "https://github.com/kimphuctran/TEX-KNOW",
+    "lab": "https://kimphuctran.github.io/TEX-KNOW/"
+  },
+  {
     "id": "anomaly",
     "tag": "Explainable anomaly detection",
     "title": "Why does a motor at 57 °C need a review?",
