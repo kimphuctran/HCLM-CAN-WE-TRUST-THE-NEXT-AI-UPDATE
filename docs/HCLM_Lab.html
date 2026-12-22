@@ -95,7 +95,7 @@ function plotChart(id,key){
  ctx.clearRect(0,0,W,H);ctx.font='11px system-ui';ctx.lineWidth=1;
  for(let j=0;j<=4;j++){let v=max*j/4;ctx.strokeStyle='#e3e9ee';ctx.beginPath();ctx.moveTo(p.l,y(v));ctx.lineTo(W-p.r,y(v));ctx.stroke();ctx.fillStyle='#607386';ctx.textAlign='right';ctx.fillText(v.toFixed(2),p.l-6,y(v)+4)}
  for(let j=0;j<=3;j++){ctx.textAlign='center';ctx.fillText(j*20,x(j*20),H-8)}
- if(key==='risk'){ctx.strokeStyle=COLORS.risk;ctx.setLineDash([5,4]);ctx.beginPath();ctx.moveTo(p.l,y(config.cap));ctx.lineTo(W-p.r,y(config.cap));ctx.stroke();ctx.setLineDash([]);ctx.fillStyle=COLORS.risk;ctx.textAlign='right';ctx.fillText('limit',W-p.r,y(config.cap)-5)}
+ if(key==='risk'){ctx.strokeStyle=COLORS.risk;ctx.setLineDash([5,4]);ctx.beginPath();ctx.moveTo(p.l,y(config.cap));ctx.lineTo(W-p.r,y(config.cap));ctx.stroke();ctx.setLineDash([]);ctx.fillStyle=COLORS.risk;ctx.textAlign='right';ctx.fillText(({fr:'limite',vi:'giới hạn',nl:'grens'})[document.documentElement.lang]||'limit',W-p.r,y(config.cap)-5)}
  for(const m of MODES){ctx.strokeStyle=COLORS[m];ctx.fillStyle=COLORS[m];ctx.lineWidth=m==='hclm'?3:1.9;ctx.beginPath();series[m].forEach((e,i)=>i?ctx.lineTo(x(i),y(e[key])):ctx.moveTo(x(i),y(e[key])));ctx.stroke();ctx.beginPath();ctx.arc(x(n),y(series[m].at(-1)[key]),3.2,0,Math.PI*2);ctx.fill()}
 }
 function geometry(theta){
@@ -136,4 +136,636 @@ function render(){
  for(const [label,value,pass] of audit){let div=document.createElement('div');div.className='auditrow';let text=document.createElement('span');text.textContent=label+(label.includes('rate')?' · slack':'');let v=document.createElement('span');v.textContent=value;v.className=pass===true?'pass':pass===false?'fail':'';div.append(text,v);$('auditrows').append(div)}
 }
 reset();
-</script></body></html>
+</script>
+<script>
+/* Embedded language pack. Keep experiment state, references and exported data intact. */
+(() => {
+  'use strict';
+  const entries = {
+  "HCLM · Learning Mechanics Lab": [
+    "HCLM · Laboratoire de mécanique de l’apprentissage",
+    "HCLM · Phòng thí nghiệm cơ chế học",
+    "HCLM · Lab voor leermechanismen"
+  ],
+  "Research laboratory": [
+    "Laboratoire de recherche",
+    "Phòng nghiên cứu",
+    "Onderzoekslab"
+  ],
+  "Interactive lab": [
+    "Laboratoire interactif",
+    "Thí nghiệm tương tác",
+    "Interactief lab"
+  ],
+  "Mechanism": [
+    "Mécanisme",
+    "Cơ chế",
+    "Mechanisme"
+  ],
+  "Read paper ↗": [
+    "Lire l’article ↗",
+    "Đọc bài báo ↗",
+    "Lees het artikel ↗"
+  ],
+  "HUMAN-CENTERED LEARNING MECHANICS": [
+    "MÉCANIQUE DE L’APPRENTISSAGE CENTRÉE SUR L’HUMAIN",
+    "CƠ CHẾ HỌC LẤY CON NGƯỜI LÀM TRUNG TÂM",
+    "MENSGERICHTE LEERMECHANISMEN"
+  ],
+  "Learning under": [
+    "Apprendre sous",
+    "Học với các ràng buộc",
+    "Leren binnen"
+  ],
+  "human-defined constraints.": [
+    "contraintes définies par l’humain.",
+    "do con người xác định.",
+    "menselijke randvoorwaarden."
+  ],
+  "Explore how task progress, representation information, observability and protected risks jointly govern a model update.": [
+    "Explorez comment les progrès sur la tâche, l’information des représentations, l’observabilité et les risques protégés régissent ensemble la mise à jour d’un modèle.",
+    "Khám phá cách tiến độ nhiệm vụ, thông tin trong biểu diễn, khả năng quan sát và các rủi ro cần kiểm soát cùng chi phối việc cập nhật mô hình.",
+    "Ontdek hoe taakvoortgang, informatie in representaties, waarneembaarheid en bewaakte risico’s samen een modelupdate sturen."
+  ],
+  "Explore the simulator ↓": [
+    "Explorer le simulateur ↓",
+    "Khám phá mô phỏng ↓",
+    "Verken de simulator ↓"
+  ],
+  "CONTROLLED LEARNING": [
+    "APPRENTISSAGE CONTRÔLÉ",
+    "HỌC CÓ KIỂM SOÁT",
+    "GESTUURD LEREN"
+  ],
+  "● governed update": [
+    "● mise à jour encadrée",
+    "● cập nhật có kiểm soát",
+    "● gereguleerde update"
+  ],
+  "Task descent": [
+    "Descente de la perte",
+    "Giảm mất mát nhiệm vụ",
+    "Taakverlies verlagen"
+  ],
+  "Information request": [
+    "Demande d’information",
+    "Yêu cầu thông tin",
+    "Informatieverzoek"
+  ],
+  "Protected risk": [
+    "Risque protégé",
+    "Rủi ro cần kiểm soát",
+    "Bewaakt risico"
+  ],
+  "Admissible action": [
+    "Action admissible",
+    "Hành động khả thi",
+    "Toelaatbare actie"
+  ],
+  "Euclidean illustration of the general metric framework.": [
+    "Illustration euclidienne du cadre métrique général.",
+    "Minh họa Euclid cho khung mêtric tổng quát.",
+    "Euclidisch voorbeeld van het algemene metrische kader."
+  ],
+  "THE MECHANISM": [
+    "LE MÉCANISME",
+    "CƠ CHẾ",
+    "HET MECHANISME"
+  ],
+  "A reviewable learning loop": [
+    "Une boucle d’apprentissage vérifiable",
+    "Vòng lặp học có thể kiểm tra",
+    "Een toetsbare leercyclus"
+  ],
+  "Change the specification, not the outcome after the fact.": [
+    "Modifiez les spécifications sans retoucher le résultat a posteriori.",
+    "Thay đổi đặc tả, tránh sửa kết quả sau khi đã biết đầu ra.",
+    "Pas de specificatie aan en laat de uitkomst achteraf intact."
+  ],
+  "Human specification": [
+    "Spécification humaine",
+    "Đặc tả do con người đặt ra",
+    "Menselijke specificatie"
+  ],
+  "Task fraction κ · entropy request r · risk limit τ · budget B · permitted subspace": [
+    "Fraction de tâche κ · demande d’entropie r · limite de risque τ · budget B · sous-espace autorisé",
+    "Tỷ lệ nhiệm vụ κ · yêu cầu entropy r · giới hạn rủi ro τ · ngân sách B · không gian con cho phép",
+    "Taakfractie κ · entropieverzoek r · risicogrens τ · budget B · toegestane deelruimte"
+  ],
+  "Observe": [
+    "Observer",
+    "Quan sát",
+    "Waarnemen"
+  ],
+  "Task loss, covariance, protected risk": [
+    "Perte de tâche, covariance, risque protégé",
+    "Mất mát nhiệm vụ, hiệp phương sai, rủi ro cần kiểm soát",
+    "Taakverlies, covariantie, bewaakt risico"
+  ],
+  "Compute forces": [
+    "Calculer les forces",
+    "Tính lực",
+    "Krachten berekenen"
+  ],
+  "Gradients g, h, k and observable directions": [
+    "Gradients g, h, k et directions observables",
+    "Gradient g, h, k và các hướng quan sát được",
+    "Gradiënten g, h, k en waarneembare richtingen"
+  ],
+  "Check feasibility": [
+    "Vérifier la faisabilité",
+    "Kiểm tra tính khả thi",
+    "Haalbaarheid toetsen"
+  ],
+  "Intersect constraints and intervention budget": [
+    "Croiser contraintes et budget d’intervention",
+    "Tìm giao các ràng buộc với ngân sách can thiệp",
+    "Combineer beperkingen en interventiebudget"
+  ],
+  "Finite-step audit": [
+    "Contrôle du pas fini",
+    "Kiểm tra bước hữu hạn",
+    "Eindige stap toetsen"
+  ],
+  "Evaluate proposed update and authorization": [
+    "Évaluer la mise à jour proposée et l’autorisation",
+    "Đánh giá cập nhật đề xuất và quyền áp dụng",
+    "Beoordeel voorgestelde update en toestemming"
+  ],
+  "✓ Release update": [
+    "✓ Appliquer la mise à jour",
+    "✓ Áp dụng cập nhật",
+    "✓ Update vrijgeven"
+  ],
+  "Every declared check passes → observe again": [
+    "Tous les contrôles sont validés → observer à nouveau",
+    "Đạt mọi kiểm tra đã đặt → quan sát lại",
+    "Alle controles geslaagd → opnieuw waarnemen"
+  ],
+  "◼ Hold approved state": [
+    "◼ Conserver l’état approuvé",
+    "◼ Giữ trạng thái đã duyệt",
+    "◼ Goedgekeurde toestand behouden"
+  ],
+  "Conflict, rejected step or paused authorization → human review": [
+    "Conflit, pas rejeté ou autorisation suspendue → examen humain",
+    "Xung đột, bước bị từ chối hoặc tạm dừng cấp quyền → con người xem xét",
+    "Conflict, stap afgewezen of toestemming opgeschort → menselijke beoordeling"
+  ],
+  "INTERACTIVE EXPERIMENT": [
+    "EXPÉRIENCE INTERACTIVE",
+    "THÍ NGHIỆM TƯƠNG TÁC",
+    "INTERACTIEF EXPERIMENT"
+  ],
+  "Decision and feasibility lab": [
+    "Décision et faisabilité",
+    "Quyết định và tính khả thi",
+    "Beslissing en haalbaarheid"
+  ],
+  "Deterministic, two-parameter synthetic learning model.": [
+    "Modèle d’apprentissage synthétique déterministe à deux paramètres.",
+    "Mô hình học tất định mô phỏng với hai tham số.",
+    "Deterministisch synthetisch leermodel met twee parameters."
+  ],
+  "Balanced": [
+    "Équilibré",
+    "Cân bằng",
+    "Evenwichtig"
+  ],
+  "Strict risk": [
+    "Risque strict",
+    "Siết rủi ro",
+    "Strenge risicogrens"
+  ],
+  "Limited probe": [
+    "Sonde limitée",
+    "Giới hạn thăm dò",
+    "Beperkte meting"
+  ],
+  "Task preservation κ": [
+    "Préservation de la tâche κ",
+    "Bảo toàn nhiệm vụ κ",
+    "Taakbehoud κ"
+  ],
+  "Entropy decrease r": [
+    "Baisse d’entropie r",
+    "Mức giảm entropy r",
+    "Entropiedaling r"
+  ],
+  "Risk threshold τ": [
+    "Seuil de risque τ",
+    "Ngưỡng rủi ro τ",
+    "Risicodrempel τ"
+  ],
+  "Intervention budget B": [
+    "Budget d’intervention B",
+    "Ngân sách can thiệp B",
+    "Interventiebudget B"
+  ],
+  "Observable subspace": [
+    "Sous-espace observable",
+    "Không gian con quan sát được",
+    "Waarneembare deelruimte"
+  ],
+  "Full observable plane": [
+    "Plan observable complet",
+    "Toàn bộ mặt phẳng",
+    "Volledig waarneembaar vlak"
+  ],
+  "Only θ₁ observable": [
+    "Seul θ₁ observable",
+    "Chỉ quan sát θ₁",
+    "Alleen θ₁ waarneembaar"
+  ],
+  "Only θ₂ observable": [
+    "Seul θ₂ observable",
+    "Chỉ quan sát θ₂",
+    "Alleen θ₂ waarneembaar"
+  ],
+  "Release authority": [
+    "Droit d’application",
+    "Quyền áp dụng",
+    "Toestemming voor vrijgave"
+  ],
+  "Authorized": [
+    "Autorisé",
+    "Đã cấp quyền",
+    "Toegestaan"
+  ],
+  "Changing any specification resets comparison trajectories to the same initial state.": [
+    "Toute modification réinitialise les trajectoires comparées au même état initial.",
+    "Mọi thay đổi đặc tả đều đưa các quỹ đạo so sánh về cùng trạng thái ban đầu.",
+    "Elke wijziging zet alle vergelijkingscurven terug naar dezelfde begintoestand."
+  ],
+  "Run 60 updates": [
+    "Lancer 60 mises à jour",
+    "Chạy 60 lần cập nhật",
+    "60 updates uitvoeren"
+  ],
+  "Single step": [
+    "Un pas",
+    "Một bước",
+    "Eén stap"
+  ],
+  "Reset": [
+    "Réinitialiser",
+    "Đặt lại",
+    "Herstellen"
+  ],
+  "↓ Export current CSV": [
+    "↓ Exporter le CSV actuel",
+    "↓ Xuất CSV hiện tại",
+    "↓ Huidige CSV exporteren"
+  ],
+  "Task loss": [
+    "Perte de tâche",
+    "Mất mát nhiệm vụ",
+    "Taakverlies"
+  ],
+  "HCLM · lower is better": [
+    "HCLM · à minimiser",
+    "HCLM · càng thấp càng tốt",
+    "HCLM · lager is beter"
+  ],
+  "Entropy proxy": [
+    "Indicateur d’entropie",
+    "Đại lượng thay thế entropy",
+    "Entropie-indicator"
+  ],
+  "nats / coordinate": [
+    "nats / coordonnée",
+    "nat / tọa độ",
+    "nat / coördinaat"
+  ],
+  "Released updates": [
+    "Mises à jour appliquées",
+    "Cập nhật đã áp dụng",
+    "Vrijgegeven updates"
+  ],
+  "Admissible interventions": [
+    "Interventions admissibles",
+    "Can thiệp khả thi",
+    "Toelaatbare interventies"
+  ],
+  "Current state · next candidate": [
+    "État actuel · prochain candidat",
+    "Trạng thái hiện tại · ứng viên kế tiếp",
+    "Huidige toestand · volgende kandidaat"
+  ],
+  "Intervention halfspaces, budget disk and feasible region": [
+    "Demi-espaces d’intervention, disque budgétaire et région admissible",
+    "Nửa không gian can thiệp, hình tròn ngân sách và miền khả thi",
+    "Interventiehalfruimten, budgetschijf en haalbaar gebied"
+  ],
+  "Feasible region": [
+    "Région admissible",
+    "Miền khả thi",
+    "Haalbaar gebied"
+  ],
+  "Task": [
+    "Tâche",
+    "Nhiệm vụ",
+    "Taak"
+  ],
+  "Entropy": [
+    "Entropie",
+    "Entropy",
+    "Entropie"
+  ],
+  "Risk": [
+    "Risque",
+    "Rủi ro",
+    "Risico"
+  ],
+  "● proposal · ◆ candidate": [
+    "● proposition · ◆ candidat",
+    "● đề xuất · ◆ ứng viên",
+    "● voorstel · ◆ kandidaat"
+  ],
+  "Learning trajectories": [
+    "Trajectoires d’apprentissage",
+    "Quỹ đạo học",
+    "Leertrajecten"
+  ],
+  "Same initial model · same attempt count": [
+    "Même modèle initial · même nombre d’essais",
+    "Cùng mô hình ban đầu · cùng số lần thử",
+    "Zelfde beginmodel · evenveel pogingen"
+  ],
+  "Task-only": [
+    "Tâche seule",
+    "Chỉ nhiệm vụ",
+    "Alleen taak"
+  ],
+  "Fixed β": [
+    "β fixe",
+    "β cố định",
+    "Vaste β"
+  ],
+  "Task loss trajectory": [
+    "Évolution de la perte de tâche",
+    "Diễn biến mất mát nhiệm vụ",
+    "Verloop van taakverlies"
+  ],
+  "Entropy trajectory": [
+    "Évolution de l’entropie",
+    "Diễn biến entropy",
+    "Entropieverloop"
+  ],
+  "Protected risk trajectory and cap": [
+    "Évolution et plafond du risque protégé",
+    "Diễn biến và giới hạn rủi ro cần kiểm soát",
+    "Verloop en grens van bewaakt risico"
+  ],
+  "Update audit": [
+    "Contrôle de la mise à jour",
+    "Kiểm tra cập nhật",
+    "Updatecontrole"
+  ],
+  "Last attempted HCLM update": [
+    "Dernière tentative de mise à jour HCLM",
+    "Lần thử cập nhật HCLM gần nhất",
+    "Laatste HCLM-updatepoging"
+  ],
+  "RESEARCH CONTEXT": [
+    "CONTEXTE SCIENTIFIQUE",
+    "BỐI CẢNH NGHIÊN CỨU",
+    "ONDERZOEKSCONTEXT"
+  ],
+  "What this demonstration establishes": [
+    "Ce que montre cette démonstration",
+    "Mô phỏng này cho thấy điều gì",
+    "Wat deze demonstratie laat zien"
+  ],
+  "HCLM separates the information objective from protected outcomes. A fixed entropy penalty cannot enforce a risk threshold by itself; a feasible intervention may need to be declined when the requests conflict. This example evaluates known analytic functions, not a population-risk certificate or a reproduction of the paper's neural studies.": [
+    "HCLM distingue l’objectif d’information des résultats à protéger. Une pénalité d’entropie fixe ne suffit pas à imposer un seuil de risque. Des demandes contradictoires peuvent justifier le refus d’une intervention réalisable. Cet exemple évalue des fonctions analytiques connues. Il ne certifie pas le risque de population et ne reproduit pas les études neuronales de l’article.",
+    "HCLM tách mục tiêu thông tin khỏi các kết quả cần bảo vệ. Riêng mức phạt entropy cố định không thể bảo đảm ngưỡng rủi ro. Có thể phải từ chối can thiệp khả thi khi các yêu cầu xung đột. Ví dụ này đánh giá các hàm giải tích đã biết, không chứng nhận rủi ro tổng thể hay tái lập các nghiên cứu mạng nơ-ron trong bài báo.",
+    "HCLM scheidt het informatiedoel van de te beschermen uitkomsten. Een vaste entropiestraf kan op zichzelf geen risicogrens afdwingen. Tegenstrijdige eisen kunnen reden zijn om een haalbare interventie af te wijzen. Dit voorbeeld evalueert bekende analytische functies. Het certificeert geen populatierisico en reproduceert de neurale studies uit het artikel niet."
+  ],
+  "Reference": [
+    "Référence",
+    "Tài liệu tham khảo",
+    "Referentie"
+  ],
+  "Source code and reproduction instructions ↗": [
+    "Code et instructions de reproduction ↗",
+    "Mã nguồn và hướng dẫn tái lập ↗",
+    "Broncode en instructies voor reproductie ↗"
+  ],
+  "Research demonstrator · synthetic data only": [
+    "Démonstrateur de recherche · données synthétiques uniquement",
+    "Mô phỏng nghiên cứu · chỉ dùng dữ liệu tổng hợp",
+    "Onderzoeksdemo · uitsluitend synthetische gegevens"
+  ],
+  "Pause simulation": [
+    "Suspendre",
+    "Tạm dừng",
+    "Pauzeren"
+  ],
+  "Intersection exists": [
+    "Intersection non vide",
+    "Có giao điểm",
+    "Niet-lege doorsnede"
+  ],
+  "Empty intersection": [
+    "Intersection vide",
+    "Giao rỗng",
+    "Lege doorsnede"
+  ],
+  "Budget disk radius {0} · θ = ({1}) · {2}": [
+    "Rayon du disque budgétaire {0} · θ = ({1}) · {2}",
+    "Bán kính hình tròn ngân sách {0} · θ = ({1}) · {2}",
+    "Straal budgetschijf {0} · θ = ({1}) · {2}"
+  ],
+  "Candidate u = ({0})": [
+    "Candidat u = ({0})",
+    "Ứng viên u = ({0})",
+    "Kandidaat u = ({0})"
+  ],
+  "No admissible intervention in the declared space": [
+    "Aucune intervention admissible dans cet espace",
+    "Không có can thiệp khả thi trong không gian đã khai báo",
+    "Geen toelaatbare interventie in deze ruimte"
+  ],
+  "Ready — specify your constraints, then run or step.": [
+    "Prêt. Définissez les contraintes puis lancez le calcul ou avancez d’un pas.",
+    "Sẵn sàng. Đặt ràng buộc rồi chạy hoặc tiến một bước.",
+    "Klaar. Stel de beperkingen in en start of ga één stap verder."
+  ],
+  "Released — finite-update and authority checks passed.": [
+    "Mise à jour appliquée. Pas fini et autorisation validés.",
+    "Đã áp dụng. Bước hữu hạn và quyền áp dụng đều hợp lệ.",
+    "Vrijgegeven. Stap en toestemming goedgekeurd."
+  ],
+  "Held — task, entropy, risk and budget requirements conflict.": [
+    "Suspension. Les contraintes de tâche, d’entropie, de risque et de budget sont incompatibles.",
+    "Tạm giữ. Ràng buộc nhiệm vụ, entropy, rủi ro và ngân sách xung đột.",
+    "Tegengehouden. Taak-, entropie-, risico- en budgeteisen botsen."
+  ],
+  "Held — candidate failed finite-step audit.": [
+    "Suspension. Le candidat a échoué au contrôle du pas fini.",
+    "Tạm giữ. Ứng viên không đạt kiểm tra bước hữu hạn.",
+    "Tegengehouden. Kandidaat doorstaat de staptoets niet."
+  ],
+  "Held — release authority is paused.": [
+    "Suspension. L’autorisation est suspendue.",
+    "Tạm giữ. Quyền áp dụng tạm dừng.",
+    "Tegengehouden. Toestemming opgeschort."
+  ],
+  "Held — current state is outside the specified risk threshold.": [
+    "Suspension. Le risque actuel dépasse le seuil fixé.",
+    "Tạm giữ. Rủi ro hiện tại vượt ngưỡng đã đặt.",
+    "Tegengehouden. Huidig risico boven de ingestelde grens."
+  ],
+  "limit {0}": [
+    "limite {0}",
+    "giới hạn {0}",
+    "grens {0}"
+  ],
+  "{0} held": [
+    "{0} en attente",
+    "{0} bị giữ",
+    "{0} tegengehouden"
+  ],
+  "Attempt {0} / 60": [
+    "Essai {0} / 60",
+    "Lần thử {0} / 60",
+    "Poging {0} / 60"
+  ],
+  "Task rate · slack": [
+    "Taux de tâche · marge",
+    "Tốc độ nhiệm vụ · độ dư",
+    "Taaksnelheid · marge"
+  ],
+  "Entropy rate · slack": [
+    "Taux d’entropie · marge",
+    "Tốc độ entropy · độ dư",
+    "Entropiesnelheid · marge"
+  ],
+  "Risk rate · slack": [
+    "Taux de risque · marge",
+    "Tốc độ rủi ro · độ dư",
+    "Risicosnelheid · marge"
+  ],
+  "Passed": [
+    "Validé",
+    "Đạt",
+    "Geslaagd"
+  ],
+  "Rejected": [
+    "Rejeté",
+    "Bị từ chối",
+    "Afgewezen"
+  ],
+  "Not reached": [
+    "Non atteint",
+    "Chưa đến",
+    "Niet bereikt"
+  ],
+  "Paused": [
+    "Suspendu",
+    "Tạm dừng",
+    "Gepauzeerd"
+  ]
+};
+  const languages = ['en','fr','vi','nl'];
+  const storageKey = 'kpt-lab-language';
+  const requested = new URLSearchParams(location.search).get('lang');
+  let saved;
+  try { saved = localStorage.getItem(storageKey); } catch {}
+  let language = [requested, saved, 'en'].find(key => languages.includes(key));
+  const style = document.createElement('style');
+  style.textContent = `
+  #lab-languages {display:flex;align-items:center;justify-content:flex-end;gap:8px;
+    color:#14354a;background:#edf5f5;padding:6px clamp(12px,4vw,70px);border-bottom:1px solid #d5e6e6;
+    font:600 14px/1.45 system-ui,sans-serif;letter-spacing:normal;text-transform:none}
+  #lab-languages select {box-sizing:border-box;appearance:auto;width:auto;height:auto;min-width:0;
+    max-width:57vw;min-height:34px;font:inherit;color:#12344a;background:white;
+    margin:0;padding:4px 10px;border:1px solid #88abab;border-radius:6px;cursor:pointer}
+  #lab-languages select:focus-visible {outline:3px solid #008579;outline-offset:1px}
+  html:where(:not(:lang(en))) :is(h1,h2,h3,p,label,button,summary,th,td,a,span) {overflow-wrap:anywhere}
+  html:where(:not(:lang(en))) select {max-width:100%}
+  `;
+  document.head.append(style);
+  const bar = document.createElement('div');
+  bar.id = 'lab-languages';
+  bar.innerHTML = '<label for="lab-lang"></label><select id="lab-lang"><option lang="en" value="en">English</option><option lang="fr" value="fr">Français</option><option lang="vi" value="vi">Tiếng Việt</option><option lang="nl" value="nl">Nederlands</option></select>';
+  const picker = bar.lastElementChild;
+  document.body.prepend(bar);
+
+  // Numbered slots hold changing measurements and nested labels in live output.
+  const patterns = Object.keys(entries).filter(k=>k.includes('{0}')).map(k=>{
+    const re = k.split(/\{\d+\}/).map(s=>s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).join('(.+?)');
+    return [new RegExp('^'+re+'$'), entries[k]];
+  });
+  function translate(s) {
+    if (language === 'en' || !/[a-zA-Z]/.test(s)) return s;
+    const i = languages.indexOf(language)-1;
+    if (Object.hasOwn(entries,s)) return entries[s][i];
+    for (const [pattern, values] of patterns) {
+      const match = pattern.exec(s);
+      if (match) return values[i].replace(/\{(\d+)\}/g, (_,n)=>translate(match[1+Number(n)]));
+    }
+    return s;
+  }
+  const sources = new WeakMap();
+  function update(node,attr) {
+    const value = attr ? node.getAttribute(attr) : node.data;
+    if (!value || !/[a-zA-Z]/.test(value)) return;
+    if (!sources.has(node)) sources.set(node,{});
+    const memory = sources.get(node);
+    const original = memory[attr]?.last === value ? memory[attr].source : value;
+    const s = original.trim().replace(/\s+/g,' ');
+    const t = translate(s);
+    const last = t===s ? original : original.replace(/\S[\s\S]*\S|\S/,()=>t);
+    memory[attr] = {last,source:original};
+    if (value !== last) {
+      if (attr) node.setAttribute(attr,last);
+      else {
+        const owner = node.parentElement;
+        if (owner?.tagName==='OPTION' && !owner.hasAttribute('value')) owner.value=owner.value;
+        node.data=last;
+      }
+    }
+  }
+  const attrs = ['title','alt','placeholder','aria-label','aria-valuetext','content'];
+  function localize(node) {
+    if (node===bar || /^(SCRIPT|STYLE|NOSCRIPT|CODE|PRE)$/.test(node.tagName)) return;
+    if (node.nodeType===3) update(node,'');
+    if (node.nodeType!==1) return;
+    for (const attr of attrs) if (node.hasAttribute(attr)) update(node,attr);
+    for (const child of node.childNodes) localize(child);
+  }
+  const observer = new MutationObserver(records=>{
+    observer.disconnect();
+    for (const change of records) {
+      if (change.type==='childList') for (const child of change.addedNodes) localize(child);
+      else localize(change.target);
+    }
+    observe();
+  });
+  function observe() {
+    observer.observe(document.documentElement,{subtree:true,childList:true,characterData:true,attributeFilter:attrs});
+  }
+  function apply() {
+    observer.disconnect();
+    document.documentElement.lang = picker.value = language;
+    bar.firstChild.textContent = ['Language','Langue','Ngôn ngữ','Taal'][languages.indexOf(language)];
+    localize(document.documentElement);
+    observe();
+    render();
+  }
+  picker.addEventListener('change',()=>{
+    language = picker.value;
+    try { localStorage.setItem(storageKey,language); } catch {}
+    try {
+      const url = new URL(location.href);
+      url.searchParams.set('lang',language);
+      history.replaceState(history.state,'',url);
+    } catch {}
+    apply();
+  });
+  apply();
+})();
+</script>
+</body></html>

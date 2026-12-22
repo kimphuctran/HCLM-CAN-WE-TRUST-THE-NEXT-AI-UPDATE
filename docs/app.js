@@ -26,7 +26,7 @@ function plotChart(id,key){
  ctx.clearRect(0,0,W,H);ctx.font='11px system-ui';ctx.lineWidth=1;
  for(let j=0;j<=4;j++){let v=max*j/4;ctx.strokeStyle='#e3e9ee';ctx.beginPath();ctx.moveTo(p.l,y(v));ctx.lineTo(W-p.r,y(v));ctx.stroke();ctx.fillStyle='#607386';ctx.textAlign='right';ctx.fillText(v.toFixed(2),p.l-6,y(v)+4)}
  for(let j=0;j<=3;j++){ctx.textAlign='center';ctx.fillText(j*20,x(j*20),H-8)}
- if(key==='risk'){ctx.strokeStyle=COLORS.risk;ctx.setLineDash([5,4]);ctx.beginPath();ctx.moveTo(p.l,y(config.cap));ctx.lineTo(W-p.r,y(config.cap));ctx.stroke();ctx.setLineDash([]);ctx.fillStyle=COLORS.risk;ctx.textAlign='right';ctx.fillText('limit',W-p.r,y(config.cap)-5)}
+ if(key==='risk'){ctx.strokeStyle=COLORS.risk;ctx.setLineDash([5,4]);ctx.beginPath();ctx.moveTo(p.l,y(config.cap));ctx.lineTo(W-p.r,y(config.cap));ctx.stroke();ctx.setLineDash([]);ctx.fillStyle=COLORS.risk;ctx.textAlign='right';ctx.fillText(({fr:'limite',vi:'giới hạn',nl:'grens'})[document.documentElement.lang]||'limit',W-p.r,y(config.cap)-5)}
  for(const m of MODES){ctx.strokeStyle=COLORS[m];ctx.fillStyle=COLORS[m];ctx.lineWidth=m==='hclm'?3:1.9;ctx.beginPath();series[m].forEach((e,i)=>i?ctx.lineTo(x(i),y(e[key])):ctx.moveTo(x(i),y(e[key])));ctx.stroke();ctx.beginPath();ctx.arc(x(n),y(series[m].at(-1)[key]),3.2,0,Math.PI*2);ctx.fill()}
 }
 function geometry(theta){
