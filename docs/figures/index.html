@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Research in figures · Kim Phuc Tran</title>
-<meta name="description" content="Explore six research areas and 31 figures on HCLM, explainable AI, health, cognition, business analytics, innovation, strategy and cybersecurity.">
+<meta name="description" content="Explore six research areas and 32 figures on HCLM, explainable AI, health, cognition, business analytics, innovation, strategy and cybersecurity.">
 <link rel="preload" href="research-map.svg" as="image">
 <style>
 *{box-sizing:border-box}
@@ -95,7 +95,7 @@ html:has(#erpDialog[open]){overflow:hidden}
 <script>if(self!==top)document.documentElement.classList.add('embed')</script>
 </head>
 <body>
-<header><strong>Research in figures</strong><div class="links"><a href="./all.html">View all 31</a><a href="https://sites.google.com/view/kim-phuc-tran#h.c37eo3cqvhiy_l" target="_blank" rel="noopener">Kim Phuc Tran ↗</a></div></header>
+<header><strong>Research in figures</strong><div class="links"><a href="./all.html">View all 32</a><a href="https://sites.google.com/view/kim-phuc-tran#h.c37eo3cqvhiy_l" target="_blank" rel="noopener">Kim Phuc Tran ↗</a></div></header>
 <main class="overview">
 <nav class="toolbar" aria-label="Research figures">
 <div class="tools"><small id="count"></small><select aria-label="Choose a research figure" id="choice"></select></div>
@@ -137,15 +137,15 @@ html:has(#erpDialog[open]){overflow:hidden}
 <div><button id="erpClose" autofocus>← Back to ERP figure</button><a href="erp-review.html" target="_blank" rel="noopener">Full view ↗</a></div>
 <iframe id="erpFrame" title="ERP payment review dashboard"></iframe>
 </dialog>
-<script src="figures.js?v=31-tex-know"></script>
+<script src="figures.js?v=32-knit-mipst"></script>
 <script>
 const el=id=>document.getElementById(id), num=v=>String(v).padStart(2,'0');
-const titles=['HCLM · The decision','HCLM · Feasibility','AI sovereignty','Human–AI co-adaptation','Adaptive intelligence','Task-relative intelligence','TEX-KNOW · Scientific discovery','Explainable anomalies','Federated learning','AI supplier choice','Digital control',
+const titles=['HCLM · The decision','HCLM · Feasibility','AI sovereignty','Human–AI co-adaptation','Adaptive intelligence','Task-relative intelligence','TEX-KNOW · Textile inspection','MIPST-KNOW · Sequential testing','Explainable anomalies','Federated learning','AI supplier choice','Digital control',
   'Explainable AI by design','ML charts · Detection','ML charts · Diagnosis','ML charts · Selection',
   'Smart healthcare · ECG','Wearable technology','HCLM · UGent PhD',
   'Chatbot psychology','Cognitive friction','AI cognition · Access',
   "Business analytics · Pricing", "AI · Demand forecasts", "AI · Investment timing", "AI strategy · Delegation", "Creative output", "AI in marketing", "Critical infrastructure", "ERP payment review · Demo", "AI pilot · Business value", "Cyber incident recovery"];
-const sections={"0": "Learning and decisions", "7": "Industrial AI and control", "11": "Explainability and control charts", "15": "Health and smart textiles", "18": "Psychology and AI cognition", "21": "Business analytics", "23": "AI, innovation and strategy", "27": "Cybersecurity and AI governance"};
+const sections={"0": "Learning and decisions", "8": "Industrial AI and control", "12": "Explainability and control charts", "16": "Health and smart textiles", "19": "Psychology and AI cognition", "22": "Business analytics", "24": "AI, innovation and strategy", "28": "Cybersecurity and AI governance"};
 el('choice').append(new Option('Research overview','overview'));
 let group;
 figures.forEach((f,i)=>{
@@ -187,14 +187,14 @@ function show(i,remember=true){
   el('view').hidden=false;
   el('lab').textContent='Open lab';
   const f=figures[idx], ext=f.id;
-  el('choice').value=ext;el('count').textContent='Figure '+(idx===6?31:idx>6?idx:idx+1)+' of '+figures.length;
+  el('choice').value=ext;el('count').textContent='Figure '+(idx===6?31:idx===7?32:idx>7?idx-1:idx+1)+' of '+figures.length;
   el('question').textContent=f.title;el('message').textContent=f.caption;
   el('view').setAttribute('aria-label',f.alt);
   document.querySelectorAll('.panel img').forEach(image=>image.src=ext+'.svg');
   el('erpStart').hidden=ext!=='enterprise-security';
   el('lab').hidden=!f.lab||ext==='enterprise-security';el('lab').href=f.lab||f.url;el('source').href=f.url;
   el('source').textContent=ext==='ugent-hclm'?'HCLM preprint ↗':f.url.includes('arxiv.org')?'Preprint ↗':'Source ↗';
-  el('description').textContent=f.details;el('credit').textContent=f.sourceName+(idx<11 && ext!=='tex-know'?' · Kim Phuc Tran':'');
+  el('description').textContent=f.details;el('credit').textContent=f.sourceName+(idx<12 && ext!=='tex-know' && ext!=='mipst-know'?' · Kim Phuc Tran':'');
   el('more').open=false;
   for (const suffix of ['svg','png'])el(suffix).href=ext+'.'+suffix;
   el('open').href=new URL('./#'+ext,location.href);

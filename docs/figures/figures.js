@@ -67,14 +67,25 @@ const figures = [
   },
   {
     "id": "tex-know",
-    "tag": "TEX-KNOW · Scientific discovery",
-    "title": "Why did the woven composite lose strength?",
-    "caption": "XAI explains the choice of test. The researcher can approve it, defer it or challenge the result.",
-    "alt": "Fibre damage starts at 40%, weave distortion at 35% and a weak interface at 25%. A negative yarn test moves weave distortion into first place at 55.5%. The next proposed test is weave imaging.",
-    "sourceName": "Kim Phuc Tran · TEX-KNOW · Synthetic textile experiment",
-    "details": "TEX-KNOW compares four tests by the expected reduction in decision error after accounting for cost. With six credits and a penalty of 0.03 per credit, the yarn test ranks first. Its expected error is 30.6% across both outcomes. If it detects no anomaly, the probability of fibre damage falls to 4.8% and weave imaging becomes the next proposal. Human-Centered Learning Mechanics (HCLM) keeps each test subject to review. Try the opposite outcome in the lab, then consider what would need replication on a new batch.",
+    "tag": "TEX-KNOW · Textile inspection",
+    "title": "Can the same 403 errors lead to a different decision?",
+    "caption": "The knitting team keeps its predictions. A new access rule changes which earlier decisions it is expected to preserve.",
+    "alt": "Among 4,300 August records, the candidate loses 40 correct decisions against a replayed reference and 209 against a recomputed one. The audit upper bounds are 50 and 256. The limit is 86.",
+    "sourceName": "Kim Phuc Tran · TEX-KNOW · Testable Experiments & Knowledge",
+    "details": "The team consults construction before yarn to recover a fabric’s weight class. One reference buys construction first but uses only the messages the earlier procedure would have requested. The other chooses its tests again under the new rule. Both comparisons show lower priced loss for the candidate. Only the replay comparison also meets the 2% protection limit. Upper counts come from separate audits of one quarter of disagreements at a 5% error allowance. The access rule, prices and limit are experimental choices.",
     "url": "https://github.com/kimphuctran/TEX-KNOW",
     "lab": "https://kimphuctran.github.io/TEX-KNOW/"
+  },
+  {
+    "id": "mipst-know",
+    "tag": "MIPST-KNOW · Sequential testing",
+    "title": "How much are paired observations worth?",
+    "caption": "In a structured 60-test model, recording pairs lowers the smallest worst-case rate of lost correct decisions from 8.73% to 2.72%.",
+    "alt": "Under a four-credit cap, knowing pairs lowers the minimum worst-reference harm below the 4% limit. Individual test probabilities alone leave it above the limit.",
+    "sourceName": "Kim Phuc Tran · MIPST-KNOW · Multi-Incumbent Protection in Sequential Testing",
+    "details": "Three existing procedures use different paths through the same test menu. For each procedure, count cases it gets right that its replacement would miss, as a fraction of all cases. Protect the most affected procedure under the least favourable joint distribution consistent with the observations. Measured pairs restrict that distribution. The synthetic example has a four-credit cap and a sparse set of possible purchases. The lab also compares frozen policies on four public datasets.",
+    "url": "https://github.com/kimphuctran/MIPST-KNOW",
+    "lab": "https://kimphuctran.github.io/MIPST-KNOW/"
   },
   {
     "id": "anomaly",
