@@ -18,8 +18,18 @@ header{display:flex;gap:10px;justify-content:space-between;flex-wrap:wrap;font-s
 :focus-visible{outline:2px solid #b34226;outline-offset:3px}
 @media(max-width:700px){body{padding:10px;font-size:16px}nav{grid-template-columns:1fr}}
 @media print{body{padding:0}header,nav,section>div,details{display:none}h2{break-after:avoid}}
+
+#gallery-lang{width:auto;max-width:100%;font:600 14px/1.35 system-ui,sans-serif;cursor:pointer;border:1px solid #96b5ae;border-radius:6px;color:#075e5b;background:#fff;padding:7px;min-height:36px}
+.original-note{font-size:.92em;padding:.6em 0;line-height:1.55}
+.original-note[hidden]{display:none}
+header{flex-wrap:wrap;align-items:center}
+h1,h2,h3,p,a{overflow-wrap:anywhere}
+.translated-caption{border-left:3px solid #006e68;padding-left:1em}
+@media print{#gallery-lang{display:none}}
+
+section h3{margin:1rem 0 .4rem;line-height:1.35}
 </style></head>
-<body><header id="top"><a href="./">Interactive gallery</a><a href="https://sites.google.com/view/kim-phuc-tran">Kim Phuc Tran ↗</a></header><main>
+<body><header id="top"><a href="./">Interactive gallery</a><a href="https://sites.google.com/view/kim-phuc-tran">Kim Phuc Tran ↗</a><select id="gallery-lang" aria-label="Language"><option value="en" lang="en">English</option><option value="fr" lang="fr">Français</option><option value="nl" lang="nl">Nederlands</option><option value="vi" lang="vi">Tiếng Việt</option></select></header><main>
 <h1>Research in 32 figures</h1>
 <section id="overview" aria-label="Research overview">
  <a href="./#overview"><img width="1280" height="576" src="research-map.svg" alt="How can AI improve decisions under uncertainty while people and organisations retain the judgement and authority to change course?"></a>
@@ -121,4 +131,5 @@ header{display:flex;gap:10px;justify-content:space-between;flex-wrap:wrap;font-s
  <div><a href="./#ai-rollout">Interactive view</a><a href="https://github.com/kimphuctran/cybersecurity-engineering-for-ai-systems/blob/master/web/trust.js#L187-L216">Source ↗</a><a href="ai-rollout.svg" download>SVG</a><a href="ai-rollout.png" download>PNG</a><a href="#top">Topics ↑</a></div></section><section id="cyber-recovery" aria-label="Which orders can resume after an incident?">
  <a href="./#cyber-recovery"><img width="1060" height="580" src="cyber-recovery.svg" alt="Which orders can resume after an incident? Of 100 orders, four had already been fulfilled, 72 are ready, four more are cleared and 20 stay on hold. The modelled cost is €768 for a restricted restart versus €2,880 for pausing new releases."></a>
  <details><summary>How to read this figure</summary><p>The warehouse checks all 120 requests at €1 each. It then reconciles eight receipts at €6 each. Four orders were already fulfilled and four can now proceed. Twenty remain blocked because the data or permissions are insufficient. Each unserved order costs €30 in this example. All counts and costs describe one simulated shift.</p></details>
- <div><a href="./#cyber-recovery">Interactive view</a><a href="https://github.com/kimphuctran/cybersecurity-engineering-for-ai-systems/blob/master/web/recovery.js#L174-L207">Source ↗</a><a href="cyber-recovery.svg" download>SVG</a><a href="cyber-recovery.png" download>PNG</a><a href="#top">Topics ↑</a></div></section></main></body></html>
+ <div><a href="./#cyber-recovery">Interactive view</a><a href="https://github.com/kimphuctran/cybersecurity-engineering-for-ai-systems/blob/master/web/recovery.js#L174-L207">Source ↗</a><a href="cyber-recovery.svg" download>SVG</a><a href="cyber-recovery.png" download>PNG</a><a href="#top">Topics ↑</a></div></section></main><script src="gallery-i18n.js"></script>
+</body></html>

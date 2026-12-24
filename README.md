@@ -1,10 +1,14 @@
 # Human-Centered Learning Mechanics (HCLM)
 
+**English** · [Français](README.fr.md) · [Nederlands](README.nl.md) · [Tiếng Việt](README.vi.md)
+
 **Observable entropy control under protected-risk constraints**
 
 Kim Phuc Tran · ENSAIT – Université de Lille · GEMTEX
 
 [Read the paper](https://arxiv.org/abs/2605.22940v3) · [DOI](https://doi.org/10.48550/arXiv.2605.22940) · [Interactive laboratory (GitHub Pages)](https://kimphuctran.github.io/hclm/) · [Standalone HTML download](https://raw.githubusercontent.com/kimphuctran/hclm/master/docs/HCLM_Lab.html)
+
+[Explore the figures](https://kimphuctran.github.io/hclm/figures/) · [All figures](https://kimphuctran.github.io/hclm/figures/all.html)
 
 HCLM is a framework for governed model adaptation: information control is constrained by task progress, observable directions, protected outcomes, and human release authority.
 
