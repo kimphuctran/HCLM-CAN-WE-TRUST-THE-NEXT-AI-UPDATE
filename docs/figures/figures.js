@@ -82,8 +82,8 @@ const figures = [
     "title": "How much are paired observations worth?",
     "caption": "In a structured 60-test model, recording pairs lowers the smallest worst-case rate of lost correct decisions from 8.73% to 2.72%.",
     "alt": "Under a four-credit cap, knowing pairs lowers the minimum worst-reference harm below the 4% limit. Individual test probabilities alone leave it above the limit.",
-    "sourceName": "Kim Phuc Tran · MIPST-KNOW · Multi-Incumbent Protection in Sequential Testing",
-    "details": "Three existing procedures use different paths through the same test menu. For each procedure, count cases it gets right that its replacement would miss, as a fraction of all cases. Protect the most affected procedure under the least favourable joint distribution consistent with the observations. Measured pairs restrict that distribution. The synthetic example has a four-credit cap and a sparse set of possible purchases. The lab also compares frozen policies on four public datasets.",
+    "sourceName": "Kim Phuc Tran · Multi-Incumbent Protection in Sequential Testing (MIPST-KNOW)",
+    "details": "Multi-Incumbent Protection in Sequential Testing (MIPST) is the decision problem. KNOW stands for knowledge of dependence between test results when the policy is chosen. The software is called MIPST-KNOW. Three procedures share a four-credit cap in this synthetic example. For each one, divide the number of correct decisions lost by the total number of cases. The policy minimises the highest such rate under all compatible joint distributions. Observed pairs narrow the set of distributions.",
     "url": "https://github.com/kimphuctran/MIPST-KNOW",
     "lab": "https://kimphuctran.github.io/MIPST-KNOW/"
   },

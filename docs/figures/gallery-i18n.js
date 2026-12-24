@@ -478,19 +478,19 @@
    "MIPST-KNOW · Tests séquentiels",
    "Que valent les observations par paires ?",
    "Dans le modèle structuré à 60 tests, les paires abaissent de 8,73 % à 2,72 % le taux minimal de décisions correctes perdues dans le pire cas.",
-   "Pour chacune des trois procédures, divisez le nombre de bonnes réponses perdues par le nombre total de cas. Les paires observées restreignent les lois compatibles avec les données."
+   "MIPST signifie Multi-Incumbent Protection in Sequential Testing. KNOW abrège le mot anglais knowledge et désigne ce que l’on sait de la dépendance entre les résultats des tests au moment de choisir la politique. Le logiciel s’appelle MIPST-KNOW. Pour chacune des trois procédures, divisez le nombre de bonnes réponses perdues par le nombre total de cas. Les paires observées restreignent les lois compatibles avec les données."
   ],
   [
    "MIPST-KNOW · Sequentieel testen",
    "Hoeveel zijn gepaarde waarnemingen waard?",
    "In een gestructureerd model met 60 tests verlaagt registratie per paar het minimale verlies van juiste beslissingen in het slechtste geval van 8,73% naar 2,72%.",
-   "Deel voor elk van de drie procedures het aantal verloren juiste beslissingen door het totale aantal gevallen. De waargenomen paren beperken de mogelijke gezamenlijke verdelingen."
+   "MIPST staat voor Multi-Incumbent Protection in Sequential Testing. KNOW is een verkorting van knowledge en verwijst naar wat bij de keuze van de strategie bekend is over de samenhang tussen testuitslagen. De software heet MIPST-KNOW. Deel voor elk van de drie procedures het aantal verloren juiste beslissingen door het totale aantal gevallen. De waargenomen paren beperken de mogelijke gezamenlijke verdelingen."
   ],
   [
    "MIPST-KNOW · Thử nghiệm tuần tự",
    "Quan sát ghép cặp có giá trị bao nhiêu?",
    "Trong mô hình có cấu trúc gồm 60 phép thử, ghi nhận theo cặp giúp hạ tỷ lệ mất quyết định đúng tối thiểu trong trường hợp xấu nhất từ 8,73% xuống 2,72%.",
-   "Với mỗi quy trình trong ba quy trình, chia số quyết định đúng bị mất cho tổng số trường hợp. Các cặp quan sát giới hạn tập phân phối đồng thời phù hợp với dữ liệu."
+   "MIPST viết tắt của Multi-Incumbent Protection in Sequential Testing. KNOW rút gọn từ knowledge, chỉ những gì ta biết về quan hệ phụ thuộc giữa các kết quả đo khi chọn chính sách. Tên phần mềm là MIPST-KNOW. Với mỗi quy trình trong ba quy trình, chia số quyết định đúng bị mất cho tổng số trường hợp. Các cặp quan sát giới hạn tập phân phối đồng thời phù hợp với dữ liệu."
   ]
  ],
  "anomaly": [
