@@ -1,0 +1,298 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <title>FinQA</title>
+  <meta name="description" content="FinQA is a large-scale dataset with 2.8k financial reports for 8k Q&A pairs annotated by finance experts.">
+  <meta name="keywords" content="Natural Language Processing">
+  <meta name="author" content="FinQA">
+
+  <link rel="icon" href="dist/pic/favicon.ico">
+
+  <link rel="stylesheet" href="dist/css/bootstrap.css">
+  <link rel="stylesheet" href="dist/css/fonts.css">
+  <link rel="stylesheet" href="dist/css/custom.css">
+</head>
+
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark navbar-custom fixed-top">
+  <div class="container">
+    <a class="navbar-brand" href="index.html"><b>F<font size="2rem">IN</font>QA</font></b></a>
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#content" aria-controls="navbarsExample07" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="content">
+      <ul class="navbar-nav ml-auto">
+        <li class="nav-item active">
+          <a class="nav-link" href="index.html"><b>Home</b></a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="about.html">About</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="explore.html">Explore</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="challenge.html">Challenge</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="https://arxiv.org/abs/2109.00122" target="_blank">Paper</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="https://codalab.lisn.upsaclay.fr/competitions/1846" target="_blank">Public Test Leaderboard</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="https://codalab.lisn.upsaclay.fr/competitions/4138" target="_blank">Private Test Leaderboard</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="mailto:zhiyuchen@cs.ucsb.edu">Contact</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<div class="jumbotron">
+  <div class="container">
+    <h1 class="display-5 ucsb-blue">Meet F<font size="5rem">IN</font>QA!</h1>
+    <p class="lead ucsb-blue">A large-scale dataset with 2.8k financial reports for 8k Q&A pairs to study numerical reasoning with structured and unstructured evidence.</p>
+  </div>
+</div>
+
+<div class="container" align="justify">
+  <div class="row">
+    <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 thumb">
+      <h4>Why F<font size="3rem">IN</font>QA?</h4>
+      <hr>
+    </div>
+  </div>
+
+  <div class="row">
+    <div class="col-lg-3 col-md-3 col-sm-3 col-xs-3 thumb">
+      <div class="card">
+        <div class="card-body">
+          <img src="dist/pic/highquality.png" class="center" style="height:8rem; width:8rem;"/>
+          <br/>
+          <center><h5 class="card-title">HIGH-QUALITY</h5>
+            <p class="card-text"><font size="3rem">Financial experts from <u><a href="https://upwork.com">UpWork</a></u></font></p></center>
+        </div>
+      </div>
+      <br/>
+    </div>
+
+    <div class="col-lg-3 col-md-3 col-sm-3 col-xs-3 thumb">
+      <div class="card">
+        <div class="card-body">
+          <img src="dist/pic/largescale.png" class="center" style="height:8rem; width:8rem;"/>
+          <br/>
+          <center><h5 class="card-title">LARGE-SCALE</h5>
+            <p class="card-text"><font size="3rem"><b>2.7k</b> Financial reports as evidence
+              for <b>8k</b> experts annotated Q&A pairs for numerical reasoning.</font></p></center>
+        </div>
+      </div>
+      <br/>
+    </div>
+
+    <div class="col-lg-3 col-md-3 col-sm-3 col-xs-3 thumb">
+      <div class="card">
+        <div class="card-body">
+          <img src="dist/pic/logicbased.png" class="center" style="height:8rem; width:8rem;"/>
+          <br/>
+          <center><h5 class="card-title">FULL-EXPLAINABILITY</h5>
+            <p class="card-text"><font size="3rem">Fully-annotated reasoning programs & supporting facts.</font></p></center>
+        </div>
+      </div>
+      <br/>
+    </div>
+
+    <div class="col-lg-3 col-md-3 col-sm-3 col-xs-3 thumb">
+      <div class="card">
+        <div class="card-body">
+          <img src="dist/pic/xxx.png" class="center" style="height:8rem; width:8rem;"/>
+          <br/>
+          <center><h5 class="card-title">FINANCE-DOMAIN</h5>
+            <p class="card-text"><font size="3rem">Reasoning over financial reports. </font></p></center>
+        </div>
+      </div>
+      <br/>
+    </div>
+  </div>
+</div>
+
+<div class="container" align="justify">
+  <div class="row">
+    <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 thumb">
+      <h4>Explore</h4>
+      <hr>
+    </div>
+  </div>
+  <div class="row">
+    <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 thumb">
+      <h6> We have designed an interface for you to view the data, please click <u><a href="https://finqasite.github.io/explore.html">here</a></u> to explore the dataset and have fun! </h6>
+    </div>
+  </div>
+</div>
+<br/>
+
+<div class="container" align="justify">
+  <div class="row">
+    <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 thumb">
+      <h4>Example</h4>
+      <hr>
+    </div>
+  </div>
+  <div class="row">
+    <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 thumb">
+      <h6> In the task, you are given a financial report containing both text and table, the goal is to answer a question requiring numerical reasoning. An example is shown below:</h6>
+    </div>
+  </div>
+  <div class="row">
+    <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 thumb">
+      <img src="dist/pic/eg-intro.png" class="rounded img-fluid mx-auto d-block" style="width:70%;" />
+    </div>
+  </div>
+</div>
+
+<br>
+
+<div class="container" align="justify">
+  <div class="row">
+    <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 thumb">
+      <h4>Download (Train/Test Data, Code)</h4>
+      <hr>
+    </div>
+  </div>
+  <div class="row">
+    <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 thumb">
+      <h6> All the code and data are provided in <a href="https://github.com/czyssrs/FinQA"> <u>github</u></a>. 
+        The leaderboard for the public test set is hosted <a href="https://codalab.lisn.upsaclay.fr/competitions/1846"><u>here</u></a>. 
+        The leaderboard for the private test set is hosted <a href="https://codalab.lisn.upsaclay.fr/competitions/4138"><u>here</u></a></h6>
+    </div>
+  </div>
+</div>
+
+<br/>
+
+<div class="container" align="justify">
+  <div class="row">
+    <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 thumb">
+      <h4>Statistics</h4>
+      <hr>
+    </div>
+  </div>
+  <div class="row">
+    <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 thumb">
+      <h6> The basic statistics, the distribution of supporting fact sources, and the distribution of program steps of FinQA are as follows:  </h6>
+    </div>
+  </div>
+  <div class="row">
+    <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 thumb">
+      <img src="dist/pic/website-stat.png" class="rounded img-fluid mx-auto d-block" style="width:70%;" />
+    </div>
+  </div>
+</div>
+
+<br/>
+
+<div class="container" align="justify">
+  <div class="row">
+    <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 thumb">
+      <h4>Paper</h4>
+      <hr>
+    </div>
+  </div>
+
+  <div class="row">
+    <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 thumb">
+      <a href="https://arxiv.org/abs/2109.00122" target="_blank">
+        <img src="dist/pic/all-paper.png" class="rounded img-fluid mx-auto d-block" border="5"/>
+      </a>
+    </div>
+
+    <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 thumb">
+      <h6>Please cite our paper as below if you use the FinQA dataset.</h6>
+      <pre><code>
+        @inproceedings{chen2021finqa,
+          title={FinQA: A Dataset of Numerical Reasoning over Financial Data},
+          author={Chen, Zhiyu and Chen, Wenhu and Smiley, Charese and Shah, Sameena and Borova, Iana and Langdon, Dylan and Moussa, Reema and Beane, Matt and Huang, Ting-Hao and Routledge, Bryan R and others},
+          booktitle={Proceedings of the 2021 Conference on Empirical Methods in Natural Language Processing},
+          pages={3697--3711},
+          year={2021}
+        }
+      </code></pre>
+      </details>
+    </div>
+  </div>
+
+</div>
+
+<div class="container" align="justify">
+  <div class="row">
+      <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 thumb">
+        <h4>Acknowledgement</h4>
+        <hr>
+      </div>
+  </div>
+  <div>
+    We sincerely acknowledge Nancy Wang and Peter Zhong for releasing their <a href="https://developer.ibm.com/exchanges/data/all/fintabnet/">FinTabNet dataset</a>. 
+    </div>
+
+</div>
+
+<br/>
+
+<div class="container" align="justify">
+  <div class="row">
+    <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 thumb">
+      <h4>Contact</h4>
+      <hr>
+    </div>
+  </div>
+
+  <div class="row">
+    <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 thumb">
+      <a href="mailto:zhiyuchen@cs.ucsb.edu" target="_blank">
+        <img src="dist/pic/mail.png" class="center" style="height:5rem; width:5rem;"/>
+      </a>
+      <br/>
+      <center><h6>Have any questions or suggestions? Feel free to contact us!</h6></center>
+    </div>
+  </div>
+
+</div>
+
+<br/>
+
+<hr>
+
+<div class="container footer">
+  <div class="row">
+    <div class="col-lg-6 col-md-6 col-sm-6 col-xs-12 thumb">
+      <p>
+        Copyright &copy; UCSB NLP Group<br/>
+        2111 Henly Hall<br/>
+        University of California, Santa Barbara<br/>
+        Santa Barbara, CA 93106-5110
+      </p>
+    </div>
+
+    <div class="col-lg-6 col-md-6 col-sm-6 col-xs-12 thumb">
+      <p>
+        FinQA is produced by USCB NLP Lab.<br/>
+        The dataset is under a <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank">Creative Commons Attribution 4.0 International License</a>.<br/>
+        Contact the FinQA author by <a href="mailto:zhiyuchen@cs.ucsb.edu" target="_blank">zhiyuchen@cs.ucsb.edu</a>.
+      </p>
+    </div>
+  </div>
+</div>
+</body>
+
+<script src="https://code.jquery.com/jquery-3.2.1.slim.min.js" integrity="sha384-KJ3o2DKtIkvYIK3UENzmM7KCkRr/rE9/Qpg6aAZGJwFDMVNA/GpGFF93hXpG5KkN" crossorigin="anonymous"></script>
+<script>window.jQuery || document.write('<script src="js/jquery.min.js"><\/script>')</script>
+<script src="dist/js/bootstrap.js"></script>
+
+</html>

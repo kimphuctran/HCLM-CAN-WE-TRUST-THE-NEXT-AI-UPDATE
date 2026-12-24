@@ -1,0 +1,14 @@
+{
+  "frozen_utc": "2026-12-09T14:01:25.154036+00:00",
+  "stage": "Final pre-test unit amendment; zero held-out outputs exist. Prompt-identical development/calibration base calls reused, all memories/calibration rebuilt.",
+  "files": {
+    "src/experiment.py": "c65cda0ad9236757ba8c031ecf472ab44223686eb372cba86c07d548d32b8bc2",
+    "src/evaluation.py": "1cd7a228834d663b5d937336f76b1ee49c113c6fb77405360c4614d25cfddeb1",
+    "src/unit_normalization.py": "c9575769d893b392f113021e98c10d7f038e163878f83907204f9a6b491072ac",
+    "src/acquire_models.py": "b2ace8c15687c92a2ed750aa7c3c17ee8c7eae004b4d4f7fa3aca875ef91ae6c",
+    "data/acquire_and_audit.py": "021b825394ac8826522818191c2f766ae2a2dd6954442f39228930b089a4587e",
+    "prepared/protocol.json": "87f5332c4ddd4759e51294abcdfacac210be399b6a7288640e33e9dfd35b15c7",
+    "prepared/amendment.json": "b5f773987bbe01e480b224e4ea680ce028d363e7651ba14a11189cd474b46ab1"
+  },
+  "previous_manifest": "development_archive/pre_unit_amendment/prepared/run_source_manifest.json"
+}

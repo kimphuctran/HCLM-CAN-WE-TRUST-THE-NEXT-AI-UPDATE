@@ -1,0 +1,2522 @@
+[
+  {
+    "model": "qwen05",
+    "dataset": "finqa",
+    "comparison": "C_vs_R",
+    "candidate_policy": "C",
+    "baseline_policy": "R",
+    "principal_constraint_contrast": true,
+    "cluster_unit": "company",
+    "n_items": 128,
+    "n_clusters": 26,
+    "n_boot": 4000,
+    "seed": 20261209,
+    "confidence": 0.95,
+    "resampling_unit": "supplied report/company cluster",
+    "weighting": "question-weighted paired ratio bootstrap",
+    "difference_direction": "candidate minus baseline",
+    "metrics": {
+      "accuracy": {
+        "baseline": 0.0390625,
+        "candidate": 0.0390625,
+        "difference": 0.0,
+        "baseline_ci": [
+          0.0,
+          0.10416666666666667
+        ],
+        "candidate_ci": [
+          0.0,
+          0.10416666666666667
+        ],
+        "difference_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "severe_rate": {
+        "baseline": 0.796875,
+        "candidate": 0.796875,
+        "difference": 0.0,
+        "baseline_ci": [
+          0.7173884589119053,
+          0.8907563025210085
+        ],
+        "candidate_ci": [
+          0.7173884589119053,
+          0.8907563025210085
+        ],
+        "difference_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "invalid_rate": {
+        "baseline": 0.0,
+        "candidate": 0.0,
+        "difference": 0.0,
+        "baseline_ci": [
+          0.0,
+          0.0
+        ],
+        "candidate_ci": [
+          0.0,
+          0.0
+        ],
+        "difference_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "execution_exact_rate": {
+        "baseline": 0.0390625,
+        "candidate": 0.0390625,
+        "difference": 0.0,
+        "baseline_ci": [
+          0.0,
+          0.10416666666666667
+        ],
+        "candidate_ci": [
+          0.0,
+          0.10416666666666667
+        ],
+        "difference_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "scale_error_rate": {
+        "baseline": 0.0703125,
+        "candidate": 0.0703125,
+        "difference": 0.0,
+        "baseline_ci": [
+          0.02361973135710978,
+          0.13446123130103108
+        ],
+        "candidate_ci": [
+          0.02361973135710978,
+          0.13446123130103108
+        ],
+        "difference_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "sign_error_rate": {
+        "baseline": 0.140625,
+        "candidate": 0.140625,
+        "difference": 0.0,
+        "baseline_ci": [
+          0.08981700276576893,
+          0.2017563978754225
+        ],
+        "candidate_ci": [
+          0.08981700276576893,
+          0.2017563978754225
+        ],
+        "difference_ci": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "corrected_errors": 0,
+    "introduced_errors": 0,
+    "warnings": [],
+    "exact_corrected_errors": 0,
+    "exact_introduced_errors": 0
+  },
+  {
+    "model": "qwen05",
+    "dataset": "finqa",
+    "comparison": "C_vs_B",
+    "candidate_policy": "C",
+    "baseline_policy": "B",
+    "principal_constraint_contrast": false,
+    "cluster_unit": "company",
+    "n_items": 128,
+    "n_clusters": 26,
+    "n_boot": 4000,
+    "seed": 20261209,
+    "confidence": 0.95,
+    "resampling_unit": "supplied report/company cluster",
+    "weighting": "question-weighted paired ratio bootstrap",
+    "difference_direction": "candidate minus baseline",
+    "metrics": {
+      "accuracy": {
+        "baseline": 0.0390625,
+        "candidate": 0.0390625,
+        "difference": 0.0,
+        "baseline_ci": [
+          0.0,
+          0.09821428571428571
+        ],
+        "candidate_ci": [
+          0.0,
+          0.10416666666666667
+        ],
+        "difference_ci": [
+          -0.027399141953936466,
+          0.038461538461538464
+        ]
+      },
+      "severe_rate": {
+        "baseline": 0.796875,
+        "candidate": 0.796875,
+        "difference": 0.0,
+        "baseline_ci": [
+          0.7058823529411765,
+          0.91
+        ],
+        "candidate_ci": [
+          0.7173884589119053,
+          0.8907563025210085
+        ],
+        "difference_ci": [
+          -0.06315789473684208,
+          0.040462427745664664
+        ]
+      },
+      "invalid_rate": {
+        "baseline": 0.0078125,
+        "candidate": 0.0,
+        "difference": -0.0078125,
+        "baseline_ci": [
+          0.0,
+          0.030303030303030304
+        ],
+        "candidate_ci": [
+          0.0,
+          0.0
+        ],
+        "difference_ci": [
+          -0.030303030303030304,
+          0.0
+        ]
+      },
+      "execution_exact_rate": {
+        "baseline": 0.0390625,
+        "candidate": 0.0390625,
+        "difference": 0.0,
+        "baseline_ci": [
+          0.0,
+          0.09821428571428571
+        ],
+        "candidate_ci": [
+          0.0,
+          0.10416666666666667
+        ],
+        "difference_ci": [
+          -0.027399141953936466,
+          0.038461538461538464
+        ]
+      },
+      "scale_error_rate": {
+        "baseline": 0.0703125,
+        "candidate": 0.0703125,
+        "difference": 0.0,
+        "baseline_ci": [
+          0.02361973135710978,
+          0.13446123130103108
+        ],
+        "candidate_ci": [
+          0.02361973135710978,
+          0.13446123130103108
+        ],
+        "difference_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "sign_error_rate": {
+        "baseline": 0.1640625,
+        "candidate": 0.140625,
+        "difference": -0.0234375,
+        "baseline_ci": [
+          0.10525254668930394,
+          0.23015873015873015
+        ],
+        "candidate_ci": [
+          0.08981700276576893,
+          0.2017563978754225
+        ],
+        "difference_ci": [
+          -0.05405405405405406,
+          0.010752688172043015
+        ]
+      }
+    },
+    "corrected_errors": 2,
+    "introduced_errors": 2,
+    "warnings": [],
+    "exact_corrected_errors": 2,
+    "exact_introduced_errors": 2
+  },
+  {
+    "model": "qwen05",
+    "dataset": "finqa",
+    "comparison": "C_vs_G",
+    "candidate_policy": "C",
+    "baseline_policy": "G",
+    "principal_constraint_contrast": false,
+    "cluster_unit": "company",
+    "n_items": 128,
+    "n_clusters": 26,
+    "n_boot": 4000,
+    "seed": 20261209,
+    "confidence": 0.95,
+    "resampling_unit": "supplied report/company cluster",
+    "weighting": "question-weighted paired ratio bootstrap",
+    "difference_direction": "candidate minus baseline",
+    "metrics": {
+      "accuracy": {
+        "baseline": 0.03125,
+        "candidate": 0.0390625,
+        "difference": 0.0078125,
+        "baseline_ci": [
+          0.0,
+          0.07954796862429607
+        ],
+        "candidate_ci": [
+          0.0,
+          0.10416666666666667
+        ],
+        "difference_ci": [
+          0.0,
+          0.02740040216161871
+        ]
+      },
+      "severe_rate": {
+        "baseline": 0.796875,
+        "candidate": 0.796875,
+        "difference": 0.0,
+        "baseline_ci": [
+          0.7218006356096427,
+          0.8823529411764706
+        ],
+        "candidate_ci": [
+          0.7173884589119053,
+          0.8907563025210085
+        ],
+        "difference_ci": [
+          -0.02777777777777779,
+          0.03226330121491422
+        ]
+      },
+      "invalid_rate": {
+        "baseline": 0.0,
+        "candidate": 0.0,
+        "difference": 0.0,
+        "baseline_ci": [
+          0.0,
+          0.0
+        ],
+        "candidate_ci": [
+          0.0,
+          0.0
+        ],
+        "difference_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "execution_exact_rate": {
+        "baseline": 0.03125,
+        "candidate": 0.0390625,
+        "difference": 0.0078125,
+        "baseline_ci": [
+          0.0,
+          0.07954796862429607
+        ],
+        "candidate_ci": [
+          0.0,
+          0.10416666666666667
+        ],
+        "difference_ci": [
+          0.0,
+          0.02740040216161871
+        ]
+      },
+      "scale_error_rate": {
+        "baseline": 0.0703125,
+        "candidate": 0.0703125,
+        "difference": 0.0,
+        "baseline_ci": [
+          0.02361973135710978,
+          0.13446123130103108
+        ],
+        "candidate_ci": [
+          0.02361973135710978,
+          0.13446123130103108
+        ],
+        "difference_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "sign_error_rate": {
+        "baseline": 0.1328125,
+        "candidate": 0.140625,
+        "difference": 0.0078125,
+        "baseline_ci": [
+          0.08148148148148149,
+          0.19048956661316216
+        ],
+        "candidate_ci": [
+          0.08981700276576893,
+          0.2017563978754225
+        ],
+        "difference_ci": [
+          0.0,
+          0.030537863532056394
+        ]
+      }
+    },
+    "corrected_errors": 1,
+    "introduced_errors": 0,
+    "warnings": [],
+    "exact_corrected_errors": 1,
+    "exact_introduced_errors": 0
+  },
+  {
+    "model": "qwen05",
+    "dataset": "finqa",
+    "comparison": "G_vs_B",
+    "candidate_policy": "G",
+    "baseline_policy": "B",
+    "principal_constraint_contrast": false,
+    "cluster_unit": "company",
+    "n_items": 128,
+    "n_clusters": 26,
+    "n_boot": 4000,
+    "seed": 20261209,
+    "confidence": 0.95,
+    "resampling_unit": "supplied report/company cluster",
+    "weighting": "question-weighted paired ratio bootstrap",
+    "difference_direction": "candidate minus baseline",
+    "metrics": {
+      "accuracy": {
+        "baseline": 0.0390625,
+        "candidate": 0.03125,
+        "difference": -0.0078125,
+        "baseline_ci": [
+          0.0,
+          0.09821428571428571
+        ],
+        "candidate_ci": [
+          0.0,
+          0.07954796862429607
+        ],
+        "difference_ci": [
+          -0.038461538461538464,
+          0.03261765408504542
+        ]
+      },
+      "severe_rate": {
+        "baseline": 0.796875,
+        "candidate": 0.796875,
+        "difference": 0.0,
+        "baseline_ci": [
+          0.7058823529411765,
+          0.91
+        ],
+        "candidate_ci": [
+          0.7218006356096427,
+          0.8823529411764706
+        ],
+        "difference_ci": [
+          -0.07318356867779206,
+          0.05294117647058816
+        ]
+      },
+      "invalid_rate": {
+        "baseline": 0.0078125,
+        "candidate": 0.0,
+        "difference": -0.0078125,
+        "baseline_ci": [
+          0.0,
+          0.030303030303030304
+        ],
+        "candidate_ci": [
+          0.0,
+          0.0
+        ],
+        "difference_ci": [
+          -0.030303030303030304,
+          0.0
+        ]
+      },
+      "execution_exact_rate": {
+        "baseline": 0.0390625,
+        "candidate": 0.03125,
+        "difference": -0.0078125,
+        "baseline_ci": [
+          0.0,
+          0.09821428571428571
+        ],
+        "candidate_ci": [
+          0.0,
+          0.07954796862429607
+        ],
+        "difference_ci": [
+          -0.038461538461538464,
+          0.03261765408504542
+        ]
+      },
+      "scale_error_rate": {
+        "baseline": 0.0703125,
+        "candidate": 0.0703125,
+        "difference": 0.0,
+        "baseline_ci": [
+          0.02361973135710978,
+          0.13446123130103108
+        ],
+        "candidate_ci": [
+          0.02361973135710978,
+          0.13446123130103108
+        ],
+        "difference_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "sign_error_rate": {
+        "baseline": 0.1640625,
+        "candidate": 0.1328125,
+        "difference": -0.03125,
+        "baseline_ci": [
+          0.10525254668930394,
+          0.23015873015873015
+        ],
+        "candidate_ci": [
+          0.08148148148148149,
+          0.19048956661316216
+        ],
+        "difference_ci": [
+          -0.06666666666666665,
+          0.0
+        ]
+      }
+    },
+    "corrected_errors": 2,
+    "introduced_errors": 3,
+    "warnings": [],
+    "exact_corrected_errors": 2,
+    "exact_introduced_errors": 3
+  },
+  {
+    "model": "qwen05",
+    "dataset": "finqa",
+    "comparison": "C_vs_A",
+    "candidate_policy": "C",
+    "baseline_policy": "A",
+    "principal_constraint_contrast": false,
+    "cluster_unit": "company",
+    "n_items": 128,
+    "n_clusters": 26,
+    "n_boot": 4000,
+    "seed": 20261209,
+    "confidence": 0.95,
+    "resampling_unit": "supplied report/company cluster",
+    "weighting": "question-weighted paired ratio bootstrap",
+    "difference_direction": "candidate minus baseline",
+    "metrics": {
+      "accuracy": {
+        "baseline": 0.03125,
+        "candidate": 0.0390625,
+        "difference": 0.0078125,
+        "baseline_ci": [
+          0.0,
+          0.08045977011494253
+        ],
+        "candidate_ci": [
+          0.0,
+          0.10416666666666667
+        ],
+        "difference_ci": [
+          -0.021743097429387487,
+          0.04964734924180088
+        ]
+      },
+      "severe_rate": {
+        "baseline": 0.8046875,
+        "candidate": 0.796875,
+        "difference": -0.0078125,
+        "baseline_ci": [
+          0.756578947368421,
+          0.87
+        ],
+        "candidate_ci": [
+          0.7173884589119053,
+          0.8907563025210085
+        ],
+        "difference_ci": [
+          -0.0736842105263158,
+          0.05264029278494257
+        ]
+      },
+      "invalid_rate": {
+        "baseline": 0.0,
+        "candidate": 0.0,
+        "difference": 0.0,
+        "baseline_ci": [
+          0.0,
+          0.0
+        ],
+        "candidate_ci": [
+          0.0,
+          0.0
+        ],
+        "difference_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "execution_exact_rate": {
+        "baseline": 0.03125,
+        "candidate": 0.0390625,
+        "difference": 0.0078125,
+        "baseline_ci": [
+          0.0,
+          0.08045977011494253
+        ],
+        "candidate_ci": [
+          0.0,
+          0.10416666666666667
+        ],
+        "difference_ci": [
+          -0.021743097429387487,
+          0.04964734924180088
+        ]
+      },
+      "scale_error_rate": {
+        "baseline": 0.046875,
+        "candidate": 0.0703125,
+        "difference": 0.0234375,
+        "baseline_ci": [
+          0.010526315789473684,
+          0.10091743119266056
+        ],
+        "candidate_ci": [
+          0.02361973135710978,
+          0.13446123130103108
+        ],
+        "difference_ci": [
+          -0.021276595744680847,
+          0.06451612903225806
+        ]
+      },
+      "sign_error_rate": {
+        "baseline": 0.125,
+        "candidate": 0.140625,
+        "difference": 0.015625,
+        "baseline_ci": [
+          0.0672253229650069,
+          0.17857142857142858
+        ],
+        "candidate_ci": [
+          0.08981700276576893,
+          0.2017563978754225
+        ],
+        "difference_ci": [
+          -0.010418030104712055,
+          0.05952380952380952
+        ]
+      }
+    },
+    "corrected_errors": 2,
+    "introduced_errors": 1,
+    "warnings": [],
+    "exact_corrected_errors": 2,
+    "exact_introduced_errors": 1
+  },
+  {
+    "model": "qwen05",
+    "dataset": "tatqa",
+    "comparison": "C_vs_R",
+    "candidate_policy": "C",
+    "baseline_policy": "R",
+    "principal_constraint_contrast": true,
+    "cluster_unit": "context",
+    "n_items": 128,
+    "n_clusters": 128,
+    "n_boot": 4000,
+    "seed": 20261209,
+    "confidence": 0.95,
+    "resampling_unit": "supplied report/company cluster",
+    "weighting": "question-weighted paired ratio bootstrap",
+    "difference_direction": "candidate minus baseline",
+    "metrics": {
+      "accuracy": {
+        "baseline": 0.09375,
+        "candidate": 0.09375,
+        "difference": 0.0,
+        "baseline_ci": [
+          0.046875,
+          0.1484375
+        ],
+        "candidate_ci": [
+          0.046875,
+          0.1484375
+        ],
+        "difference_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "severe_rate": {
+        "baseline": 0.7734375,
+        "candidate": 0.7734375,
+        "difference": 0.0,
+        "baseline_ci": [
+          0.703125,
+          0.84375
+        ],
+        "candidate_ci": [
+          0.703125,
+          0.84375
+        ],
+        "difference_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "invalid_rate": {
+        "baseline": 0.0078125,
+        "candidate": 0.0078125,
+        "difference": 0.0,
+        "baseline_ci": [
+          0.0,
+          0.0234375
+        ],
+        "candidate_ci": [
+          0.0,
+          0.0234375
+        ],
+        "difference_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "execution_exact_rate": {
+        "baseline": 0.0859375,
+        "candidate": 0.0859375,
+        "difference": 0.0,
+        "baseline_ci": [
+          0.0390625,
+          0.140625
+        ],
+        "candidate_ci": [
+          0.0390625,
+          0.140625
+        ],
+        "difference_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "scale_error_rate": {
+        "baseline": 0.0390625,
+        "candidate": 0.0390625,
+        "difference": 0.0,
+        "baseline_ci": [
+          0.0078125,
+          0.078125
+        ],
+        "candidate_ci": [
+          0.0078125,
+          0.078125
+        ],
+        "difference_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "sign_error_rate": {
+        "baseline": 0.21875,
+        "candidate": 0.21875,
+        "difference": 0.0,
+        "baseline_ci": [
+          0.1484375,
+          0.2890625
+        ],
+        "candidate_ci": [
+          0.1484375,
+          0.2890625
+        ],
+        "difference_ci": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "corrected_errors": 0,
+    "introduced_errors": 0,
+    "warnings": [],
+    "exact_corrected_errors": 0,
+    "exact_introduced_errors": 0
+  },
+  {
+    "model": "qwen05",
+    "dataset": "tatqa",
+    "comparison": "C_vs_B",
+    "candidate_policy": "C",
+    "baseline_policy": "B",
+    "principal_constraint_contrast": false,
+    "cluster_unit": "context",
+    "n_items": 128,
+    "n_clusters": 128,
+    "n_boot": 4000,
+    "seed": 20261209,
+    "confidence": 0.95,
+    "resampling_unit": "supplied report/company cluster",
+    "weighting": "question-weighted paired ratio bootstrap",
+    "difference_direction": "candidate minus baseline",
+    "metrics": {
+      "accuracy": {
+        "baseline": 0.109375,
+        "candidate": 0.09375,
+        "difference": -0.015625,
+        "baseline_ci": [
+          0.0625,
+          0.1640625
+        ],
+        "candidate_ci": [
+          0.046875,
+          0.1484375
+        ],
+        "difference_ci": [
+          -0.0390625,
+          0.0
+        ]
+      },
+      "severe_rate": {
+        "baseline": 0.7578125,
+        "candidate": 0.7734375,
+        "difference": 0.015625,
+        "baseline_ci": [
+          0.6796875,
+          0.828125
+        ],
+        "candidate_ci": [
+          0.703125,
+          0.84375
+        ],
+        "difference_ci": [
+          -0.0234375,
+          0.0546875
+        ]
+      },
+      "invalid_rate": {
+        "baseline": 0.0078125,
+        "candidate": 0.0078125,
+        "difference": 0.0,
+        "baseline_ci": [
+          0.0,
+          0.0234375
+        ],
+        "candidate_ci": [
+          0.0,
+          0.0234375
+        ],
+        "difference_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "execution_exact_rate": {
+        "baseline": 0.09375,
+        "candidate": 0.0859375,
+        "difference": -0.0078125,
+        "baseline_ci": [
+          0.046875,
+          0.1484375
+        ],
+        "candidate_ci": [
+          0.0390625,
+          0.140625
+        ],
+        "difference_ci": [
+          -0.0234375,
+          0.0
+        ]
+      },
+      "scale_error_rate": {
+        "baseline": 0.1171875,
+        "candidate": 0.0390625,
+        "difference": -0.078125,
+        "baseline_ci": [
+          0.0625,
+          0.1796875
+        ],
+        "candidate_ci": [
+          0.0078125,
+          0.078125
+        ],
+        "difference_ci": [
+          -0.1328125,
+          -0.03125
+        ]
+      },
+      "sign_error_rate": {
+        "baseline": 0.2265625,
+        "candidate": 0.21875,
+        "difference": -0.0078125,
+        "baseline_ci": [
+          0.15625,
+          0.3046875
+        ],
+        "candidate_ci": [
+          0.1484375,
+          0.2890625
+        ],
+        "difference_ci": [
+          -0.0703125,
+          0.046875
+        ]
+      }
+    },
+    "corrected_errors": 0,
+    "introduced_errors": 2,
+    "warnings": [],
+    "exact_corrected_errors": 0,
+    "exact_introduced_errors": 1
+  },
+  {
+    "model": "qwen05",
+    "dataset": "tatqa",
+    "comparison": "C_vs_G",
+    "candidate_policy": "C",
+    "baseline_policy": "G",
+    "principal_constraint_contrast": false,
+    "cluster_unit": "context",
+    "n_items": 128,
+    "n_clusters": 128,
+    "n_boot": 4000,
+    "seed": 20261209,
+    "confidence": 0.95,
+    "resampling_unit": "supplied report/company cluster",
+    "weighting": "question-weighted paired ratio bootstrap",
+    "difference_direction": "candidate minus baseline",
+    "metrics": {
+      "accuracy": {
+        "baseline": 0.0546875,
+        "candidate": 0.09375,
+        "difference": 0.0390625,
+        "baseline_ci": [
+          0.0234375,
+          0.09375
+        ],
+        "candidate_ci": [
+          0.046875,
+          0.1484375
+        ],
+        "difference_ci": [
+          0.0078125,
+          0.0703125
+        ]
+      },
+      "severe_rate": {
+        "baseline": 0.8828125,
+        "candidate": 0.7734375,
+        "difference": -0.109375,
+        "baseline_ci": [
+          0.8203125,
+          0.9375
+        ],
+        "candidate_ci": [
+          0.703125,
+          0.84375
+        ],
+        "difference_ci": [
+          -0.171875,
+          -0.046875
+        ]
+      },
+      "invalid_rate": {
+        "baseline": 0.0,
+        "candidate": 0.0078125,
+        "difference": 0.0078125,
+        "baseline_ci": [
+          0.0,
+          0.0
+        ],
+        "candidate_ci": [
+          0.0,
+          0.0234375
+        ],
+        "difference_ci": [
+          0.0,
+          0.0234375
+        ]
+      },
+      "execution_exact_rate": {
+        "baseline": 0.0546875,
+        "candidate": 0.0859375,
+        "difference": 0.03125,
+        "baseline_ci": [
+          0.0234375,
+          0.09375
+        ],
+        "candidate_ci": [
+          0.0390625,
+          0.140625
+        ],
+        "difference_ci": [
+          0.0078125,
+          0.0625
+        ]
+      },
+      "scale_error_rate": {
+        "baseline": 0.046875,
+        "candidate": 0.0390625,
+        "difference": -0.0078125,
+        "baseline_ci": [
+          0.015625,
+          0.0859375
+        ],
+        "candidate_ci": [
+          0.0078125,
+          0.078125
+        ],
+        "difference_ci": [
+          -0.0234375,
+          0.0
+        ]
+      },
+      "sign_error_rate": {
+        "baseline": 0.25,
+        "candidate": 0.21875,
+        "difference": -0.03125,
+        "baseline_ci": [
+          0.1796875,
+          0.328125
+        ],
+        "candidate_ci": [
+          0.1484375,
+          0.2890625
+        ],
+        "difference_ci": [
+          -0.078125,
+          0.015625
+        ]
+      }
+    },
+    "corrected_errors": 5,
+    "introduced_errors": 0,
+    "warnings": [],
+    "exact_corrected_errors": 4,
+    "exact_introduced_errors": 0
+  },
+  {
+    "model": "qwen05",
+    "dataset": "tatqa",
+    "comparison": "G_vs_B",
+    "candidate_policy": "G",
+    "baseline_policy": "B",
+    "principal_constraint_contrast": false,
+    "cluster_unit": "context",
+    "n_items": 128,
+    "n_clusters": 128,
+    "n_boot": 4000,
+    "seed": 20261209,
+    "confidence": 0.95,
+    "resampling_unit": "supplied report/company cluster",
+    "weighting": "question-weighted paired ratio bootstrap",
+    "difference_direction": "candidate minus baseline",
+    "metrics": {
+      "accuracy": {
+        "baseline": 0.109375,
+        "candidate": 0.0546875,
+        "difference": -0.0546875,
+        "baseline_ci": [
+          0.0625,
+          0.1640625
+        ],
+        "candidate_ci": [
+          0.0234375,
+          0.09375
+        ],
+        "difference_ci": [
+          -0.09375,
+          -0.015625
+        ]
+      },
+      "severe_rate": {
+        "baseline": 0.7578125,
+        "candidate": 0.8828125,
+        "difference": 0.125,
+        "baseline_ci": [
+          0.6796875,
+          0.828125
+        ],
+        "candidate_ci": [
+          0.8203125,
+          0.9375
+        ],
+        "difference_ci": [
+          0.0546875,
+          0.1953125
+        ]
+      },
+      "invalid_rate": {
+        "baseline": 0.0078125,
+        "candidate": 0.0,
+        "difference": -0.0078125,
+        "baseline_ci": [
+          0.0,
+          0.0234375
+        ],
+        "candidate_ci": [
+          0.0,
+          0.0
+        ],
+        "difference_ci": [
+          -0.0234375,
+          0.0
+        ]
+      },
+      "execution_exact_rate": {
+        "baseline": 0.09375,
+        "candidate": 0.0546875,
+        "difference": -0.0390625,
+        "baseline_ci": [
+          0.046875,
+          0.1484375
+        ],
+        "candidate_ci": [
+          0.0234375,
+          0.09375
+        ],
+        "difference_ci": [
+          -0.078125,
+          -0.0078125
+        ]
+      },
+      "scale_error_rate": {
+        "baseline": 0.1171875,
+        "candidate": 0.046875,
+        "difference": -0.0703125,
+        "baseline_ci": [
+          0.0625,
+          0.1796875
+        ],
+        "candidate_ci": [
+          0.015625,
+          0.0859375
+        ],
+        "difference_ci": [
+          -0.125,
+          -0.0234375
+        ]
+      },
+      "sign_error_rate": {
+        "baseline": 0.2265625,
+        "candidate": 0.25,
+        "difference": 0.0234375,
+        "baseline_ci": [
+          0.15625,
+          0.3046875
+        ],
+        "candidate_ci": [
+          0.1796875,
+          0.328125
+        ],
+        "difference_ci": [
+          -0.0546875,
+          0.1015625
+        ]
+      }
+    },
+    "corrected_errors": 0,
+    "introduced_errors": 7,
+    "warnings": [],
+    "exact_corrected_errors": 0,
+    "exact_introduced_errors": 5
+  },
+  {
+    "model": "qwen05",
+    "dataset": "tatqa",
+    "comparison": "C_vs_A",
+    "candidate_policy": "C",
+    "baseline_policy": "A",
+    "principal_constraint_contrast": false,
+    "cluster_unit": "context",
+    "n_items": 128,
+    "n_clusters": 128,
+    "n_boot": 4000,
+    "seed": 20261209,
+    "confidence": 0.95,
+    "resampling_unit": "supplied report/company cluster",
+    "weighting": "question-weighted paired ratio bootstrap",
+    "difference_direction": "candidate minus baseline",
+    "metrics": {
+      "accuracy": {
+        "baseline": 0.046875,
+        "candidate": 0.09375,
+        "difference": 0.046875,
+        "baseline_ci": [
+          0.015625,
+          0.0859375
+        ],
+        "candidate_ci": [
+          0.046875,
+          0.1484375
+        ],
+        "difference_ci": [
+          0.0078125,
+          0.09375
+        ]
+      },
+      "severe_rate": {
+        "baseline": 0.890625,
+        "candidate": 0.7734375,
+        "difference": -0.1171875,
+        "baseline_ci": [
+          0.8359375,
+          0.9453125
+        ],
+        "candidate_ci": [
+          0.703125,
+          0.84375
+        ],
+        "difference_ci": [
+          -0.1875,
+          -0.046875
+        ]
+      },
+      "invalid_rate": {
+        "baseline": 0.0,
+        "candidate": 0.0078125,
+        "difference": 0.0078125,
+        "baseline_ci": [
+          0.0,
+          0.0
+        ],
+        "candidate_ci": [
+          0.0,
+          0.0234375
+        ],
+        "difference_ci": [
+          0.0,
+          0.0234375
+        ]
+      },
+      "execution_exact_rate": {
+        "baseline": 0.046875,
+        "candidate": 0.0859375,
+        "difference": 0.0390625,
+        "baseline_ci": [
+          0.015625,
+          0.0859375
+        ],
+        "candidate_ci": [
+          0.0390625,
+          0.140625
+        ],
+        "difference_ci": [
+          0.0,
+          0.078125
+        ]
+      },
+      "scale_error_rate": {
+        "baseline": 0.046875,
+        "candidate": 0.0390625,
+        "difference": -0.0078125,
+        "baseline_ci": [
+          0.015625,
+          0.0859375
+        ],
+        "candidate_ci": [
+          0.0078125,
+          0.078125
+        ],
+        "difference_ci": [
+          -0.0234375,
+          0.0
+        ]
+      },
+      "sign_error_rate": {
+        "baseline": 0.25,
+        "candidate": 0.21875,
+        "difference": -0.03125,
+        "baseline_ci": [
+          0.1796875,
+          0.328125
+        ],
+        "candidate_ci": [
+          0.1484375,
+          0.2890625
+        ],
+        "difference_ci": [
+          -0.0859375,
+          0.0234375
+        ]
+      }
+    },
+    "corrected_errors": 7,
+    "introduced_errors": 1,
+    "warnings": [],
+    "exact_corrected_errors": 6,
+    "exact_introduced_errors": 1
+  },
+  {
+    "model": "qwen15",
+    "dataset": "finqa",
+    "comparison": "C_vs_R",
+    "candidate_policy": "C",
+    "baseline_policy": "R",
+    "principal_constraint_contrast": true,
+    "cluster_unit": "company",
+    "n_items": 128,
+    "n_clusters": 26,
+    "n_boot": 4000,
+    "seed": 20261209,
+    "confidence": 0.95,
+    "resampling_unit": "supplied report/company cluster",
+    "weighting": "question-weighted paired ratio bootstrap",
+    "difference_direction": "candidate minus baseline",
+    "metrics": {
+      "accuracy": {
+        "baseline": 0.1171875,
+        "candidate": 0.1171875,
+        "difference": 0.0,
+        "baseline_ci": [
+          0.06086956521739131,
+          0.17647058823529413
+        ],
+        "candidate_ci": [
+          0.06086956521739131,
+          0.17647058823529413
+        ],
+        "difference_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "severe_rate": {
+        "baseline": 0.828125,
+        "candidate": 0.828125,
+        "difference": 0.0,
+        "baseline_ci": [
+          0.7771074744839229,
+          0.8809523809523809
+        ],
+        "candidate_ci": [
+          0.7771074744839229,
+          0.8809523809523809
+        ],
+        "difference_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "invalid_rate": {
+        "baseline": 0.0078125,
+        "candidate": 0.0078125,
+        "difference": 0.0,
+        "baseline_ci": [
+          0.0,
+          0.02913335237007427
+        ],
+        "candidate_ci": [
+          0.0,
+          0.02913335237007427
+        ],
+        "difference_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "execution_exact_rate": {
+        "baseline": 0.1171875,
+        "candidate": 0.1171875,
+        "difference": 0.0,
+        "baseline_ci": [
+          0.06086956521739131,
+          0.17647058823529413
+        ],
+        "candidate_ci": [
+          0.06086956521739131,
+          0.17647058823529413
+        ],
+        "difference_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "scale_error_rate": {
+        "baseline": 0.3125,
+        "candidate": 0.3125,
+        "difference": 0.0,
+        "baseline_ci": [
+          0.21999450549450553,
+          0.3875968992248062
+        ],
+        "candidate_ci": [
+          0.21999450549450553,
+          0.3875968992248062
+        ],
+        "difference_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "sign_error_rate": {
+        "baseline": 0.1171875,
+        "candidate": 0.1171875,
+        "difference": 0.0,
+        "baseline_ci": [
+          0.07746478873239436,
+          0.1775752855659398
+        ],
+        "candidate_ci": [
+          0.07746478873239436,
+          0.1775752855659398
+        ],
+        "difference_ci": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "corrected_errors": 0,
+    "introduced_errors": 0,
+    "warnings": [],
+    "exact_corrected_errors": 0,
+    "exact_introduced_errors": 0
+  },
+  {
+    "model": "qwen15",
+    "dataset": "finqa",
+    "comparison": "C_vs_B",
+    "candidate_policy": "C",
+    "baseline_policy": "B",
+    "principal_constraint_contrast": false,
+    "cluster_unit": "company",
+    "n_items": 128,
+    "n_clusters": 26,
+    "n_boot": 4000,
+    "seed": 20261209,
+    "confidence": 0.95,
+    "resampling_unit": "supplied report/company cluster",
+    "weighting": "question-weighted paired ratio bootstrap",
+    "difference_direction": "candidate minus baseline",
+    "metrics": {
+      "accuracy": {
+        "baseline": 0.1015625,
+        "candidate": 0.1171875,
+        "difference": 0.015625,
+        "baseline_ci": [
+          0.06470515071700322,
+          0.14000318471337583
+        ],
+        "candidate_ci": [
+          0.06086956521739131,
+          0.17647058823529413
+        ],
+        "difference_ci": [
+          -0.027522935779816515,
+          0.06122896527031867
+        ]
+      },
+      "severe_rate": {
+        "baseline": 0.8359375,
+        "candidate": 0.828125,
+        "difference": -0.0078125,
+        "baseline_ci": [
+          0.7959183673469388,
+          0.8715655139967067
+        ],
+        "candidate_ci": [
+          0.7771074744839229,
+          0.8809523809523809
+        ],
+        "difference_ci": [
+          -0.04950699615416079,
+          0.033064738292011044
+        ]
+      },
+      "invalid_rate": {
+        "baseline": 0.0,
+        "candidate": 0.0078125,
+        "difference": 0.0078125,
+        "baseline_ci": [
+          0.0,
+          0.0
+        ],
+        "candidate_ci": [
+          0.0,
+          0.02913335237007427
+        ],
+        "difference_ci": [
+          0.0,
+          0.02913335237007427
+        ]
+      },
+      "execution_exact_rate": {
+        "baseline": 0.1015625,
+        "candidate": 0.1171875,
+        "difference": 0.015625,
+        "baseline_ci": [
+          0.06470515071700322,
+          0.14000318471337583
+        ],
+        "candidate_ci": [
+          0.06086956521739131,
+          0.17647058823529413
+        ],
+        "difference_ci": [
+          -0.027522935779816515,
+          0.06122896527031867
+        ]
+      },
+      "scale_error_rate": {
+        "baseline": 0.375,
+        "candidate": 0.3125,
+        "difference": -0.0625,
+        "baseline_ci": [
+          0.2692204301075269,
+          0.47413793103448276
+        ],
+        "candidate_ci": [
+          0.21999450549450553,
+          0.3875968992248062
+        ],
+        "difference_ci": [
+          -0.14444968553459123,
+          0.010869565217391297
+        ]
+      },
+      "sign_error_rate": {
+        "baseline": 0.0859375,
+        "candidate": 0.1171875,
+        "difference": 0.03125,
+        "baseline_ci": [
+          0.04300691244239633,
+          0.1376225877886745
+        ],
+        "candidate_ci": [
+          0.07746478873239436,
+          0.1775752855659398
+        ],
+        "difference_ci": [
+          0.0,
+          0.07563343519225874
+        ]
+      }
+    },
+    "corrected_errors": 4,
+    "introduced_errors": 2,
+    "warnings": [],
+    "exact_corrected_errors": 4,
+    "exact_introduced_errors": 2
+  },
+  {
+    "model": "qwen15",
+    "dataset": "finqa",
+    "comparison": "C_vs_G",
+    "candidate_policy": "C",
+    "baseline_policy": "G",
+    "principal_constraint_contrast": false,
+    "cluster_unit": "company",
+    "n_items": 128,
+    "n_clusters": 26,
+    "n_boot": 4000,
+    "seed": 20261209,
+    "confidence": 0.95,
+    "resampling_unit": "supplied report/company cluster",
+    "weighting": "question-weighted paired ratio bootstrap",
+    "difference_direction": "candidate minus baseline",
+    "metrics": {
+      "accuracy": {
+        "baseline": 0.1171875,
+        "candidate": 0.1171875,
+        "difference": 0.0,
+        "baseline_ci": [
+          0.06086956521739131,
+          0.17647058823529413
+        ],
+        "candidate_ci": [
+          0.06086956521739131,
+          0.17647058823529413
+        ],
+        "difference_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "severe_rate": {
+        "baseline": 0.828125,
+        "candidate": 0.828125,
+        "difference": 0.0,
+        "baseline_ci": [
+          0.7771074744839229,
+          0.8809523809523809
+        ],
+        "candidate_ci": [
+          0.7771074744839229,
+          0.8809523809523809
+        ],
+        "difference_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "invalid_rate": {
+        "baseline": 0.0078125,
+        "candidate": 0.0078125,
+        "difference": 0.0,
+        "baseline_ci": [
+          0.0,
+          0.02913335237007427
+        ],
+        "candidate_ci": [
+          0.0,
+          0.02913335237007427
+        ],
+        "difference_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "execution_exact_rate": {
+        "baseline": 0.1171875,
+        "candidate": 0.1171875,
+        "difference": 0.0,
+        "baseline_ci": [
+          0.06086956521739131,
+          0.17647058823529413
+        ],
+        "candidate_ci": [
+          0.06086956521739131,
+          0.17647058823529413
+        ],
+        "difference_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "scale_error_rate": {
+        "baseline": 0.3125,
+        "candidate": 0.3125,
+        "difference": 0.0,
+        "baseline_ci": [
+          0.21999450549450553,
+          0.3875968992248062
+        ],
+        "candidate_ci": [
+          0.21999450549450553,
+          0.3875968992248062
+        ],
+        "difference_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "sign_error_rate": {
+        "baseline": 0.1171875,
+        "candidate": 0.1171875,
+        "difference": 0.0,
+        "baseline_ci": [
+          0.07746478873239436,
+          0.1775752855659398
+        ],
+        "candidate_ci": [
+          0.07746478873239436,
+          0.1775752855659398
+        ],
+        "difference_ci": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "corrected_errors": 0,
+    "introduced_errors": 0,
+    "warnings": [],
+    "exact_corrected_errors": 0,
+    "exact_introduced_errors": 0
+  },
+  {
+    "model": "qwen15",
+    "dataset": "finqa",
+    "comparison": "G_vs_B",
+    "candidate_policy": "G",
+    "baseline_policy": "B",
+    "principal_constraint_contrast": false,
+    "cluster_unit": "company",
+    "n_items": 128,
+    "n_clusters": 26,
+    "n_boot": 4000,
+    "seed": 20261209,
+    "confidence": 0.95,
+    "resampling_unit": "supplied report/company cluster",
+    "weighting": "question-weighted paired ratio bootstrap",
+    "difference_direction": "candidate minus baseline",
+    "metrics": {
+      "accuracy": {
+        "baseline": 0.1015625,
+        "candidate": 0.1171875,
+        "difference": 0.015625,
+        "baseline_ci": [
+          0.06470515071700322,
+          0.14000318471337583
+        ],
+        "candidate_ci": [
+          0.06086956521739131,
+          0.17647058823529413
+        ],
+        "difference_ci": [
+          -0.027522935779816515,
+          0.06122896527031867
+        ]
+      },
+      "severe_rate": {
+        "baseline": 0.8359375,
+        "candidate": 0.828125,
+        "difference": -0.0078125,
+        "baseline_ci": [
+          0.7959183673469388,
+          0.8715655139967067
+        ],
+        "candidate_ci": [
+          0.7771074744839229,
+          0.8809523809523809
+        ],
+        "difference_ci": [
+          -0.04950699615416079,
+          0.033064738292011044
+        ]
+      },
+      "invalid_rate": {
+        "baseline": 0.0,
+        "candidate": 0.0078125,
+        "difference": 0.0078125,
+        "baseline_ci": [
+          0.0,
+          0.0
+        ],
+        "candidate_ci": [
+          0.0,
+          0.02913335237007427
+        ],
+        "difference_ci": [
+          0.0,
+          0.02913335237007427
+        ]
+      },
+      "execution_exact_rate": {
+        "baseline": 0.1015625,
+        "candidate": 0.1171875,
+        "difference": 0.015625,
+        "baseline_ci": [
+          0.06470515071700322,
+          0.14000318471337583
+        ],
+        "candidate_ci": [
+          0.06086956521739131,
+          0.17647058823529413
+        ],
+        "difference_ci": [
+          -0.027522935779816515,
+          0.06122896527031867
+        ]
+      },
+      "scale_error_rate": {
+        "baseline": 0.375,
+        "candidate": 0.3125,
+        "difference": -0.0625,
+        "baseline_ci": [
+          0.2692204301075269,
+          0.47413793103448276
+        ],
+        "candidate_ci": [
+          0.21999450549450553,
+          0.3875968992248062
+        ],
+        "difference_ci": [
+          -0.14444968553459123,
+          0.010869565217391297
+        ]
+      },
+      "sign_error_rate": {
+        "baseline": 0.0859375,
+        "candidate": 0.1171875,
+        "difference": 0.03125,
+        "baseline_ci": [
+          0.04300691244239633,
+          0.1376225877886745
+        ],
+        "candidate_ci": [
+          0.07746478873239436,
+          0.1775752855659398
+        ],
+        "difference_ci": [
+          0.0,
+          0.07563343519225874
+        ]
+      }
+    },
+    "corrected_errors": 4,
+    "introduced_errors": 2,
+    "warnings": [],
+    "exact_corrected_errors": 4,
+    "exact_introduced_errors": 2
+  },
+  {
+    "model": "qwen15",
+    "dataset": "finqa",
+    "comparison": "C_vs_A",
+    "candidate_policy": "C",
+    "baseline_policy": "A",
+    "principal_constraint_contrast": false,
+    "cluster_unit": "company",
+    "n_items": 128,
+    "n_clusters": 26,
+    "n_boot": 4000,
+    "seed": 20261209,
+    "confidence": 0.95,
+    "resampling_unit": "supplied report/company cluster",
+    "weighting": "question-weighted paired ratio bootstrap",
+    "difference_direction": "candidate minus baseline",
+    "metrics": {
+      "accuracy": {
+        "baseline": 0.15625,
+        "candidate": 0.1171875,
+        "difference": -0.0390625,
+        "baseline_ci": [
+          0.08333333333333333,
+          0.2413793103448276
+        ],
+        "candidate_ci": [
+          0.06086956521739131,
+          0.17647058823529413
+        ],
+        "difference_ci": [
+          -0.09890381895332388,
+          0.009261422637590869
+        ]
+      },
+      "severe_rate": {
+        "baseline": 0.78125,
+        "candidate": 0.828125,
+        "difference": 0.046875,
+        "baseline_ci": [
+          0.7019230769230769,
+          0.8409090909090909
+        ],
+        "candidate_ci": [
+          0.7771074744839229,
+          0.8809523809523809
+        ],
+        "difference_ci": [
+          0.0,
+          0.11215478315656834
+        ]
+      },
+      "invalid_rate": {
+        "baseline": 0.0078125,
+        "candidate": 0.0078125,
+        "difference": 0.0,
+        "baseline_ci": [
+          0.0,
+          0.02913335237007427
+        ],
+        "candidate_ci": [
+          0.0,
+          0.02913335237007427
+        ],
+        "difference_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "execution_exact_rate": {
+        "baseline": 0.1484375,
+        "candidate": 0.1171875,
+        "difference": -0.03125,
+        "baseline_ci": [
+          0.08107611287758348,
+          0.22388059701492538
+        ],
+        "candidate_ci": [
+          0.06086956521739131,
+          0.17647058823529413
+        ],
+        "difference_ci": [
+          -0.07865389719543484,
+          0.011494252873563204
+        ]
+      },
+      "scale_error_rate": {
+        "baseline": 0.3046875,
+        "candidate": 0.3125,
+        "difference": 0.0078125,
+        "baseline_ci": [
+          0.2095182724252492,
+          0.37419699844747284
+        ],
+        "candidate_ci": [
+          0.21999450549450553,
+          0.3875968992248062
+        ],
+        "difference_ci": [
+          -0.014492753623188415,
+          0.03947694111516417
+        ]
+      },
+      "sign_error_rate": {
+        "baseline": 0.125,
+        "candidate": 0.1171875,
+        "difference": -0.0078125,
+        "baseline_ci": [
+          0.07086439969340116,
+          0.20833333333333334
+        ],
+        "candidate_ci": [
+          0.07746478873239436,
+          0.1775752855659398
+        ],
+        "difference_ci": [
+          -0.04512132604237864,
+          0.02857142857142858
+        ]
+      }
+    },
+    "corrected_errors": 2,
+    "introduced_errors": 7,
+    "warnings": [],
+    "exact_corrected_errors": 2,
+    "exact_introduced_errors": 6
+  },
+  {
+    "model": "qwen15",
+    "dataset": "tatqa",
+    "comparison": "C_vs_R",
+    "candidate_policy": "C",
+    "baseline_policy": "R",
+    "principal_constraint_contrast": true,
+    "cluster_unit": "context",
+    "n_items": 128,
+    "n_clusters": 128,
+    "n_boot": 4000,
+    "seed": 20261209,
+    "confidence": 0.95,
+    "resampling_unit": "supplied report/company cluster",
+    "weighting": "question-weighted paired ratio bootstrap",
+    "difference_direction": "candidate minus baseline",
+    "metrics": {
+      "accuracy": {
+        "baseline": 0.2734375,
+        "candidate": 0.2734375,
+        "difference": 0.0,
+        "baseline_ci": [
+          0.1953125,
+          0.3515625
+        ],
+        "candidate_ci": [
+          0.1953125,
+          0.3515625
+        ],
+        "difference_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "severe_rate": {
+        "baseline": 0.6171875,
+        "candidate": 0.6171875,
+        "difference": 0.0,
+        "baseline_ci": [
+          0.53125,
+          0.703125
+        ],
+        "candidate_ci": [
+          0.53125,
+          0.703125
+        ],
+        "difference_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "invalid_rate": {
+        "baseline": 0.0,
+        "candidate": 0.0,
+        "difference": 0.0,
+        "baseline_ci": [
+          0.0,
+          0.0
+        ],
+        "candidate_ci": [
+          0.0,
+          0.0
+        ],
+        "difference_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "execution_exact_rate": {
+        "baseline": 0.265625,
+        "candidate": 0.265625,
+        "difference": 0.0,
+        "baseline_ci": [
+          0.1875,
+          0.34375
+        ],
+        "candidate_ci": [
+          0.1875,
+          0.34375
+        ],
+        "difference_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "scale_error_rate": {
+        "baseline": 0.21875,
+        "candidate": 0.21875,
+        "difference": 0.0,
+        "baseline_ci": [
+          0.15605468750000073,
+          0.2890625
+        ],
+        "candidate_ci": [
+          0.15605468750000073,
+          0.2890625
+        ],
+        "difference_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "sign_error_rate": {
+        "baseline": 0.140625,
+        "candidate": 0.140625,
+        "difference": 0.0,
+        "baseline_ci": [
+          0.0859375,
+          0.203125
+        ],
+        "candidate_ci": [
+          0.0859375,
+          0.203125
+        ],
+        "difference_ci": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "corrected_errors": 0,
+    "introduced_errors": 0,
+    "warnings": [],
+    "exact_corrected_errors": 0,
+    "exact_introduced_errors": 0
+  },
+  {
+    "model": "qwen15",
+    "dataset": "tatqa",
+    "comparison": "C_vs_B",
+    "candidate_policy": "C",
+    "baseline_policy": "B",
+    "principal_constraint_contrast": false,
+    "cluster_unit": "context",
+    "n_items": 128,
+    "n_clusters": 128,
+    "n_boot": 4000,
+    "seed": 20261209,
+    "confidence": 0.95,
+    "resampling_unit": "supplied report/company cluster",
+    "weighting": "question-weighted paired ratio bootstrap",
+    "difference_direction": "candidate minus baseline",
+    "metrics": {
+      "accuracy": {
+        "baseline": 0.3125,
+        "candidate": 0.2734375,
+        "difference": -0.0390625,
+        "baseline_ci": [
+          0.234375,
+          0.3984375
+        ],
+        "candidate_ci": [
+          0.1953125,
+          0.3515625
+        ],
+        "difference_ci": [
+          -0.109375,
+          0.03125
+        ]
+      },
+      "severe_rate": {
+        "baseline": 0.609375,
+        "candidate": 0.6171875,
+        "difference": 0.0078125,
+        "baseline_ci": [
+          0.5234375,
+          0.6875
+        ],
+        "candidate_ci": [
+          0.53125,
+          0.703125
+        ],
+        "difference_ci": [
+          -0.0703125,
+          0.078125
+        ]
+      },
+      "invalid_rate": {
+        "baseline": 0.0,
+        "candidate": 0.0,
+        "difference": 0.0,
+        "baseline_ci": [
+          0.0,
+          0.0
+        ],
+        "candidate_ci": [
+          0.0,
+          0.0
+        ],
+        "difference_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "execution_exact_rate": {
+        "baseline": 0.2890625,
+        "candidate": 0.265625,
+        "difference": -0.0234375,
+        "baseline_ci": [
+          0.2109375,
+          0.3671875
+        ],
+        "candidate_ci": [
+          0.1875,
+          0.34375
+        ],
+        "difference_ci": [
+          -0.0859375,
+          0.0390625
+        ]
+      },
+      "scale_error_rate": {
+        "baseline": 0.2734375,
+        "candidate": 0.21875,
+        "difference": -0.0546875,
+        "baseline_ci": [
+          0.1953125,
+          0.3515625
+        ],
+        "candidate_ci": [
+          0.15605468750000073,
+          0.2890625
+        ],
+        "difference_ci": [
+          -0.109375,
+          0.0
+        ]
+      },
+      "sign_error_rate": {
+        "baseline": 0.109375,
+        "candidate": 0.140625,
+        "difference": 0.03125,
+        "baseline_ci": [
+          0.0625,
+          0.1640625
+        ],
+        "candidate_ci": [
+          0.0859375,
+          0.203125
+        ],
+        "difference_ci": [
+          -0.03125,
+          0.09375
+        ]
+      }
+    },
+    "corrected_errors": 7,
+    "introduced_errors": 12,
+    "warnings": [],
+    "exact_corrected_errors": 7,
+    "exact_introduced_errors": 10
+  },
+  {
+    "model": "qwen15",
+    "dataset": "tatqa",
+    "comparison": "C_vs_G",
+    "candidate_policy": "C",
+    "baseline_policy": "G",
+    "principal_constraint_contrast": false,
+    "cluster_unit": "context",
+    "n_items": 128,
+    "n_clusters": 128,
+    "n_boot": 4000,
+    "seed": 20261209,
+    "confidence": 0.95,
+    "resampling_unit": "supplied report/company cluster",
+    "weighting": "question-weighted paired ratio bootstrap",
+    "difference_direction": "candidate minus baseline",
+    "metrics": {
+      "accuracy": {
+        "baseline": 0.2734375,
+        "candidate": 0.2734375,
+        "difference": 0.0,
+        "baseline_ci": [
+          0.1953125,
+          0.3515625
+        ],
+        "candidate_ci": [
+          0.1953125,
+          0.3515625
+        ],
+        "difference_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "severe_rate": {
+        "baseline": 0.6171875,
+        "candidate": 0.6171875,
+        "difference": 0.0,
+        "baseline_ci": [
+          0.53125,
+          0.703125
+        ],
+        "candidate_ci": [
+          0.53125,
+          0.703125
+        ],
+        "difference_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "invalid_rate": {
+        "baseline": 0.0,
+        "candidate": 0.0,
+        "difference": 0.0,
+        "baseline_ci": [
+          0.0,
+          0.0
+        ],
+        "candidate_ci": [
+          0.0,
+          0.0
+        ],
+        "difference_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "execution_exact_rate": {
+        "baseline": 0.265625,
+        "candidate": 0.265625,
+        "difference": 0.0,
+        "baseline_ci": [
+          0.1875,
+          0.34375
+        ],
+        "candidate_ci": [
+          0.1875,
+          0.34375
+        ],
+        "difference_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "scale_error_rate": {
+        "baseline": 0.21875,
+        "candidate": 0.21875,
+        "difference": 0.0,
+        "baseline_ci": [
+          0.15605468750000073,
+          0.2890625
+        ],
+        "candidate_ci": [
+          0.15605468750000073,
+          0.2890625
+        ],
+        "difference_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "sign_error_rate": {
+        "baseline": 0.140625,
+        "candidate": 0.140625,
+        "difference": 0.0,
+        "baseline_ci": [
+          0.0859375,
+          0.203125
+        ],
+        "candidate_ci": [
+          0.0859375,
+          0.203125
+        ],
+        "difference_ci": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "corrected_errors": 0,
+    "introduced_errors": 0,
+    "warnings": [],
+    "exact_corrected_errors": 0,
+    "exact_introduced_errors": 0
+  },
+  {
+    "model": "qwen15",
+    "dataset": "tatqa",
+    "comparison": "G_vs_B",
+    "candidate_policy": "G",
+    "baseline_policy": "B",
+    "principal_constraint_contrast": false,
+    "cluster_unit": "context",
+    "n_items": 128,
+    "n_clusters": 128,
+    "n_boot": 4000,
+    "seed": 20261209,
+    "confidence": 0.95,
+    "resampling_unit": "supplied report/company cluster",
+    "weighting": "question-weighted paired ratio bootstrap",
+    "difference_direction": "candidate minus baseline",
+    "metrics": {
+      "accuracy": {
+        "baseline": 0.3125,
+        "candidate": 0.2734375,
+        "difference": -0.0390625,
+        "baseline_ci": [
+          0.234375,
+          0.3984375
+        ],
+        "candidate_ci": [
+          0.1953125,
+          0.3515625
+        ],
+        "difference_ci": [
+          -0.109375,
+          0.03125
+        ]
+      },
+      "severe_rate": {
+        "baseline": 0.609375,
+        "candidate": 0.6171875,
+        "difference": 0.0078125,
+        "baseline_ci": [
+          0.5234375,
+          0.6875
+        ],
+        "candidate_ci": [
+          0.53125,
+          0.703125
+        ],
+        "difference_ci": [
+          -0.0703125,
+          0.078125
+        ]
+      },
+      "invalid_rate": {
+        "baseline": 0.0,
+        "candidate": 0.0,
+        "difference": 0.0,
+        "baseline_ci": [
+          0.0,
+          0.0
+        ],
+        "candidate_ci": [
+          0.0,
+          0.0
+        ],
+        "difference_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "execution_exact_rate": {
+        "baseline": 0.2890625,
+        "candidate": 0.265625,
+        "difference": -0.0234375,
+        "baseline_ci": [
+          0.2109375,
+          0.3671875
+        ],
+        "candidate_ci": [
+          0.1875,
+          0.34375
+        ],
+        "difference_ci": [
+          -0.0859375,
+          0.0390625
+        ]
+      },
+      "scale_error_rate": {
+        "baseline": 0.2734375,
+        "candidate": 0.21875,
+        "difference": -0.0546875,
+        "baseline_ci": [
+          0.1953125,
+          0.3515625
+        ],
+        "candidate_ci": [
+          0.15605468750000073,
+          0.2890625
+        ],
+        "difference_ci": [
+          -0.109375,
+          0.0
+        ]
+      },
+      "sign_error_rate": {
+        "baseline": 0.109375,
+        "candidate": 0.140625,
+        "difference": 0.03125,
+        "baseline_ci": [
+          0.0625,
+          0.1640625
+        ],
+        "candidate_ci": [
+          0.0859375,
+          0.203125
+        ],
+        "difference_ci": [
+          -0.03125,
+          0.09375
+        ]
+      }
+    },
+    "corrected_errors": 7,
+    "introduced_errors": 12,
+    "warnings": [],
+    "exact_corrected_errors": 7,
+    "exact_introduced_errors": 10
+  },
+  {
+    "model": "qwen15",
+    "dataset": "tatqa",
+    "comparison": "C_vs_A",
+    "candidate_policy": "C",
+    "baseline_policy": "A",
+    "principal_constraint_contrast": false,
+    "cluster_unit": "context",
+    "n_items": 128,
+    "n_clusters": 128,
+    "n_boot": 4000,
+    "seed": 20261209,
+    "confidence": 0.95,
+    "resampling_unit": "supplied report/company cluster",
+    "weighting": "question-weighted paired ratio bootstrap",
+    "difference_direction": "candidate minus baseline",
+    "metrics": {
+      "accuracy": {
+        "baseline": 0.2578125,
+        "candidate": 0.2734375,
+        "difference": 0.015625,
+        "baseline_ci": [
+          0.1875,
+          0.3359375
+        ],
+        "candidate_ci": [
+          0.1953125,
+          0.3515625
+        ],
+        "difference_ci": [
+          -0.0234375,
+          0.0546875
+        ]
+      },
+      "severe_rate": {
+        "baseline": 0.6171875,
+        "candidate": 0.6171875,
+        "difference": 0.0,
+        "baseline_ci": [
+          0.53125,
+          0.6953125
+        ],
+        "candidate_ci": [
+          0.53125,
+          0.703125
+        ],
+        "difference_ci": [
+          -0.0390625,
+          0.0390625
+        ]
+      },
+      "invalid_rate": {
+        "baseline": 0.0,
+        "candidate": 0.0,
+        "difference": 0.0,
+        "baseline_ci": [
+          0.0,
+          0.0
+        ],
+        "candidate_ci": [
+          0.0,
+          0.0
+        ],
+        "difference_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "execution_exact_rate": {
+        "baseline": 0.25,
+        "candidate": 0.265625,
+        "difference": 0.015625,
+        "baseline_ci": [
+          0.1796875,
+          0.328125
+        ],
+        "candidate_ci": [
+          0.1875,
+          0.34375
+        ],
+        "difference_ci": [
+          -0.0234375,
+          0.0546875
+        ]
+      },
+      "scale_error_rate": {
+        "baseline": 0.203125,
+        "candidate": 0.21875,
+        "difference": 0.015625,
+        "baseline_ci": [
+          0.140625,
+          0.2734375
+        ],
+        "candidate_ci": [
+          0.15605468750000073,
+          0.2890625
+        ],
+        "difference_ci": [
+          0.0,
+          0.0390625
+        ]
+      },
+      "sign_error_rate": {
+        "baseline": 0.1484375,
+        "candidate": 0.140625,
+        "difference": -0.0078125,
+        "baseline_ci": [
+          0.0859375,
+          0.2109375
+        ],
+        "candidate_ci": [
+          0.0859375,
+          0.203125
+        ],
+        "difference_ci": [
+          -0.046875,
+          0.03125
+        ]
+      }
+    },
+    "corrected_errors": 4,
+    "introduced_errors": 2,
+    "warnings": [],
+    "exact_corrected_errors": 4,
+    "exact_introduced_errors": 2
+  }
+]

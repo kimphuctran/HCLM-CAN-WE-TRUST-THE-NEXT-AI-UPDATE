@@ -1,0 +1,115 @@
+{
+  "recorded_utc": "2026-12-09T14:01:25.153020+00:00",
+  "reason": "A development-only unit audit identified an objective percentage-point/fraction response-schema conflict before any held-out inference.",
+  "unchanged_selection_ids": true,
+  "changes": [
+    {
+      "dataset": "finqa",
+      "split": "train",
+      "id": "AAPL/2012/page_36.pdf-4",
+      "old_target": 3.4,
+      "canonical_target": 0.034,
+      "unit_normalization": {
+        "raw_target": 3.4,
+        "target": 0.034,
+        "transformed": true,
+        "factor": 0.01,
+        "status": "normalised",
+        "reason": "Explicit percent-valued operands propagate to a percentage-point output; declared response format is fractional",
+        "operand_evidence": [
+          {
+            "operand": "43.9",
+            "percent_occurrences": [
+              {
+                "value": 43.9,
+                "location": "table[4][1]",
+                "literal": "43.9%",
+                "text": "43.9% ( 43.9 % )"
+              },
+              {
+                "value": 43.9,
+                "location": "table[4][1]",
+                "literal": "43.9 %",
+                "text": "43.9% ( 43.9 % )"
+              },
+              {
+                "value": 43.9,
+                "location": "post_text[0]",
+                "literal": "43.9%",
+                "text": "the gross margin percentage in 2012 was 43.9% ( 43.9 % ) , compared to 40.5% ( 40.5 % ) in 2011 ."
+              },
+              {
+                "value": 43.9,
+                "location": "post_text[0]",
+                "literal": "43.9 %",
+                "text": "the gross margin percentage in 2012 was 43.9% ( 43.9 % ) , compared to 40.5% ( 40.5 % ) in 2011 ."
+              }
+            ],
+            "bare_occurrences": []
+          },
+          {
+            "operand": "40.5",
+            "percent_occurrences": [
+              {
+                "value": 40.5,
+                "location": "table[4][2]",
+                "literal": "40.5%",
+                "text": "40.5% ( 40.5 % )"
+              },
+              {
+                "value": 40.5,
+                "location": "table[4][2]",
+                "literal": "40.5 %",
+                "text": "40.5% ( 40.5 % )"
+              },
+              {
+                "value": 40.5,
+                "location": "post_text[0]",
+                "literal": "40.5%",
+                "text": "the gross margin percentage in 2012 was 43.9% ( 43.9 % ) , compared to 40.5% ( 40.5 % ) in 2011 ."
+              },
+              {
+                "value": 40.5,
+                "location": "post_text[0]",
+                "literal": "40.5 %",
+                "text": "the gross margin percentage in 2012 was 43.9% ( 43.9 % ) , compared to 40.5% ( 40.5 % ) in 2011 ."
+              },
+              {
+                "value": 40.5,
+                "location": "post_text[8]",
+                "literal": "40.5%",
+                "text": "the gross margin percentage in 2011 was 40.5% ( 40.5 % ) , compared to 39.4% ( 39.4 % ) in 2010 ."
+              }
+            ],
+            "bare_occurrences": []
+          }
+        ],
+        "propagation_trace": [
+          {
+            "operation": "subtract(43.9, 40.5)",
+            "left_unit": "percent_point",
+            "right_unit": "percent_point",
+            "result_unit": "percent_point",
+            "result_value": 3.3999999999999986
+          }
+        ],
+        "possible_ambiguity": false,
+        "final_program_unit": "percent_point"
+      }
+    }
+  ],
+  "held_out_predictions_existed": false,
+  "held_out_targets_changed": 0,
+  "calibration_targets_changed": 0,
+  "other_pre_test_changes": [
+    "Move current report before correction exemplar to enable prompt-prefix cache reuse across conditions.",
+    "Clarify fixed growth lesson: relative changes divide by baseline, percentage-point differences do not."
+  ],
+  "cache_policy": "Only exact prompt-identical, memory-free development/calibration outputs were retained; memories and all calibration scores/gates are rebuilt. Original full logs and prior protocol/code are preserved.",
+  "retained_memory_free_generation_counts": {
+    "qwen15": 113,
+    "qwen05": 138
+  },
+  "archive": "development_archive/pre_unit_amendment",
+  "original_protocol_sha256": "96eb788f18077ba29f17f8b77ad1660a20ec6ef5def5ebc3699f0a6440df4260"
+}

@@ -1,0 +1,292 @@
+{
+  "description": "Ordered binary parts of the complete frozen experiment archive.",
+  "archive_format": "zip",
+  "archive_size_bytes": 40010769,
+  "archive_sha256": "c4f2dbacc2e24c085e1a7edabebee6ed820fdc3aa6e4a76cf14c3517e37edef7",
+  "original_manifest_sha256": "9cb763fb4bba4816ed78397e8a885f0ad761a202d3253e19fcb2b1c3f21a9d07",
+  "record_manifest_sha256": "e0427a81634112f35f4bc920d88ef3582ea801aabaa7edd95d0b7ce413b7b615",
+  "experiment_file_count": 141,
+  "uncompressed_experiment_bytes": 221363258,
+  "parts": [
+    {
+      "path": "frozen_record/record.zip.part001",
+      "size_bytes": 716800,
+      "sha256": "ae7d62048907f73bcdb4ce84d594dbd46cccbcbca46cefd149d9d27d3780da78"
+    },
+    {
+      "path": "frozen_record/record.zip.part002",
+      "size_bytes": 716800,
+      "sha256": "25021d93a46dea98665991c4a64c09dbfedad4381ca88085a19d80dc1363c1eb"
+    },
+    {
+      "path": "frozen_record/record.zip.part003",
+      "size_bytes": 716800,
+      "sha256": "5687ccb94e0a7bbb3556962020356b3da6e3008560af03abee4dddd9c2dc5c5d"
+    },
+    {
+      "path": "frozen_record/record.zip.part004",
+      "size_bytes": 716800,
+      "sha256": "8143a570683dd897325ecd9af78b477d97f6b25f57de37321a845214104ebe5a"
+    },
+    {
+      "path": "frozen_record/record.zip.part005",
+      "size_bytes": 716800,
+      "sha256": "caa124bf00f61eb64a55bd996934fee944d13ac26297433b8ac5e30d73b0da95"
+    },
+    {
+      "path": "frozen_record/record.zip.part006",
+      "size_bytes": 716800,
+      "sha256": "447a059443a0f8aa29eeaf6a68329d242773083c85fbc2bc3b2b6826290e9e23"
+    },
+    {
+      "path": "frozen_record/record.zip.part007",
+      "size_bytes": 716800,
+      "sha256": "deb883139a8e76f5426cb8f9737d7bc5545e6abe47727de8bf267720147006ef"
+    },
+    {
+      "path": "frozen_record/record.zip.part008",
+      "size_bytes": 716800,
+      "sha256": "fecd127e7867fdc5ef7d04afe8c54c21b8741e6cb6434a98ad3c945137b99de2"
+    },
+    {
+      "path": "frozen_record/record.zip.part009",
+      "size_bytes": 716800,
+      "sha256": "ea1451c64ee4074be2fa7654c2e25152a92083076da68e478f78f7082d49a8a4"
+    },
+    {
+      "path": "frozen_record/record.zip.part010",
+      "size_bytes": 716800,
+      "sha256": "434b1de3ee023fab5d8390020194e3c76da9b68be22dd167f6c2d3a670766627"
+    },
+    {
+      "path": "frozen_record/record.zip.part011",
+      "size_bytes": 716800,
+      "sha256": "c0186b64a2170995047ad14d3f34dfaa8af52f6931777fdf8a7dccbce70093a1"
+    },
+    {
+      "path": "frozen_record/record.zip.part012",
+      "size_bytes": 716800,
+      "sha256": "dc4689f53130bd439c96ea076680018f9f2a22f5616bd793ab5ab2281fee9ba7"
+    },
+    {
+      "path": "frozen_record/record.zip.part013",
+      "size_bytes": 716800,
+      "sha256": "1d04b8da579fcb7632db4c32b5bf93029e5b586818374e72c95f1b195ac9ddd5"
+    },
+    {
+      "path": "frozen_record/record.zip.part014",
+      "size_bytes": 716800,
+      "sha256": "a897a642e6f0f7ee884e610ee2bd2f24ed89e2a251486312d26772663566d4b0"
+    },
+    {
+      "path": "frozen_record/record.zip.part015",
+      "size_bytes": 716800,
+      "sha256": "f912e34a9becae053ca099ec73d27126c83aca0a72d4aaf451fed9a7ff82954e"
+    },
+    {
+      "path": "frozen_record/record.zip.part016",
+      "size_bytes": 716800,
+      "sha256": "bb3f4b306b304e3c6373c940d8eaae309bca2332ed8cea26af2ca7fe95ea6f9d"
+    },
+    {
+      "path": "frozen_record/record.zip.part017",
+      "size_bytes": 716800,
+      "sha256": "30faf024adda98c84d9d3fc86b1fb2f461dd1a21d1d8e5a7096b10de0a0c5a49"
+    },
+    {
+      "path": "frozen_record/record.zip.part018",
+      "size_bytes": 716800,
+      "sha256": "c178f8a50a90e21c81d724283e29d101fb0e649282cb7818abd7418315e43872"
+    },
+    {
+      "path": "frozen_record/record.zip.part019",
+      "size_bytes": 716800,
+      "sha256": "069214f332a809bd20e3f524b190272c24f86ab02ec39fb512e6ba3404130f0f"
+    },
+    {
+      "path": "frozen_record/record.zip.part020",
+      "size_bytes": 716800,
+      "sha256": "b385b0ec54c74bb83fbf060468c20b2b97a52b0d9d24b77a6a72aa4643ff4b18"
+    },
+    {
+      "path": "frozen_record/record.zip.part021",
+      "size_bytes": 716800,
+      "sha256": "3168b27c655c36f8dbe1aeca164dd7b5f5ee98b60c783dd274ca171a96b4f0a2"
+    },
+    {
+      "path": "frozen_record/record.zip.part022",
+      "size_bytes": 716800,
+      "sha256": "c5e0ace0bed2b1b4137b5cbf9a54cccc2330dcb718de46b1163c71e0b174b5a7"
+    },
+    {
+      "path": "frozen_record/record.zip.part023",
+      "size_bytes": 716800,
+      "sha256": "5464d5047df4d77264f36662af8b5d0a339951afc06a541d902179855ef1526f"
+    },
+    {
+      "path": "frozen_record/record.zip.part024",
+      "size_bytes": 716800,
+      "sha256": "9d80e63ce8292dfc0021696c5f73822382a1e6d856b171316b0db6ea6777b484"
+    },
+    {
+      "path": "frozen_record/record.zip.part025",
+      "size_bytes": 716800,
+      "sha256": "90b70e6329a400b5781f2e95d56a0d9741e00c22dcbd09d4c3c24b22eeec88f6"
+    },
+    {
+      "path": "frozen_record/record.zip.part026",
+      "size_bytes": 716800,
+      "sha256": "03421a5841ea54b0f8fb2cad3babc5a7b873127900cc51bae5bdcbb3ed942365"
+    },
+    {
+      "path": "frozen_record/record.zip.part027",
+      "size_bytes": 716800,
+      "sha256": "c49b773e8203a4ade0000f8006f150379bac328029fda0c8c31bc1e425dd4b28"
+    },
+    {
+      "path": "frozen_record/record.zip.part028",
+      "size_bytes": 716800,
+      "sha256": "1b8999188c49668a16dc5cdc959e9823d2d66051a8f1cde125d5fb01ec8e6cd5"
+    },
+    {
+      "path": "frozen_record/record.zip.part029",
+      "size_bytes": 716800,
+      "sha256": "20bb2e0d5a62feffb91ab4022be32c956152cf157773ba765ac5b55c70d20ac0"
+    },
+    {
+      "path": "frozen_record/record.zip.part030",
+      "size_bytes": 716800,
+      "sha256": "97441818be29816054a94830c1a1f93d2353eea9afe588400dcf364f3aceee9c"
+    },
+    {
+      "path": "frozen_record/record.zip.part031",
+      "size_bytes": 716800,
+      "sha256": "53b290d57d31185e888631b257bc6af315a8488fd516d70bc98e08dccbf53832"
+    },
+    {
+      "path": "frozen_record/record.zip.part032",
+      "size_bytes": 716800,
+      "sha256": "b8b7308b32dc32a4ffa65dd1abc20e17c292c36b5268a50d8d04844a5bfe6195"
+    },
+    {
+      "path": "frozen_record/record.zip.part033",
+      "size_bytes": 716800,
+      "sha256": "8e73104bd20fc1532af58e5369b67a06dc4b2aa016b3c46e115d6f64eb25ca48"
+    },
+    {
+      "path": "frozen_record/record.zip.part034",
+      "size_bytes": 716800,
+      "sha256": "43ce62b82ebe6f56f6d582ad0f11a5a377ff287c9c83354ede65ffe25346b4b4"
+    },
+    {
+      "path": "frozen_record/record.zip.part035",
+      "size_bytes": 716800,
+      "sha256": "278dcb32deec720cc698c4f95a42d8225d491febbb1afbda92269425119557a9"
+    },
+    {
+      "path": "frozen_record/record.zip.part036",
+      "size_bytes": 716800,
+      "sha256": "ccb5b2305c66bd3fca71058b94e79820877bbbaebc7e73cc827f5fae64fea905"
+    },
+    {
+      "path": "frozen_record/record.zip.part037",
+      "size_bytes": 716800,
+      "sha256": "fca9f17a33e93827cd72743e0967eb4a8ae17e39c9bec53ac0a16488d49b30d3"
+    },
+    {
+      "path": "frozen_record/record.zip.part038",
+      "size_bytes": 716800,
+      "sha256": "9484071d29d8a521597a23e386ce010c7073f01788c1c49ed76075838baedc48"
+    },
+    {
+      "path": "frozen_record/record.zip.part039",
+      "size_bytes": 716800,
+      "sha256": "20f7ae99464be8e175442d9a02bceb27a5cedc9b38ce19b91fd96a2e73ec71f1"
+    },
+    {
+      "path": "frozen_record/record.zip.part040",
+      "size_bytes": 716800,
+      "sha256": "5ea14b95e3d4f9344bfe962f0f9d3253e37f159499e11a14f0a7956be92ad373"
+    },
+    {
+      "path": "frozen_record/record.zip.part041",
+      "size_bytes": 716800,
+      "sha256": "fd3b6067daa5b4d59696ed325fbee541771d4ac59d28a92e5a422856f9a31998"
+    },
+    {
+      "path": "frozen_record/record.zip.part042",
+      "size_bytes": 716800,
+      "sha256": "6d8cca42654feaa44912116341d0ae1de8233017067917d0f4a351324ca65165"
+    },
+    {
+      "path": "frozen_record/record.zip.part043",
+      "size_bytes": 716800,
+      "sha256": "72548cf36c5d36207ac8a588be92091dba6c29a41a7dda55362082eb09e401fb"
+    },
+    {
+      "path": "frozen_record/record.zip.part044",
+      "size_bytes": 716800,
+      "sha256": "275974653048becbe89cd82110b2dc10c2154ab720f18fbe70e12f8f46eb2964"
+    },
+    {
+      "path": "frozen_record/record.zip.part045",
+      "size_bytes": 716800,
+      "sha256": "f6ee986cf5bc658bad10a67eed0715cfe7cebcff8f0f2678f80a042a60a5127d"
+    },
+    {
+      "path": "frozen_record/record.zip.part046",
+      "size_bytes": 716800,
+      "sha256": "694e213ef10dfd250b96de6221f876c07c2a731eabcf4e4377d6eb3985c295f2"
+    },
+    {
+      "path": "frozen_record/record.zip.part047",
+      "size_bytes": 716800,
+      "sha256": "ade210883ac8cea401761feca8377b4b7e6a147dd0b49cd1e55ef0acbf0de2a4"
+    },
+    {
+      "path": "frozen_record/record.zip.part048",
+      "size_bytes": 716800,
+      "sha256": "4267b9da4360a9ebc5bf53927129aab45d97b3be110a365ed7913df3cbf5f07e"
+    },
+    {
+      "path": "frozen_record/record.zip.part049",
+      "size_bytes": 716800,
+      "sha256": "d3a159e040101833bd944763f773d45e2974c917a7e212b59960377c20977522"
+    },
+    {
+      "path": "frozen_record/record.zip.part050",
+      "size_bytes": 716800,
+      "sha256": "c86b36fd3d2bd73eb60593ff80a14ebe69d482f9c48a9c12bc346cd64532754d"
+    },
+    {
+      "path": "frozen_record/record.zip.part051",
+      "size_bytes": 716800,
+      "sha256": "0bb768bb8bba32bcca04d4734f2328e51e108c5a3577a33efb32185c313c2e70"
+    },
+    {
+      "path": "frozen_record/record.zip.part052",
+      "size_bytes": 716800,
+      "sha256": "8c7b2f6d01d893a90c8daa1e1b357cfc895b7a40ca6d5bb9af66ee7e2414e96e"
+    },
+    {
+      "path": "frozen_record/record.zip.part053",
+      "size_bytes": 716800,
+      "sha256": "db1c8aaabfb0ffe0594362c472cf1ec122ea5dfaaed58ec92e632b72f6ddc6d4"
+    },
+    {
+      "path": "frozen_record/record.zip.part054",
+      "size_bytes": 716800,
+      "sha256": "4c5256491b1fa0b58b7fa385a552cc023f3ec3e279ff3b4bb498656428eed7d3"
+    },
+    {
+      "path": "frozen_record/record.zip.part055",
+      "size_bytes": 716800,
+      "sha256": "2bfa42a8b73c36683e998f68e4ab980c4f967b86ecbc2697a08e30aaf0b3d290"
+    },
+    {
+      "path": "frozen_record/record.zip.part056",
+      "size_bytes": 586769,
+      "sha256": "e93620915e77466b2bd865dcc5f830225c085279104b25066c3107d5faf7d003"
+    }
+  ]
+}

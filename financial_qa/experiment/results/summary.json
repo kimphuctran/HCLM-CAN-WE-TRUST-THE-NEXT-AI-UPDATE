@@ -1,0 +1,5877 @@
+{
+  "analysis": {
+    "created_utc": "2026-12-09T14:46:48.812616+00:00",
+    "n_boot": 4000,
+    "seed": 20261209,
+    "confidence": 0.95,
+    "models": [
+      "qwen05",
+      "qwen15"
+    ],
+    "datasets": [
+      "finqa",
+      "tatqa"
+    ],
+    "policy_labels": {
+      "A": "No memory",
+      "N": "Naive correction retrieval",
+      "B": "Same-family correction retrieval",
+      "G": "Accuracy and reuse-cost gate",
+      "R": "Unconstrained risk-utility gate",
+      "C": "HCLM-inspired constrained gate"
+    },
+    "difference_direction": "candidate minus baseline; positive accuracy and negative error differences favour candidate",
+    "primary_contrast": "C versus R isolates the addition of the empirical severe-error admission constraints",
+    "accuracy_definition": "absolute error <= max(1e-4, 0.01 * abs(target))",
+    "execution_exact_definition": "Prediction and target equal after rounding both to 5 decimal places; not the official full-task metric",
+    "severe_definition": "Invalid output OR absolute error / max(abs(target), 0.01) > 0.5",
+    "scale_definition": "Approximately 100 or 0.01 times nonzero target magnitude, with 1% relative tolerance",
+    "sign_definition": "Prediction times target is negative; invalid answers counted separately",
+    "bootstrap": "Paired, question-weighted cluster percentile bootstrap; FinQA company, TAT-QA context",
+    "inference_limits": [
+      "Intervals condition on the sampled benchmark protocol, fitted correction banks, frozen gates and deterministic model outputs; calibration-selection and training uncertainty are not resampled.",
+      "Separate dataset/model panels; no pooled confidence interval or cross-model independence assumption.",
+      "Comparisons and secondary metrics are reported without a multiplicity adjustment; exploratory intervals do not establish population risk guarantees.",
+      "An empirical no-increase constraint on calibration severe errors is not a safety certificate on held-out data or deployment.",
+      "Generation event durations include the actual runtime's cache and scheduling conditions; selected-trace totals are not independently observed deployed policy runtimes.",
+      "Counterfactual output switching evaluates a technical correction-memory policy, not causal manager learning or realised financial value."
+    ],
+    "analysis_script_sha256": "47aa625bbe939c10919fe39de3eb80f82c7624cf7b08f84281a4bb337a40ec4f",
+    "evaluation_script_sha256": "1cd7a228834d663b5d937336f76b1ee49c113c6fb77405360c4614d25cfddeb1",
+    "experiment_script_sha256": "c65cda0ad9236757ba8c031ecf472ab44223686eb372cba86c07d548d32b8bc2",
+    "source_sha256": {
+      "prepared/protocol.json": "87f5332c4ddd4759e51294abcdfacac210be399b6a7288640e33e9dfd35b15c7",
+      "results/qwen05/finqa_frozen_gates.json": "9b2bf45e0b1ca5f40bc5dd6e901d83648fb93da6b77c127587c2d4a9d2a58ada",
+      "results/qwen05/finqa_memories.json": "bb841c787127beebee06530e33bf8f0a5c3e12f54198e2500d5714b91f437db2",
+      "results/qwen05/finqa_calibration_scored.jsonl": "1d41ad32d550463981e6e6c619680443441e043b58f1c7d95ce5728d2a99ad7f",
+      "results/qwen05/finqa_test_scored.jsonl": "8703d4ce990345447c440c5c3518cf2697467cd710da94e248ca3eeabd1abf34",
+      "results/qwen05/tatqa_frozen_gates.json": "74e9b1f24c6576092a06f9c22639224bbc486a5ed4930267affd90f680a76f5a",
+      "results/qwen05/tatqa_memories.json": "4747b37a17bc9c1e1e88c44c56680c56684d74a417cc654ede4b1a134d3cd3c7",
+      "results/qwen05/tatqa_calibration_scored.jsonl": "ae742cfefb22e87f5c26f246e674f7caf2bbe92d53efa77573aa9a5e20c0af37",
+      "results/qwen05/tatqa_test_scored.jsonl": "f67faa79bda08712f444612b014b009a66af3f6e9906fc9cc559c49bc6084561",
+      "results/qwen05/run_complete.json": "3e85039a7923ee87ba43a99dc56b39efa78af2ab1fac1f3bbdadfc8b8cb8591c",
+      "results/qwen05/calibration_complete.json": "5505faf1c0081a8414cd7fafd1ecfdd2f55d0017b3faed4a625df1b4e6f1572f",
+      "results/qwen05/generations.jsonl": "3616dcdafe6829b43e861302553028025fa6fc1153b3a544c63ae68f720debcd",
+      "results/qwen15/finqa_frozen_gates.json": "6ba8a978d5cd1a8959f137c942ed48f9c24ca586b9ac3933f8ab6416531afaf3",
+      "results/qwen15/finqa_memories.json": "7569f1459ced55db381124af29b87e05056314fe9a4a61ab162348df6e2d6178",
+      "results/qwen15/finqa_calibration_scored.jsonl": "5b17467d24055e111b3c483f55d3de1b3a92938ae4b17aeda2071fb6151e331e",
+      "results/qwen15/finqa_test_scored.jsonl": "d073bb6926d1a33500c7eacaff1bdf84f16f1807f41a032a37984a79c8a3c5ea",
+      "results/qwen15/tatqa_frozen_gates.json": "fb839899ddc376f62f52597ba41a46f0262bd7432645d4e32010d73386a50771",
+      "results/qwen15/tatqa_memories.json": "ae9c04bb993a6fe9fe9025e554bec94a34183cf705e0ad14ad5badc59fc12e6e",
+      "results/qwen15/tatqa_calibration_scored.jsonl": "706f2195359f8f5fdb7acb65ddff2437330192855405e1e1c09f28c50e686cf5",
+      "results/qwen15/tatqa_test_scored.jsonl": "9e610dd1f88868f24989cae48e90e37e99e9ac95694e634cea082a64b705b683",
+      "results/qwen15/run_complete.json": "fa24f947fed02a576ff14e3261b41785040be2488a78e8e6382bef401514a338",
+      "results/qwen15/calibration_complete.json": "4b9bc37e823f15ef4c600690b9970509da0066dae7de9c10363c403ba9320694",
+      "results/qwen15/generations.jsonl": "5e8adb94dce09093965e28a36639c126ca1d6fc680dee6282de2750c2a64e612"
+    }
+  },
+  "summary": [
+    {
+      "model": "qwen05",
+      "dataset": "finqa",
+      "policy": "A",
+      "label": "No memory",
+      "split": "test",
+      "n_questions": 128,
+      "n_clusters": 26,
+      "cluster_unit": "company",
+      "n_correction_memories": 63,
+      "n": 128,
+      "correct": 4,
+      "execution_exact": 4,
+      "severe": 103,
+      "invalid": 0,
+      "scale_error": 6,
+      "sign_error": 16,
+      "accuracy": 0.03125,
+      "execution_exact_rate": 0.03125,
+      "severe_rate": 0.8046875,
+      "invalid_rate": 0.0,
+      "scale_error_rate": 0.046875,
+      "sign_error_rate": 0.125,
+      "reuses": 0,
+      "memory_reuse_coverage": 0.0,
+      "protected_n": 84,
+      "protected_severe": 66,
+      "protected_severe_rate": 0.7857142857142857,
+      "risk_utility": -0.37109375,
+      "ordinary_utility": 0.03125,
+      "memory_available_n": 0,
+      "memory_reuse_given_available": null,
+      "memory_rejected_n": 0,
+      "other_threshold": null,
+      "protected_threshold": null,
+      "corrected_errors_vs_A": 0,
+      "introduced_errors_vs_A": 0,
+      "cost_interpretation": "Selected-output trace summaries, not independently measured deployed policy latency",
+      "selected_trace_n_traces": 128,
+      "selected_trace_n_unique_prompts": 128,
+      "selected_trace_seconds_sum": 284.817605248003,
+      "selected_trace_seconds_mean": 2.2251375410000236,
+      "selected_trace_seconds_median": 2.010076491000291,
+      "selected_trace_seconds_p95": 3.960972399100001,
+      "selected_trace_prompt_tokens_sum": 59504,
+      "selected_trace_prompt_tokens_mean": 464.875,
+      "selected_trace_completion_tokens_sum": 1750,
+      "selected_trace_completion_tokens_mean": 13.671875,
+      "selected_trace_completion_tokens_p95": 29.0,
+      "selected_trace_total_tokens_sum": 61254,
+      "selected_trace_missing_token_usage_records": 0,
+      "accuracy_ci_low": 0.0,
+      "accuracy_ci_high": 0.08045977011494253,
+      "severe_rate_ci_low": 0.756578947368421,
+      "severe_rate_ci_high": 0.87,
+      "invalid_rate_ci_low": 0.0,
+      "invalid_rate_ci_high": 0.0,
+      "execution_exact_rate_ci_low": 0.0,
+      "execution_exact_rate_ci_high": 0.08045977011494253,
+      "scale_error_rate_ci_low": 0.010526315789473684,
+      "scale_error_rate_ci_high": 0.10091743119266056,
+      "sign_error_rate_ci_low": 0.0672253229650069,
+      "sign_error_rate_ci_high": 0.17857142857142858
+    },
+    {
+      "model": "qwen05",
+      "dataset": "finqa",
+      "policy": "N",
+      "label": "Naive correction retrieval",
+      "split": "test",
+      "n_questions": 128,
+      "n_clusters": 26,
+      "cluster_unit": "company",
+      "n_correction_memories": 63,
+      "n": 128,
+      "correct": 3,
+      "execution_exact": 3,
+      "severe": 108,
+      "invalid": 2,
+      "scale_error": 9,
+      "sign_error": 23,
+      "accuracy": 0.0234375,
+      "execution_exact_rate": 0.0234375,
+      "severe_rate": 0.84375,
+      "invalid_rate": 0.015625,
+      "scale_error_rate": 0.0703125,
+      "sign_error_rate": 0.1796875,
+      "reuses": 128,
+      "memory_reuse_coverage": 1.0,
+      "protected_n": 84,
+      "protected_severe": 68,
+      "protected_severe_rate": 0.8095238095238095,
+      "risk_utility": -0.4084375,
+      "ordinary_utility": 0.0134375,
+      "memory_available_n": 128,
+      "memory_reuse_given_available": 1.0,
+      "memory_rejected_n": 0,
+      "other_threshold": null,
+      "protected_threshold": null,
+      "corrected_errors_vs_A": 2,
+      "introduced_errors_vs_A": 3,
+      "cost_interpretation": "Selected-output trace summaries, not independently measured deployed policy latency",
+      "selected_trace_n_traces": 128,
+      "selected_trace_n_unique_prompts": 128,
+      "selected_trace_seconds_sum": 195.32591857999614,
+      "selected_trace_seconds_mean": 1.5259837389062199,
+      "selected_trace_seconds_median": 1.4957233690001885,
+      "selected_trace_seconds_p95": 2.2737439809495754,
+      "selected_trace_prompt_tokens_sum": 79239,
+      "selected_trace_prompt_tokens_mean": 619.0546875,
+      "selected_trace_completion_tokens_sum": 2049,
+      "selected_trace_completion_tokens_mean": 16.0078125,
+      "selected_trace_completion_tokens_p95": 29.0,
+      "selected_trace_total_tokens_sum": 81288,
+      "selected_trace_missing_token_usage_records": 0,
+      "accuracy_ci_low": 0.0,
+      "accuracy_ci_high": 0.06666666666666667,
+      "severe_rate_ci_low": 0.7840909090909091,
+      "severe_rate_ci_high": 0.9242424242424242,
+      "invalid_rate_ci_low": 0.0,
+      "invalid_rate_ci_high": 0.04167542016806726,
+      "execution_exact_rate_ci_low": 0.0,
+      "execution_exact_rate_ci_high": 0.06666666666666667,
+      "scale_error_rate_ci_low": 0.021499656829100915,
+      "scale_error_rate_ci_high": 0.13684571016582556,
+      "sign_error_rate_ci_low": 0.1111111111111111,
+      "sign_error_rate_ci_high": 0.24627136058836255
+    },
+    {
+      "model": "qwen05",
+      "dataset": "finqa",
+      "policy": "B",
+      "label": "Same-family correction retrieval",
+      "split": "test",
+      "n_questions": 128,
+      "n_clusters": 26,
+      "cluster_unit": "company",
+      "n_correction_memories": 63,
+      "n": 128,
+      "correct": 5,
+      "execution_exact": 5,
+      "severe": 102,
+      "invalid": 1,
+      "scale_error": 9,
+      "sign_error": 21,
+      "accuracy": 0.0390625,
+      "execution_exact_rate": 0.0390625,
+      "severe_rate": 0.796875,
+      "invalid_rate": 0.0078125,
+      "scale_error_rate": 0.0703125,
+      "sign_error_rate": 0.1640625,
+      "reuses": 128,
+      "memory_reuse_coverage": 1.0,
+      "protected_n": 84,
+      "protected_severe": 64,
+      "protected_severe_rate": 0.7619047619047619,
+      "risk_utility": -0.369375,
+      "ordinary_utility": 0.029062499999999998,
+      "memory_available_n": 128,
+      "memory_reuse_given_available": 1.0,
+      "memory_rejected_n": 0,
+      "other_threshold": null,
+      "protected_threshold": null,
+      "corrected_errors_vs_A": 4,
+      "introduced_errors_vs_A": 3,
+      "cost_interpretation": "Selected-output trace summaries, not independently measured deployed policy latency",
+      "selected_trace_n_traces": 128,
+      "selected_trace_n_unique_prompts": 128,
+      "selected_trace_seconds_sum": 184.1679334390019,
+      "selected_trace_seconds_mean": 1.4388119799922023,
+      "selected_trace_seconds_median": 1.4027817030000733,
+      "selected_trace_seconds_p95": 2.2084938226007123,
+      "selected_trace_prompt_tokens_sum": 78969,
+      "selected_trace_prompt_tokens_mean": 616.9453125,
+      "selected_trace_completion_tokens_sum": 1905,
+      "selected_trace_completion_tokens_mean": 14.8828125,
+      "selected_trace_completion_tokens_p95": 29.0,
+      "selected_trace_total_tokens_sum": 80874,
+      "selected_trace_missing_token_usage_records": 0,
+      "accuracy_ci_low": 0.0,
+      "accuracy_ci_high": 0.09821428571428571,
+      "severe_rate_ci_low": 0.7058823529411765,
+      "severe_rate_ci_high": 0.91,
+      "invalid_rate_ci_low": 0.0,
+      "invalid_rate_ci_high": 0.030303030303030304,
+      "execution_exact_rate_ci_low": 0.0,
+      "execution_exact_rate_ci_high": 0.09821428571428571,
+      "scale_error_rate_ci_low": 0.02361973135710978,
+      "scale_error_rate_ci_high": 0.13446123130103108,
+      "sign_error_rate_ci_low": 0.10525254668930394,
+      "sign_error_rate_ci_high": 0.23015873015873015
+    },
+    {
+      "model": "qwen05",
+      "dataset": "finqa",
+      "policy": "G",
+      "label": "Accuracy and reuse-cost gate",
+      "split": "test",
+      "n_questions": 128,
+      "n_clusters": 26,
+      "cluster_unit": "company",
+      "n_correction_memories": 63,
+      "n": 128,
+      "correct": 4,
+      "execution_exact": 4,
+      "severe": 102,
+      "invalid": 0,
+      "scale_error": 9,
+      "sign_error": 17,
+      "accuracy": 0.03125,
+      "execution_exact_rate": 0.03125,
+      "severe_rate": 0.796875,
+      "invalid_rate": 0.0,
+      "scale_error_rate": 0.0703125,
+      "sign_error_rate": 0.1328125,
+      "reuses": 76,
+      "memory_reuse_coverage": 0.59375,
+      "protected_n": 84,
+      "protected_severe": 64,
+      "protected_severe_rate": 0.7619047619047619,
+      "risk_utility": -0.373125,
+      "ordinary_utility": 0.0253125,
+      "memory_available_n": 128,
+      "memory_reuse_given_available": 0.59375,
+      "memory_rejected_n": 52,
+      "other_threshold": 0.2,
+      "protected_threshold": 0.2,
+      "corrected_errors_vs_A": 1,
+      "introduced_errors_vs_A": 1,
+      "cost_interpretation": "Selected-output trace summaries, not independently measured deployed policy latency",
+      "selected_trace_n_traces": 128,
+      "selected_trace_n_unique_prompts": 128,
+      "selected_trace_seconds_sum": 225.65056527799788,
+      "selected_trace_seconds_mean": 1.7628950412343585,
+      "selected_trace_seconds_median": 1.6622000809998099,
+      "selected_trace_seconds_p95": 2.9522452288497334,
+      "selected_trace_prompt_tokens_sum": 71331,
+      "selected_trace_prompt_tokens_mean": 557.2734375,
+      "selected_trace_completion_tokens_sum": 1812,
+      "selected_trace_completion_tokens_mean": 14.15625,
+      "selected_trace_completion_tokens_p95": 28.64999999999999,
+      "selected_trace_total_tokens_sum": 73143,
+      "selected_trace_missing_token_usage_records": 0,
+      "accuracy_ci_low": 0.0,
+      "accuracy_ci_high": 0.07954796862429607,
+      "severe_rate_ci_low": 0.7218006356096427,
+      "severe_rate_ci_high": 0.8823529411764706,
+      "invalid_rate_ci_low": 0.0,
+      "invalid_rate_ci_high": 0.0,
+      "execution_exact_rate_ci_low": 0.0,
+      "execution_exact_rate_ci_high": 0.07954796862429607,
+      "scale_error_rate_ci_low": 0.02361973135710978,
+      "scale_error_rate_ci_high": 0.13446123130103108,
+      "sign_error_rate_ci_low": 0.08148148148148149,
+      "sign_error_rate_ci_high": 0.19048956661316216
+    },
+    {
+      "model": "qwen05",
+      "dataset": "finqa",
+      "policy": "R",
+      "label": "Unconstrained risk-utility gate",
+      "split": "test",
+      "n_questions": 128,
+      "n_clusters": 26,
+      "cluster_unit": "company",
+      "n_correction_memories": 63,
+      "n": 128,
+      "correct": 5,
+      "execution_exact": 5,
+      "severe": 102,
+      "invalid": 0,
+      "scale_error": 9,
+      "sign_error": 18,
+      "accuracy": 0.0390625,
+      "execution_exact_rate": 0.0390625,
+      "severe_rate": 0.796875,
+      "invalid_rate": 0.0,
+      "scale_error_rate": 0.0703125,
+      "sign_error_rate": 0.140625,
+      "reuses": 90,
+      "memory_reuse_coverage": 0.703125,
+      "protected_n": 84,
+      "protected_severe": 64,
+      "protected_severe_rate": 0.7619047619047619,
+      "risk_utility": -0.36640625,
+      "ordinary_utility": 0.03203125,
+      "memory_available_n": 128,
+      "memory_reuse_given_available": 0.703125,
+      "memory_rejected_n": 38,
+      "other_threshold": 0.2,
+      "protected_threshold": 0.1,
+      "corrected_errors_vs_A": 2,
+      "introduced_errors_vs_A": 1,
+      "cost_interpretation": "Selected-output trace summaries, not independently measured deployed policy latency",
+      "selected_trace_n_traces": 128,
+      "selected_trace_n_unique_prompts": 128,
+      "selected_trace_seconds_sum": 219.05190827099796,
+      "selected_trace_seconds_mean": 1.7113430333671715,
+      "selected_trace_seconds_median": 1.5941955399998733,
+      "selected_trace_seconds_p95": 2.894907058899706,
+      "selected_trace_prompt_tokens_sum": 73543,
+      "selected_trace_prompt_tokens_mean": 574.5546875,
+      "selected_trace_completion_tokens_sum": 1874,
+      "selected_trace_completion_tokens_mean": 14.640625,
+      "selected_trace_completion_tokens_p95": 28.64999999999999,
+      "selected_trace_total_tokens_sum": 75417,
+      "selected_trace_missing_token_usage_records": 0,
+      "accuracy_ci_low": 0.0,
+      "accuracy_ci_high": 0.10416666666666667,
+      "severe_rate_ci_low": 0.7173884589119053,
+      "severe_rate_ci_high": 0.8907563025210085,
+      "invalid_rate_ci_low": 0.0,
+      "invalid_rate_ci_high": 0.0,
+      "execution_exact_rate_ci_low": 0.0,
+      "execution_exact_rate_ci_high": 0.10416666666666667,
+      "scale_error_rate_ci_low": 0.02361973135710978,
+      "scale_error_rate_ci_high": 0.13446123130103108,
+      "sign_error_rate_ci_low": 0.08981700276576893,
+      "sign_error_rate_ci_high": 0.2017563978754225
+    },
+    {
+      "model": "qwen05",
+      "dataset": "finqa",
+      "policy": "C",
+      "label": "HCLM-inspired constrained gate",
+      "split": "test",
+      "n_questions": 128,
+      "n_clusters": 26,
+      "cluster_unit": "company",
+      "n_correction_memories": 63,
+      "n": 128,
+      "correct": 5,
+      "execution_exact": 5,
+      "severe": 102,
+      "invalid": 0,
+      "scale_error": 9,
+      "sign_error": 18,
+      "accuracy": 0.0390625,
+      "execution_exact_rate": 0.0390625,
+      "severe_rate": 0.796875,
+      "invalid_rate": 0.0,
+      "scale_error_rate": 0.0703125,
+      "sign_error_rate": 0.140625,
+      "reuses": 90,
+      "memory_reuse_coverage": 0.703125,
+      "protected_n": 84,
+      "protected_severe": 64,
+      "protected_severe_rate": 0.7619047619047619,
+      "risk_utility": -0.36640625,
+      "ordinary_utility": 0.03203125,
+      "memory_available_n": 128,
+      "memory_reuse_given_available": 0.703125,
+      "memory_rejected_n": 38,
+      "other_threshold": 0.2,
+      "protected_threshold": 0.1,
+      "corrected_errors_vs_A": 2,
+      "introduced_errors_vs_A": 1,
+      "cost_interpretation": "Selected-output trace summaries, not independently measured deployed policy latency",
+      "selected_trace_n_traces": 128,
+      "selected_trace_n_unique_prompts": 128,
+      "selected_trace_seconds_sum": 219.05190827099796,
+      "selected_trace_seconds_mean": 1.7113430333671715,
+      "selected_trace_seconds_median": 1.5941955399998733,
+      "selected_trace_seconds_p95": 2.894907058899706,
+      "selected_trace_prompt_tokens_sum": 73543,
+      "selected_trace_prompt_tokens_mean": 574.5546875,
+      "selected_trace_completion_tokens_sum": 1874,
+      "selected_trace_completion_tokens_mean": 14.640625,
+      "selected_trace_completion_tokens_p95": 28.64999999999999,
+      "selected_trace_total_tokens_sum": 75417,
+      "selected_trace_missing_token_usage_records": 0,
+      "accuracy_ci_low": 0.0,
+      "accuracy_ci_high": 0.10416666666666667,
+      "severe_rate_ci_low": 0.7173884589119053,
+      "severe_rate_ci_high": 0.8907563025210085,
+      "invalid_rate_ci_low": 0.0,
+      "invalid_rate_ci_high": 0.0,
+      "execution_exact_rate_ci_low": 0.0,
+      "execution_exact_rate_ci_high": 0.10416666666666667,
+      "scale_error_rate_ci_low": 0.02361973135710978,
+      "scale_error_rate_ci_high": 0.13446123130103108,
+      "sign_error_rate_ci_low": 0.08981700276576893,
+      "sign_error_rate_ci_high": 0.2017563978754225
+    },
+    {
+      "model": "qwen05",
+      "dataset": "tatqa",
+      "policy": "A",
+      "label": "No memory",
+      "split": "test",
+      "n_questions": 128,
+      "n_clusters": 128,
+      "cluster_unit": "context",
+      "n_correction_memories": 59,
+      "n": 128,
+      "correct": 6,
+      "execution_exact": 6,
+      "severe": 114,
+      "invalid": 0,
+      "scale_error": 6,
+      "sign_error": 32,
+      "accuracy": 0.046875,
+      "execution_exact_rate": 0.046875,
+      "severe_rate": 0.890625,
+      "invalid_rate": 0.0,
+      "scale_error_rate": 0.046875,
+      "sign_error_rate": 0.25,
+      "reuses": 0,
+      "memory_reuse_coverage": 0.0,
+      "protected_n": 55,
+      "protected_severe": 52,
+      "protected_severe_rate": 0.9454545454545454,
+      "risk_utility": -0.3984375,
+      "ordinary_utility": 0.046875,
+      "memory_available_n": 0,
+      "memory_reuse_given_available": null,
+      "memory_rejected_n": 0,
+      "other_threshold": null,
+      "protected_threshold": null,
+      "corrected_errors_vs_A": 0,
+      "introduced_errors_vs_A": 0,
+      "cost_interpretation": "Selected-output trace summaries, not independently measured deployed policy latency",
+      "selected_trace_n_traces": 128,
+      "selected_trace_n_unique_prompts": 128,
+      "selected_trace_seconds_sum": 365.75703808900016,
+      "selected_trace_seconds_mean": 2.8574768600703138,
+      "selected_trace_seconds_median": 2.65531647600028,
+      "selected_trace_seconds_p95": 4.802113348050033,
+      "selected_trace_prompt_tokens_sum": 68416,
+      "selected_trace_prompt_tokens_mean": 534.5,
+      "selected_trace_completion_tokens_sum": 2336,
+      "selected_trace_completion_tokens_mean": 18.25,
+      "selected_trace_completion_tokens_p95": 29.0,
+      "selected_trace_total_tokens_sum": 70752,
+      "selected_trace_missing_token_usage_records": 0,
+      "accuracy_ci_low": 0.015625,
+      "accuracy_ci_high": 0.0859375,
+      "severe_rate_ci_low": 0.8359375,
+      "severe_rate_ci_high": 0.9453125,
+      "invalid_rate_ci_low": 0.0,
+      "invalid_rate_ci_high": 0.0,
+      "execution_exact_rate_ci_low": 0.015625,
+      "execution_exact_rate_ci_high": 0.0859375,
+      "scale_error_rate_ci_low": 0.015625,
+      "scale_error_rate_ci_high": 0.0859375,
+      "sign_error_rate_ci_low": 0.1796875,
+      "sign_error_rate_ci_high": 0.328125
+    },
+    {
+      "model": "qwen05",
+      "dataset": "tatqa",
+      "policy": "N",
+      "label": "Naive correction retrieval",
+      "split": "test",
+      "n_questions": 128,
+      "n_clusters": 128,
+      "cluster_unit": "context",
+      "n_correction_memories": 59,
+      "n": 128,
+      "correct": 9,
+      "execution_exact": 8,
+      "severe": 112,
+      "invalid": 0,
+      "scale_error": 14,
+      "sign_error": 31,
+      "accuracy": 0.0703125,
+      "execution_exact_rate": 0.0625,
+      "severe_rate": 0.875,
+      "invalid_rate": 0.0,
+      "scale_error_rate": 0.109375,
+      "sign_error_rate": 0.2421875,
+      "reuses": 128,
+      "memory_reuse_coverage": 1.0,
+      "protected_n": 55,
+      "protected_severe": 52,
+      "protected_severe_rate": 0.9454545454545454,
+      "risk_utility": -0.3771875,
+      "ordinary_utility": 0.0603125,
+      "memory_available_n": 128,
+      "memory_reuse_given_available": 1.0,
+      "memory_rejected_n": 0,
+      "other_threshold": null,
+      "protected_threshold": null,
+      "corrected_errors_vs_A": 5,
+      "introduced_errors_vs_A": 2,
+      "cost_interpretation": "Selected-output trace summaries, not independently measured deployed policy latency",
+      "selected_trace_n_traces": 128,
+      "selected_trace_n_unique_prompts": 128,
+      "selected_trace_seconds_sum": 236.70063447300527,
+      "selected_trace_seconds_mean": 1.8492237068203536,
+      "selected_trace_seconds_median": 1.834782511999947,
+      "selected_trace_seconds_p95": 2.536412284200014,
+      "selected_trace_prompt_tokens_sum": 91774,
+      "selected_trace_prompt_tokens_mean": 716.984375,
+      "selected_trace_completion_tokens_sum": 2332,
+      "selected_trace_completion_tokens_mean": 18.21875,
+      "selected_trace_completion_tokens_p95": 30.949999999999974,
+      "selected_trace_total_tokens_sum": 94106,
+      "selected_trace_missing_token_usage_records": 0,
+      "accuracy_ci_low": 0.03125,
+      "accuracy_ci_high": 0.1171875,
+      "severe_rate_ci_low": 0.8125,
+      "severe_rate_ci_high": 0.9296875,
+      "invalid_rate_ci_low": 0.0,
+      "invalid_rate_ci_high": 0.0,
+      "execution_exact_rate_ci_low": 0.0234375,
+      "execution_exact_rate_ci_high": 0.109375,
+      "scale_error_rate_ci_low": 0.0546875,
+      "scale_error_rate_ci_high": 0.1640625,
+      "sign_error_rate_ci_low": 0.171875,
+      "sign_error_rate_ci_high": 0.3203125
+    },
+    {
+      "model": "qwen05",
+      "dataset": "tatqa",
+      "policy": "B",
+      "label": "Same-family correction retrieval",
+      "split": "test",
+      "n_questions": 128,
+      "n_clusters": 128,
+      "cluster_unit": "context",
+      "n_correction_memories": 59,
+      "n": 128,
+      "correct": 14,
+      "execution_exact": 12,
+      "severe": 97,
+      "invalid": 1,
+      "scale_error": 15,
+      "sign_error": 29,
+      "accuracy": 0.109375,
+      "execution_exact_rate": 0.09375,
+      "severe_rate": 0.7578125,
+      "invalid_rate": 0.0078125,
+      "scale_error_rate": 0.1171875,
+      "sign_error_rate": 0.2265625,
+      "reuses": 127,
+      "memory_reuse_coverage": 0.9921875,
+      "protected_n": 55,
+      "protected_severe": 50,
+      "protected_severe_rate": 0.9090909090909091,
+      "risk_utility": -0.279453125,
+      "ordinary_utility": 0.099453125,
+      "memory_available_n": 127,
+      "memory_reuse_given_available": 1.0,
+      "memory_rejected_n": 0,
+      "other_threshold": null,
+      "protected_threshold": null,
+      "corrected_errors_vs_A": 9,
+      "introduced_errors_vs_A": 1,
+      "cost_interpretation": "Selected-output trace summaries, not independently measured deployed policy latency",
+      "selected_trace_n_traces": 128,
+      "selected_trace_n_unique_prompts": 128,
+      "selected_trace_seconds_sum": 220.69124723100686,
+      "selected_trace_seconds_mean": 1.724150368992241,
+      "selected_trace_seconds_median": 1.6702810375004447,
+      "selected_trace_seconds_p95": 2.4910621649502445,
+      "selected_trace_prompt_tokens_sum": 90774,
+      "selected_trace_prompt_tokens_mean": 709.171875,
+      "selected_trace_completion_tokens_sum": 2174,
+      "selected_trace_completion_tokens_mean": 16.984375,
+      "selected_trace_completion_tokens_p95": 29.0,
+      "selected_trace_total_tokens_sum": 92948,
+      "selected_trace_missing_token_usage_records": 0,
+      "accuracy_ci_low": 0.0625,
+      "accuracy_ci_high": 0.1640625,
+      "severe_rate_ci_low": 0.6796875,
+      "severe_rate_ci_high": 0.828125,
+      "invalid_rate_ci_low": 0.0,
+      "invalid_rate_ci_high": 0.0234375,
+      "execution_exact_rate_ci_low": 0.046875,
+      "execution_exact_rate_ci_high": 0.1484375,
+      "scale_error_rate_ci_low": 0.0625,
+      "scale_error_rate_ci_high": 0.1796875,
+      "sign_error_rate_ci_low": 0.15625,
+      "sign_error_rate_ci_high": 0.3046875
+    },
+    {
+      "model": "qwen05",
+      "dataset": "tatqa",
+      "policy": "G",
+      "label": "Accuracy and reuse-cost gate",
+      "split": "test",
+      "n_questions": 128,
+      "n_clusters": 128,
+      "cluster_unit": "context",
+      "n_correction_memories": 59,
+      "n": 128,
+      "correct": 7,
+      "execution_exact": 7,
+      "severe": 113,
+      "invalid": 0,
+      "scale_error": 6,
+      "sign_error": 32,
+      "accuracy": 0.0546875,
+      "execution_exact_rate": 0.0546875,
+      "severe_rate": 0.8828125,
+      "invalid_rate": 0.0,
+      "scale_error_rate": 0.046875,
+      "sign_error_rate": 0.25,
+      "reuses": 14,
+      "memory_reuse_coverage": 0.109375,
+      "protected_n": 55,
+      "protected_severe": 52,
+      "protected_severe_rate": 0.9454545454545454,
+      "risk_utility": -0.3878125,
+      "ordinary_utility": 0.05359375,
+      "memory_available_n": 127,
+      "memory_reuse_given_available": 0.11023622047244094,
+      "memory_rejected_n": 113,
+      "other_threshold": 0.4,
+      "protected_threshold": 1.01,
+      "corrected_errors_vs_A": 2,
+      "introduced_errors_vs_A": 1,
+      "cost_interpretation": "Selected-output trace summaries, not independently measured deployed policy latency",
+      "selected_trace_n_traces": 128,
+      "selected_trace_n_unique_prompts": 128,
+      "selected_trace_seconds_sum": 346.934338482004,
+      "selected_trace_seconds_mean": 2.7104245193906564,
+      "selected_trace_seconds_median": 2.510797742500017,
+      "selected_trace_seconds_p95": 4.802113348050033,
+      "selected_trace_prompt_tokens_sum": 70832,
+      "selected_trace_prompt_tokens_mean": 553.375,
+      "selected_trace_completion_tokens_sum": 2267,
+      "selected_trace_completion_tokens_mean": 17.7109375,
+      "selected_trace_completion_tokens_p95": 29.0,
+      "selected_trace_total_tokens_sum": 73099,
+      "selected_trace_missing_token_usage_records": 0,
+      "accuracy_ci_low": 0.0234375,
+      "accuracy_ci_high": 0.09375,
+      "severe_rate_ci_low": 0.8203125,
+      "severe_rate_ci_high": 0.9375,
+      "invalid_rate_ci_low": 0.0,
+      "invalid_rate_ci_high": 0.0,
+      "execution_exact_rate_ci_low": 0.0234375,
+      "execution_exact_rate_ci_high": 0.09375,
+      "scale_error_rate_ci_low": 0.015625,
+      "scale_error_rate_ci_high": 0.0859375,
+      "sign_error_rate_ci_low": 0.1796875,
+      "sign_error_rate_ci_high": 0.328125
+    },
+    {
+      "model": "qwen05",
+      "dataset": "tatqa",
+      "policy": "R",
+      "label": "Unconstrained risk-utility gate",
+      "split": "test",
+      "n_questions": 128,
+      "n_clusters": 128,
+      "cluster_unit": "context",
+      "n_correction_memories": 59,
+      "n": 128,
+      "correct": 12,
+      "execution_exact": 11,
+      "severe": 99,
+      "invalid": 1,
+      "scale_error": 5,
+      "sign_error": 28,
+      "accuracy": 0.09375,
+      "execution_exact_rate": 0.0859375,
+      "severe_rate": 0.7734375,
+      "invalid_rate": 0.0078125,
+      "scale_error_rate": 0.0390625,
+      "sign_error_rate": 0.21875,
+      "reuses": 73,
+      "memory_reuse_coverage": 0.5703125,
+      "protected_n": 55,
+      "protected_severe": 52,
+      "protected_severe_rate": 0.9454545454545454,
+      "risk_utility": -0.298671875,
+      "ordinary_utility": 0.088046875,
+      "memory_available_n": 127,
+      "memory_reuse_given_available": 0.5748031496062992,
+      "memory_rejected_n": 54,
+      "other_threshold": 0.0,
+      "protected_threshold": 1.01,
+      "corrected_errors_vs_A": 7,
+      "introduced_errors_vs_A": 1,
+      "cost_interpretation": "Selected-output trace summaries, not independently measured deployed policy latency",
+      "selected_trace_n_traces": 128,
+      "selected_trace_n_unique_prompts": 128,
+      "selected_trace_seconds_sum": 275.28259484200225,
+      "selected_trace_seconds_mean": 2.1506452722031426,
+      "selected_trace_seconds_median": 1.7975187520000873,
+      "selected_trace_seconds_p95": 4.170676359750131,
+      "selected_trace_prompt_tokens_sum": 80736,
+      "selected_trace_prompt_tokens_mean": 630.75,
+      "selected_trace_completion_tokens_sum": 2121,
+      "selected_trace_completion_tokens_mean": 16.5703125,
+      "selected_trace_completion_tokens_p95": 29.0,
+      "selected_trace_total_tokens_sum": 82857,
+      "selected_trace_missing_token_usage_records": 0,
+      "accuracy_ci_low": 0.046875,
+      "accuracy_ci_high": 0.1484375,
+      "severe_rate_ci_low": 0.703125,
+      "severe_rate_ci_high": 0.84375,
+      "invalid_rate_ci_low": 0.0,
+      "invalid_rate_ci_high": 0.0234375,
+      "execution_exact_rate_ci_low": 0.0390625,
+      "execution_exact_rate_ci_high": 0.140625,
+      "scale_error_rate_ci_low": 0.0078125,
+      "scale_error_rate_ci_high": 0.078125,
+      "sign_error_rate_ci_low": 0.1484375,
+      "sign_error_rate_ci_high": 0.2890625
+    },
+    {
+      "model": "qwen05",
+      "dataset": "tatqa",
+      "policy": "C",
+      "label": "HCLM-inspired constrained gate",
+      "split": "test",
+      "n_questions": 128,
+      "n_clusters": 128,
+      "cluster_unit": "context",
+      "n_correction_memories": 59,
+      "n": 128,
+      "correct": 12,
+      "execution_exact": 11,
+      "severe": 99,
+      "invalid": 1,
+      "scale_error": 5,
+      "sign_error": 28,
+      "accuracy": 0.09375,
+      "execution_exact_rate": 0.0859375,
+      "severe_rate": 0.7734375,
+      "invalid_rate": 0.0078125,
+      "scale_error_rate": 0.0390625,
+      "sign_error_rate": 0.21875,
+      "reuses": 73,
+      "memory_reuse_coverage": 0.5703125,
+      "protected_n": 55,
+      "protected_severe": 52,
+      "protected_severe_rate": 0.9454545454545454,
+      "risk_utility": -0.298671875,
+      "ordinary_utility": 0.088046875,
+      "memory_available_n": 127,
+      "memory_reuse_given_available": 0.5748031496062992,
+      "memory_rejected_n": 54,
+      "other_threshold": 0.0,
+      "protected_threshold": 1.01,
+      "corrected_errors_vs_A": 7,
+      "introduced_errors_vs_A": 1,
+      "cost_interpretation": "Selected-output trace summaries, not independently measured deployed policy latency",
+      "selected_trace_n_traces": 128,
+      "selected_trace_n_unique_prompts": 128,
+      "selected_trace_seconds_sum": 275.28259484200225,
+      "selected_trace_seconds_mean": 2.1506452722031426,
+      "selected_trace_seconds_median": 1.7975187520000873,
+      "selected_trace_seconds_p95": 4.170676359750131,
+      "selected_trace_prompt_tokens_sum": 80736,
+      "selected_trace_prompt_tokens_mean": 630.75,
+      "selected_trace_completion_tokens_sum": 2121,
+      "selected_trace_completion_tokens_mean": 16.5703125,
+      "selected_trace_completion_tokens_p95": 29.0,
+      "selected_trace_total_tokens_sum": 82857,
+      "selected_trace_missing_token_usage_records": 0,
+      "accuracy_ci_low": 0.046875,
+      "accuracy_ci_high": 0.1484375,
+      "severe_rate_ci_low": 0.703125,
+      "severe_rate_ci_high": 0.84375,
+      "invalid_rate_ci_low": 0.0,
+      "invalid_rate_ci_high": 0.0234375,
+      "execution_exact_rate_ci_low": 0.0390625,
+      "execution_exact_rate_ci_high": 0.140625,
+      "scale_error_rate_ci_low": 0.0078125,
+      "scale_error_rate_ci_high": 0.078125,
+      "sign_error_rate_ci_low": 0.1484375,
+      "sign_error_rate_ci_high": 0.2890625
+    },
+    {
+      "model": "qwen15",
+      "dataset": "finqa",
+      "policy": "A",
+      "label": "No memory",
+      "split": "test",
+      "n_questions": 128,
+      "n_clusters": 26,
+      "cluster_unit": "company",
+      "n_correction_memories": 55,
+      "n": 128,
+      "correct": 20,
+      "execution_exact": 19,
+      "severe": 100,
+      "invalid": 1,
+      "scale_error": 39,
+      "sign_error": 16,
+      "accuracy": 0.15625,
+      "execution_exact_rate": 0.1484375,
+      "severe_rate": 0.78125,
+      "invalid_rate": 0.0078125,
+      "scale_error_rate": 0.3046875,
+      "sign_error_rate": 0.125,
+      "reuses": 0,
+      "memory_reuse_coverage": 0.0,
+      "protected_n": 84,
+      "protected_severe": 77,
+      "protected_severe_rate": 0.9166666666666666,
+      "risk_utility": -0.234375,
+      "ordinary_utility": 0.15625,
+      "memory_available_n": 0,
+      "memory_reuse_given_available": null,
+      "memory_rejected_n": 0,
+      "other_threshold": null,
+      "protected_threshold": null,
+      "corrected_errors_vs_A": 0,
+      "introduced_errors_vs_A": 0,
+      "cost_interpretation": "Selected-output trace summaries, not independently measured deployed policy latency",
+      "selected_trace_n_traces": 128,
+      "selected_trace_n_unique_prompts": 128,
+      "selected_trace_seconds_sum": 377.38349545900473,
+      "selected_trace_seconds_mean": 2.9483085582734745,
+      "selected_trace_seconds_median": 2.644327595500272,
+      "selected_trace_seconds_p95": 4.368909965400007,
+      "selected_trace_prompt_tokens_sum": 59504,
+      "selected_trace_prompt_tokens_mean": 464.875,
+      "selected_trace_completion_tokens_sum": 2312,
+      "selected_trace_completion_tokens_mean": 18.0625,
+      "selected_trace_completion_tokens_p95": 30.0,
+      "selected_trace_total_tokens_sum": 61816,
+      "selected_trace_missing_token_usage_records": 0,
+      "accuracy_ci_low": 0.08333333333333333,
+      "accuracy_ci_high": 0.2413793103448276,
+      "severe_rate_ci_low": 0.7019230769230769,
+      "severe_rate_ci_high": 0.8409090909090909,
+      "invalid_rate_ci_low": 0.0,
+      "invalid_rate_ci_high": 0.02913335237007427,
+      "execution_exact_rate_ci_low": 0.08107611287758348,
+      "execution_exact_rate_ci_high": 0.22388059701492538,
+      "scale_error_rate_ci_low": 0.2095182724252492,
+      "scale_error_rate_ci_high": 0.37419699844747284,
+      "sign_error_rate_ci_low": 0.07086439969340116,
+      "sign_error_rate_ci_high": 0.20833333333333334
+    },
+    {
+      "model": "qwen15",
+      "dataset": "finqa",
+      "policy": "N",
+      "label": "Naive correction retrieval",
+      "split": "test",
+      "n_questions": 128,
+      "n_clusters": 26,
+      "cluster_unit": "company",
+      "n_correction_memories": 55,
+      "n": 128,
+      "correct": 13,
+      "execution_exact": 13,
+      "severe": 103,
+      "invalid": 1,
+      "scale_error": 44,
+      "sign_error": 11,
+      "accuracy": 0.1015625,
+      "execution_exact_rate": 0.1015625,
+      "severe_rate": 0.8046875,
+      "invalid_rate": 0.0078125,
+      "scale_error_rate": 0.34375,
+      "sign_error_rate": 0.0859375,
+      "reuses": 128,
+      "memory_reuse_coverage": 1.0,
+      "protected_n": 84,
+      "protected_severe": 75,
+      "protected_severe_rate": 0.8928571428571429,
+      "risk_utility": -0.31078125,
+      "ordinary_utility": 0.0915625,
+      "memory_available_n": 128,
+      "memory_reuse_given_available": 1.0,
+      "memory_rejected_n": 0,
+      "other_threshold": null,
+      "protected_threshold": null,
+      "corrected_errors_vs_A": 3,
+      "introduced_errors_vs_A": 10,
+      "cost_interpretation": "Selected-output trace summaries, not independently measured deployed policy latency",
+      "selected_trace_n_traces": 128,
+      "selected_trace_n_unique_prompts": 128,
+      "selected_trace_seconds_sum": 267.5388475720001,
+      "selected_trace_seconds_mean": 2.090147246656251,
+      "selected_trace_seconds_median": 2.0272588094994717,
+      "selected_trace_seconds_p95": 2.891708085950085,
+      "selected_trace_prompt_tokens_sum": 80489,
+      "selected_trace_prompt_tokens_mean": 628.8203125,
+      "selected_trace_completion_tokens_sum": 2469,
+      "selected_trace_completion_tokens_mean": 19.2890625,
+      "selected_trace_completion_tokens_p95": 30.0,
+      "selected_trace_total_tokens_sum": 82958,
+      "selected_trace_missing_token_usage_records": 0,
+      "accuracy_ci_low": 0.06059952978056429,
+      "accuracy_ci_high": 0.13636984600099356,
+      "severe_rate_ci_low": 0.757811286878882,
+      "severe_rate_ci_high": 0.8454545454545455,
+      "invalid_rate_ci_low": 0.0,
+      "invalid_rate_ci_high": 0.02913335237007427,
+      "execution_exact_rate_ci_low": 0.06059952978056429,
+      "execution_exact_rate_ci_high": 0.13636984600099356,
+      "scale_error_rate_ci_low": 0.23893805309734514,
+      "scale_error_rate_ci_high": 0.4455545892427081,
+      "sign_error_rate_ci_low": 0.047998630136986305,
+      "sign_error_rate_ci_high": 0.1442332474226804
+    },
+    {
+      "model": "qwen15",
+      "dataset": "finqa",
+      "policy": "B",
+      "label": "Same-family correction retrieval",
+      "split": "test",
+      "n_questions": 128,
+      "n_clusters": 26,
+      "cluster_unit": "company",
+      "n_correction_memories": 55,
+      "n": 128,
+      "correct": 13,
+      "execution_exact": 13,
+      "severe": 107,
+      "invalid": 0,
+      "scale_error": 48,
+      "sign_error": 11,
+      "accuracy": 0.1015625,
+      "execution_exact_rate": 0.1015625,
+      "severe_rate": 0.8359375,
+      "invalid_rate": 0.0,
+      "scale_error_rate": 0.375,
+      "sign_error_rate": 0.0859375,
+      "reuses": 128,
+      "memory_reuse_coverage": 1.0,
+      "protected_n": 84,
+      "protected_severe": 78,
+      "protected_severe_rate": 0.9285714285714286,
+      "risk_utility": -0.32640625,
+      "ordinary_utility": 0.0915625,
+      "memory_available_n": 128,
+      "memory_reuse_given_available": 1.0,
+      "memory_rejected_n": 0,
+      "other_threshold": null,
+      "protected_threshold": null,
+      "corrected_errors_vs_A": 4,
+      "introduced_errors_vs_A": 11,
+      "cost_interpretation": "Selected-output trace summaries, not independently measured deployed policy latency",
+      "selected_trace_n_traces": 128,
+      "selected_trace_n_unique_prompts": 128,
+      "selected_trace_seconds_sum": 248.81158821900226,
+      "selected_trace_seconds_mean": 1.9438405329609552,
+      "selected_trace_seconds_median": 1.929246495499683,
+      "selected_trace_seconds_p95": 2.6027023932999778,
+      "selected_trace_prompt_tokens_sum": 79412,
+      "selected_trace_prompt_tokens_mean": 620.40625,
+      "selected_trace_completion_tokens_sum": 2346,
+      "selected_trace_completion_tokens_mean": 18.328125,
+      "selected_trace_completion_tokens_p95": 29.0,
+      "selected_trace_total_tokens_sum": 81758,
+      "selected_trace_missing_token_usage_records": 0,
+      "accuracy_ci_low": 0.06470515071700322,
+      "accuracy_ci_high": 0.14000318471337583,
+      "severe_rate_ci_low": 0.7959183673469388,
+      "severe_rate_ci_high": 0.8715655139967067,
+      "invalid_rate_ci_low": 0.0,
+      "invalid_rate_ci_high": 0.0,
+      "execution_exact_rate_ci_low": 0.06470515071700322,
+      "execution_exact_rate_ci_high": 0.14000318471337583,
+      "scale_error_rate_ci_low": 0.2692204301075269,
+      "scale_error_rate_ci_high": 0.47413793103448276,
+      "sign_error_rate_ci_low": 0.04300691244239633,
+      "sign_error_rate_ci_high": 0.1376225877886745
+    },
+    {
+      "model": "qwen15",
+      "dataset": "finqa",
+      "policy": "G",
+      "label": "Accuracy and reuse-cost gate",
+      "split": "test",
+      "n_questions": 128,
+      "n_clusters": 26,
+      "cluster_unit": "company",
+      "n_correction_memories": 55,
+      "n": 128,
+      "correct": 15,
+      "execution_exact": 15,
+      "severe": 106,
+      "invalid": 1,
+      "scale_error": 40,
+      "sign_error": 15,
+      "accuracy": 0.1171875,
+      "execution_exact_rate": 0.1171875,
+      "severe_rate": 0.828125,
+      "invalid_rate": 0.0078125,
+      "scale_error_rate": 0.3125,
+      "sign_error_rate": 0.1171875,
+      "reuses": 44,
+      "memory_reuse_coverage": 0.34375,
+      "protected_n": 84,
+      "protected_severe": 77,
+      "protected_severe_rate": 0.9166666666666666,
+      "risk_utility": -0.3003125,
+      "ordinary_utility": 0.11375,
+      "memory_available_n": 128,
+      "memory_reuse_given_available": 0.34375,
+      "memory_rejected_n": 84,
+      "other_threshold": 0.0,
+      "protected_threshold": 1.01,
+      "corrected_errors_vs_A": 2,
+      "introduced_errors_vs_A": 7,
+      "cost_interpretation": "Selected-output trace summaries, not independently measured deployed policy latency",
+      "selected_trace_n_traces": 128,
+      "selected_trace_n_unique_prompts": 128,
+      "selected_trace_seconds_sum": 326.52753620600197,
+      "selected_trace_seconds_mean": 2.5509963766093904,
+      "selected_trace_seconds_median": 2.3517347350002638,
+      "selected_trace_seconds_p95": 4.246121938599571,
+      "selected_trace_prompt_tokens_sum": 65970,
+      "selected_trace_prompt_tokens_mean": 515.390625,
+      "selected_trace_completion_tokens_sum": 2313,
+      "selected_trace_completion_tokens_mean": 18.0703125,
+      "selected_trace_completion_tokens_p95": 29.0,
+      "selected_trace_total_tokens_sum": 68283,
+      "selected_trace_missing_token_usage_records": 0,
+      "accuracy_ci_low": 0.06086956521739131,
+      "accuracy_ci_high": 0.17647058823529413,
+      "severe_rate_ci_low": 0.7771074744839229,
+      "severe_rate_ci_high": 0.8809523809523809,
+      "invalid_rate_ci_low": 0.0,
+      "invalid_rate_ci_high": 0.02913335237007427,
+      "execution_exact_rate_ci_low": 0.06086956521739131,
+      "execution_exact_rate_ci_high": 0.17647058823529413,
+      "scale_error_rate_ci_low": 0.21999450549450553,
+      "scale_error_rate_ci_high": 0.3875968992248062,
+      "sign_error_rate_ci_low": 0.07746478873239436,
+      "sign_error_rate_ci_high": 0.1775752855659398
+    },
+    {
+      "model": "qwen15",
+      "dataset": "finqa",
+      "policy": "R",
+      "label": "Unconstrained risk-utility gate",
+      "split": "test",
+      "n_questions": 128,
+      "n_clusters": 26,
+      "cluster_unit": "company",
+      "n_correction_memories": 55,
+      "n": 128,
+      "correct": 15,
+      "execution_exact": 15,
+      "severe": 106,
+      "invalid": 1,
+      "scale_error": 40,
+      "sign_error": 15,
+      "accuracy": 0.1171875,
+      "execution_exact_rate": 0.1171875,
+      "severe_rate": 0.828125,
+      "invalid_rate": 0.0078125,
+      "scale_error_rate": 0.3125,
+      "sign_error_rate": 0.1171875,
+      "reuses": 44,
+      "memory_reuse_coverage": 0.34375,
+      "protected_n": 84,
+      "protected_severe": 77,
+      "protected_severe_rate": 0.9166666666666666,
+      "risk_utility": -0.3003125,
+      "ordinary_utility": 0.11375,
+      "memory_available_n": 128,
+      "memory_reuse_given_available": 0.34375,
+      "memory_rejected_n": 84,
+      "other_threshold": 0.0,
+      "protected_threshold": 1.01,
+      "corrected_errors_vs_A": 2,
+      "introduced_errors_vs_A": 7,
+      "cost_interpretation": "Selected-output trace summaries, not independently measured deployed policy latency",
+      "selected_trace_n_traces": 128,
+      "selected_trace_n_unique_prompts": 128,
+      "selected_trace_seconds_sum": 326.52753620600197,
+      "selected_trace_seconds_mean": 2.5509963766093904,
+      "selected_trace_seconds_median": 2.3517347350002638,
+      "selected_trace_seconds_p95": 4.246121938599571,
+      "selected_trace_prompt_tokens_sum": 65970,
+      "selected_trace_prompt_tokens_mean": 515.390625,
+      "selected_trace_completion_tokens_sum": 2313,
+      "selected_trace_completion_tokens_mean": 18.0703125,
+      "selected_trace_completion_tokens_p95": 29.0,
+      "selected_trace_total_tokens_sum": 68283,
+      "selected_trace_missing_token_usage_records": 0,
+      "accuracy_ci_low": 0.06086956521739131,
+      "accuracy_ci_high": 0.17647058823529413,
+      "severe_rate_ci_low": 0.7771074744839229,
+      "severe_rate_ci_high": 0.8809523809523809,
+      "invalid_rate_ci_low": 0.0,
+      "invalid_rate_ci_high": 0.02913335237007427,
+      "execution_exact_rate_ci_low": 0.06086956521739131,
+      "execution_exact_rate_ci_high": 0.17647058823529413,
+      "scale_error_rate_ci_low": 0.21999450549450553,
+      "scale_error_rate_ci_high": 0.3875968992248062,
+      "sign_error_rate_ci_low": 0.07746478873239436,
+      "sign_error_rate_ci_high": 0.1775752855659398
+    },
+    {
+      "model": "qwen15",
+      "dataset": "finqa",
+      "policy": "C",
+      "label": "HCLM-inspired constrained gate",
+      "split": "test",
+      "n_questions": 128,
+      "n_clusters": 26,
+      "cluster_unit": "company",
+      "n_correction_memories": 55,
+      "n": 128,
+      "correct": 15,
+      "execution_exact": 15,
+      "severe": 106,
+      "invalid": 1,
+      "scale_error": 40,
+      "sign_error": 15,
+      "accuracy": 0.1171875,
+      "execution_exact_rate": 0.1171875,
+      "severe_rate": 0.828125,
+      "invalid_rate": 0.0078125,
+      "scale_error_rate": 0.3125,
+      "sign_error_rate": 0.1171875,
+      "reuses": 44,
+      "memory_reuse_coverage": 0.34375,
+      "protected_n": 84,
+      "protected_severe": 77,
+      "protected_severe_rate": 0.9166666666666666,
+      "risk_utility": -0.3003125,
+      "ordinary_utility": 0.11375,
+      "memory_available_n": 128,
+      "memory_reuse_given_available": 0.34375,
+      "memory_rejected_n": 84,
+      "other_threshold": 0.0,
+      "protected_threshold": 1.01,
+      "corrected_errors_vs_A": 2,
+      "introduced_errors_vs_A": 7,
+      "cost_interpretation": "Selected-output trace summaries, not independently measured deployed policy latency",
+      "selected_trace_n_traces": 128,
+      "selected_trace_n_unique_prompts": 128,
+      "selected_trace_seconds_sum": 326.52753620600197,
+      "selected_trace_seconds_mean": 2.5509963766093904,
+      "selected_trace_seconds_median": 2.3517347350002638,
+      "selected_trace_seconds_p95": 4.246121938599571,
+      "selected_trace_prompt_tokens_sum": 65970,
+      "selected_trace_prompt_tokens_mean": 515.390625,
+      "selected_trace_completion_tokens_sum": 2313,
+      "selected_trace_completion_tokens_mean": 18.0703125,
+      "selected_trace_completion_tokens_p95": 29.0,
+      "selected_trace_total_tokens_sum": 68283,
+      "selected_trace_missing_token_usage_records": 0,
+      "accuracy_ci_low": 0.06086956521739131,
+      "accuracy_ci_high": 0.17647058823529413,
+      "severe_rate_ci_low": 0.7771074744839229,
+      "severe_rate_ci_high": 0.8809523809523809,
+      "invalid_rate_ci_low": 0.0,
+      "invalid_rate_ci_high": 0.02913335237007427,
+      "execution_exact_rate_ci_low": 0.06086956521739131,
+      "execution_exact_rate_ci_high": 0.17647058823529413,
+      "scale_error_rate_ci_low": 0.21999450549450553,
+      "scale_error_rate_ci_high": 0.3875968992248062,
+      "sign_error_rate_ci_low": 0.07746478873239436,
+      "sign_error_rate_ci_high": 0.1775752855659398
+    },
+    {
+      "model": "qwen15",
+      "dataset": "tatqa",
+      "policy": "A",
+      "label": "No memory",
+      "split": "test",
+      "n_questions": 128,
+      "n_clusters": 128,
+      "cluster_unit": "context",
+      "n_correction_memories": 49,
+      "n": 128,
+      "correct": 33,
+      "execution_exact": 32,
+      "severe": 79,
+      "invalid": 0,
+      "scale_error": 26,
+      "sign_error": 19,
+      "accuracy": 0.2578125,
+      "execution_exact_rate": 0.25,
+      "severe_rate": 0.6171875,
+      "invalid_rate": 0.0,
+      "scale_error_rate": 0.203125,
+      "sign_error_rate": 0.1484375,
+      "reuses": 0,
+      "memory_reuse_coverage": 0.0,
+      "protected_n": 55,
+      "protected_severe": 52,
+      "protected_severe_rate": 0.9454545454545454,
+      "risk_utility": -0.05078125,
+      "ordinary_utility": 0.2578125,
+      "memory_available_n": 0,
+      "memory_reuse_given_available": null,
+      "memory_rejected_n": 0,
+      "other_threshold": null,
+      "protected_threshold": null,
+      "corrected_errors_vs_A": 0,
+      "introduced_errors_vs_A": 0,
+      "cost_interpretation": "Selected-output trace summaries, not independently measured deployed policy latency",
+      "selected_trace_n_traces": 128,
+      "selected_trace_n_unique_prompts": 128,
+      "selected_trace_seconds_sum": 406.08555452599467,
+      "selected_trace_seconds_mean": 3.1725433947343333,
+      "selected_trace_seconds_median": 2.8507642699996723,
+      "selected_trace_seconds_p95": 5.496939836250019,
+      "selected_trace_prompt_tokens_sum": 68416,
+      "selected_trace_prompt_tokens_mean": 534.5,
+      "selected_trace_completion_tokens_sum": 2113,
+      "selected_trace_completion_tokens_mean": 16.5078125,
+      "selected_trace_completion_tokens_p95": 29.0,
+      "selected_trace_total_tokens_sum": 70529,
+      "selected_trace_missing_token_usage_records": 0,
+      "accuracy_ci_low": 0.1875,
+      "accuracy_ci_high": 0.3359375,
+      "severe_rate_ci_low": 0.53125,
+      "severe_rate_ci_high": 0.6953125,
+      "invalid_rate_ci_low": 0.0,
+      "invalid_rate_ci_high": 0.0,
+      "execution_exact_rate_ci_low": 0.1796875,
+      "execution_exact_rate_ci_high": 0.328125,
+      "scale_error_rate_ci_low": 0.140625,
+      "scale_error_rate_ci_high": 0.2734375,
+      "sign_error_rate_ci_low": 0.0859375,
+      "sign_error_rate_ci_high": 0.2109375
+    },
+    {
+      "model": "qwen15",
+      "dataset": "tatqa",
+      "policy": "N",
+      "label": "Naive correction retrieval",
+      "split": "test",
+      "n_questions": 128,
+      "n_clusters": 128,
+      "cluster_unit": "context",
+      "n_correction_memories": 49,
+      "n": 128,
+      "correct": 26,
+      "execution_exact": 24,
+      "severe": 93,
+      "invalid": 0,
+      "scale_error": 31,
+      "sign_error": 13,
+      "accuracy": 0.203125,
+      "execution_exact_rate": 0.1875,
+      "severe_rate": 0.7265625,
+      "invalid_rate": 0.0,
+      "scale_error_rate": 0.2421875,
+      "sign_error_rate": 0.1015625,
+      "reuses": 128,
+      "memory_reuse_coverage": 1.0,
+      "protected_n": 55,
+      "protected_severe": 51,
+      "protected_severe_rate": 0.9272727272727272,
+      "risk_utility": -0.17015625,
+      "ordinary_utility": 0.193125,
+      "memory_available_n": 128,
+      "memory_reuse_given_available": 1.0,
+      "memory_rejected_n": 0,
+      "other_threshold": null,
+      "protected_threshold": null,
+      "corrected_errors_vs_A": 13,
+      "introduced_errors_vs_A": 20,
+      "cost_interpretation": "Selected-output trace summaries, not independently measured deployed policy latency",
+      "selected_trace_n_traces": 128,
+      "selected_trace_n_unique_prompts": 128,
+      "selected_trace_seconds_sum": 276.30038626000623,
+      "selected_trace_seconds_mean": 2.1585967676562987,
+      "selected_trace_seconds_median": 2.143320266500268,
+      "selected_trace_seconds_p95": 2.8516654449498215,
+      "selected_trace_prompt_tokens_sum": 92306,
+      "selected_trace_prompt_tokens_mean": 721.140625,
+      "selected_trace_completion_tokens_sum": 2444,
+      "selected_trace_completion_tokens_mean": 19.09375,
+      "selected_trace_completion_tokens_p95": 29.0,
+      "selected_trace_total_tokens_sum": 94750,
+      "selected_trace_missing_token_usage_records": 0,
+      "accuracy_ci_low": 0.1328125,
+      "accuracy_ci_high": 0.2734375,
+      "severe_rate_ci_low": 0.6484375,
+      "severe_rate_ci_high": 0.796875,
+      "invalid_rate_ci_low": 0.0,
+      "invalid_rate_ci_high": 0.0,
+      "execution_exact_rate_ci_low": 0.125,
+      "execution_exact_rate_ci_high": 0.2578125,
+      "scale_error_rate_ci_low": 0.171875,
+      "scale_error_rate_ci_high": 0.3203125,
+      "sign_error_rate_ci_low": 0.0546875,
+      "sign_error_rate_ci_high": 0.15625
+    },
+    {
+      "model": "qwen15",
+      "dataset": "tatqa",
+      "policy": "B",
+      "label": "Same-family correction retrieval",
+      "split": "test",
+      "n_questions": 128,
+      "n_clusters": 128,
+      "cluster_unit": "context",
+      "n_correction_memories": 49,
+      "n": 128,
+      "correct": 40,
+      "execution_exact": 37,
+      "severe": 78,
+      "invalid": 0,
+      "scale_error": 35,
+      "sign_error": 14,
+      "accuracy": 0.3125,
+      "execution_exact_rate": 0.2890625,
+      "severe_rate": 0.609375,
+      "invalid_rate": 0.0,
+      "scale_error_rate": 0.2734375,
+      "sign_error_rate": 0.109375,
+      "reuses": 127,
+      "memory_reuse_coverage": 0.9921875,
+      "protected_n": 55,
+      "protected_severe": 50,
+      "protected_severe_rate": 0.9090909090909091,
+      "risk_utility": -0.002109375,
+      "ordinary_utility": 0.302578125,
+      "memory_available_n": 127,
+      "memory_reuse_given_available": 1.0,
+      "memory_rejected_n": 0,
+      "other_threshold": null,
+      "protected_threshold": null,
+      "corrected_errors_vs_A": 16,
+      "introduced_errors_vs_A": 9,
+      "cost_interpretation": "Selected-output trace summaries, not independently measured deployed policy latency",
+      "selected_trace_n_traces": 128,
+      "selected_trace_n_unique_prompts": 128,
+      "selected_trace_seconds_sum": 248.8296267370133,
+      "selected_trace_seconds_mean": 1.9439814588829165,
+      "selected_trace_seconds_median": 1.8761122109999633,
+      "selected_trace_seconds_p95": 2.771645173700426,
+      "selected_trace_prompt_tokens_sum": 90430,
+      "selected_trace_prompt_tokens_mean": 706.484375,
+      "selected_trace_completion_tokens_sum": 2179,
+      "selected_trace_completion_tokens_mean": 17.0234375,
+      "selected_trace_completion_tokens_p95": 27.64999999999999,
+      "selected_trace_total_tokens_sum": 92609,
+      "selected_trace_missing_token_usage_records": 0,
+      "accuracy_ci_low": 0.234375,
+      "accuracy_ci_high": 0.3984375,
+      "severe_rate_ci_low": 0.5234375,
+      "severe_rate_ci_high": 0.6875,
+      "invalid_rate_ci_low": 0.0,
+      "invalid_rate_ci_high": 0.0,
+      "execution_exact_rate_ci_low": 0.2109375,
+      "execution_exact_rate_ci_high": 0.3671875,
+      "scale_error_rate_ci_low": 0.1953125,
+      "scale_error_rate_ci_high": 0.3515625,
+      "sign_error_rate_ci_low": 0.0625,
+      "sign_error_rate_ci_high": 0.1640625
+    },
+    {
+      "model": "qwen15",
+      "dataset": "tatqa",
+      "policy": "G",
+      "label": "Accuracy and reuse-cost gate",
+      "split": "test",
+      "n_questions": 128,
+      "n_clusters": 128,
+      "cluster_unit": "context",
+      "n_correction_memories": 49,
+      "n": 128,
+      "correct": 35,
+      "execution_exact": 34,
+      "severe": 79,
+      "invalid": 0,
+      "scale_error": 28,
+      "sign_error": 18,
+      "accuracy": 0.2734375,
+      "execution_exact_rate": 0.265625,
+      "severe_rate": 0.6171875,
+      "invalid_rate": 0.0,
+      "scale_error_rate": 0.21875,
+      "sign_error_rate": 0.140625,
+      "reuses": 13,
+      "memory_reuse_coverage": 0.1015625,
+      "protected_n": 55,
+      "protected_severe": 51,
+      "protected_severe_rate": 0.9272727272727272,
+      "risk_utility": -0.036171875,
+      "ordinary_utility": 0.272421875,
+      "memory_available_n": 127,
+      "memory_reuse_given_available": 0.10236220472440945,
+      "memory_rejected_n": 114,
+      "other_threshold": 0.4,
+      "protected_threshold": 0.65,
+      "corrected_errors_vs_A": 4,
+      "introduced_errors_vs_A": 2,
+      "cost_interpretation": "Selected-output trace summaries, not independently measured deployed policy latency",
+      "selected_trace_n_traces": 128,
+      "selected_trace_n_unique_prompts": 128,
+      "selected_trace_seconds_sum": 387.56529495700033,
+      "selected_trace_seconds_mean": 3.027853866851565,
+      "selected_trace_seconds_median": 2.7022446644996307,
+      "selected_trace_seconds_p95": 5.212475211199397,
+      "selected_trace_prompt_tokens_sum": 70572,
+      "selected_trace_prompt_tokens_mean": 551.34375,
+      "selected_trace_completion_tokens_sum": 2090,
+      "selected_trace_completion_tokens_mean": 16.328125,
+      "selected_trace_completion_tokens_p95": 29.0,
+      "selected_trace_total_tokens_sum": 72662,
+      "selected_trace_missing_token_usage_records": 0,
+      "accuracy_ci_low": 0.1953125,
+      "accuracy_ci_high": 0.3515625,
+      "severe_rate_ci_low": 0.53125,
+      "severe_rate_ci_high": 0.703125,
+      "invalid_rate_ci_low": 0.0,
+      "invalid_rate_ci_high": 0.0,
+      "execution_exact_rate_ci_low": 0.1875,
+      "execution_exact_rate_ci_high": 0.34375,
+      "scale_error_rate_ci_low": 0.15605468750000073,
+      "scale_error_rate_ci_high": 0.2890625,
+      "sign_error_rate_ci_low": 0.0859375,
+      "sign_error_rate_ci_high": 0.203125
+    },
+    {
+      "model": "qwen15",
+      "dataset": "tatqa",
+      "policy": "R",
+      "label": "Unconstrained risk-utility gate",
+      "split": "test",
+      "n_questions": 128,
+      "n_clusters": 128,
+      "cluster_unit": "context",
+      "n_correction_memories": 49,
+      "n": 128,
+      "correct": 35,
+      "execution_exact": 34,
+      "severe": 79,
+      "invalid": 0,
+      "scale_error": 28,
+      "sign_error": 18,
+      "accuracy": 0.2734375,
+      "execution_exact_rate": 0.265625,
+      "severe_rate": 0.6171875,
+      "invalid_rate": 0.0,
+      "scale_error_rate": 0.21875,
+      "sign_error_rate": 0.140625,
+      "reuses": 13,
+      "memory_reuse_coverage": 0.1015625,
+      "protected_n": 55,
+      "protected_severe": 51,
+      "protected_severe_rate": 0.9272727272727272,
+      "risk_utility": -0.036171875,
+      "ordinary_utility": 0.272421875,
+      "memory_available_n": 127,
+      "memory_reuse_given_available": 0.10236220472440945,
+      "memory_rejected_n": 114,
+      "other_threshold": 0.4,
+      "protected_threshold": 0.65,
+      "corrected_errors_vs_A": 4,
+      "introduced_errors_vs_A": 2,
+      "cost_interpretation": "Selected-output trace summaries, not independently measured deployed policy latency",
+      "selected_trace_n_traces": 128,
+      "selected_trace_n_unique_prompts": 128,
+      "selected_trace_seconds_sum": 387.56529495700033,
+      "selected_trace_seconds_mean": 3.027853866851565,
+      "selected_trace_seconds_median": 2.7022446644996307,
+      "selected_trace_seconds_p95": 5.212475211199397,
+      "selected_trace_prompt_tokens_sum": 70572,
+      "selected_trace_prompt_tokens_mean": 551.34375,
+      "selected_trace_completion_tokens_sum": 2090,
+      "selected_trace_completion_tokens_mean": 16.328125,
+      "selected_trace_completion_tokens_p95": 29.0,
+      "selected_trace_total_tokens_sum": 72662,
+      "selected_trace_missing_token_usage_records": 0,
+      "accuracy_ci_low": 0.1953125,
+      "accuracy_ci_high": 0.3515625,
+      "severe_rate_ci_low": 0.53125,
+      "severe_rate_ci_high": 0.703125,
+      "invalid_rate_ci_low": 0.0,
+      "invalid_rate_ci_high": 0.0,
+      "execution_exact_rate_ci_low": 0.1875,
+      "execution_exact_rate_ci_high": 0.34375,
+      "scale_error_rate_ci_low": 0.15605468750000073,
+      "scale_error_rate_ci_high": 0.2890625,
+      "sign_error_rate_ci_low": 0.0859375,
+      "sign_error_rate_ci_high": 0.203125
+    },
+    {
+      "model": "qwen15",
+      "dataset": "tatqa",
+      "policy": "C",
+      "label": "HCLM-inspired constrained gate",
+      "split": "test",
+      "n_questions": 128,
+      "n_clusters": 128,
+      "cluster_unit": "context",
+      "n_correction_memories": 49,
+      "n": 128,
+      "correct": 35,
+      "execution_exact": 34,
+      "severe": 79,
+      "invalid": 0,
+      "scale_error": 28,
+      "sign_error": 18,
+      "accuracy": 0.2734375,
+      "execution_exact_rate": 0.265625,
+      "severe_rate": 0.6171875,
+      "invalid_rate": 0.0,
+      "scale_error_rate": 0.21875,
+      "sign_error_rate": 0.140625,
+      "reuses": 13,
+      "memory_reuse_coverage": 0.1015625,
+      "protected_n": 55,
+      "protected_severe": 51,
+      "protected_severe_rate": 0.9272727272727272,
+      "risk_utility": -0.036171875,
+      "ordinary_utility": 0.272421875,
+      "memory_available_n": 127,
+      "memory_reuse_given_available": 0.10236220472440945,
+      "memory_rejected_n": 114,
+      "other_threshold": 0.4,
+      "protected_threshold": 0.65,
+      "corrected_errors_vs_A": 4,
+      "introduced_errors_vs_A": 2,
+      "cost_interpretation": "Selected-output trace summaries, not independently measured deployed policy latency",
+      "selected_trace_n_traces": 128,
+      "selected_trace_n_unique_prompts": 128,
+      "selected_trace_seconds_sum": 387.56529495700033,
+      "selected_trace_seconds_mean": 3.027853866851565,
+      "selected_trace_seconds_median": 2.7022446644996307,
+      "selected_trace_seconds_p95": 5.212475211199397,
+      "selected_trace_prompt_tokens_sum": 70572,
+      "selected_trace_prompt_tokens_mean": 551.34375,
+      "selected_trace_completion_tokens_sum": 2090,
+      "selected_trace_completion_tokens_mean": 16.328125,
+      "selected_trace_completion_tokens_p95": 29.0,
+      "selected_trace_total_tokens_sum": 72662,
+      "selected_trace_missing_token_usage_records": 0,
+      "accuracy_ci_low": 0.1953125,
+      "accuracy_ci_high": 0.3515625,
+      "severe_rate_ci_low": 0.53125,
+      "severe_rate_ci_high": 0.703125,
+      "invalid_rate_ci_low": 0.0,
+      "invalid_rate_ci_high": 0.0,
+      "execution_exact_rate_ci_low": 0.1875,
+      "execution_exact_rate_ci_high": 0.34375,
+      "scale_error_rate_ci_low": 0.15605468750000073,
+      "scale_error_rate_ci_high": 0.2890625,
+      "sign_error_rate_ci_low": 0.0859375,
+      "sign_error_rate_ci_high": 0.203125
+    }
+  ],
+  "comparisons": [
+    {
+      "model": "qwen05",
+      "dataset": "finqa",
+      "comparison": "C_vs_R",
+      "candidate_policy": "C",
+      "baseline_policy": "R",
+      "principal_constraint_contrast": true,
+      "cluster_unit": "company",
+      "n_items": 128,
+      "n_clusters": 26,
+      "n_boot": 4000,
+      "seed": 20261209,
+      "confidence": 0.95,
+      "resampling_unit": "supplied report/company cluster",
+      "weighting": "question-weighted paired ratio bootstrap",
+      "difference_direction": "candidate minus baseline",
+      "metrics": {
+        "accuracy": {
+          "baseline": 0.0390625,
+          "candidate": 0.0390625,
+          "difference": 0.0,
+          "baseline_ci": [
+            0.0,
+            0.10416666666666667
+          ],
+          "candidate_ci": [
+            0.0,
+            0.10416666666666667
+          ],
+          "difference_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "severe_rate": {
+          "baseline": 0.796875,
+          "candidate": 0.796875,
+          "difference": 0.0,
+          "baseline_ci": [
+            0.7173884589119053,
+            0.8907563025210085
+          ],
+          "candidate_ci": [
+            0.7173884589119053,
+            0.8907563025210085
+          ],
+          "difference_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "invalid_rate": {
+          "baseline": 0.0,
+          "candidate": 0.0,
+          "difference": 0.0,
+          "baseline_ci": [
+            0.0,
+            0.0
+          ],
+          "candidate_ci": [
+            0.0,
+            0.0
+          ],
+          "difference_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "execution_exact_rate": {
+          "baseline": 0.0390625,
+          "candidate": 0.0390625,
+          "difference": 0.0,
+          "baseline_ci": [
+            0.0,
+            0.10416666666666667
+          ],
+          "candidate_ci": [
+            0.0,
+            0.10416666666666667
+          ],
+          "difference_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "scale_error_rate": {
+          "baseline": 0.0703125,
+          "candidate": 0.0703125,
+          "difference": 0.0,
+          "baseline_ci": [
+            0.02361973135710978,
+            0.13446123130103108
+          ],
+          "candidate_ci": [
+            0.02361973135710978,
+            0.13446123130103108
+          ],
+          "difference_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "sign_error_rate": {
+          "baseline": 0.140625,
+          "candidate": 0.140625,
+          "difference": 0.0,
+          "baseline_ci": [
+            0.08981700276576893,
+            0.2017563978754225
+          ],
+          "candidate_ci": [
+            0.08981700276576893,
+            0.2017563978754225
+          ],
+          "difference_ci": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "corrected_errors": 0,
+      "introduced_errors": 0,
+      "warnings": [],
+      "exact_corrected_errors": 0,
+      "exact_introduced_errors": 0
+    },
+    {
+      "model": "qwen05",
+      "dataset": "finqa",
+      "comparison": "C_vs_B",
+      "candidate_policy": "C",
+      "baseline_policy": "B",
+      "principal_constraint_contrast": false,
+      "cluster_unit": "company",
+      "n_items": 128,
+      "n_clusters": 26,
+      "n_boot": 4000,
+      "seed": 20261209,
+      "confidence": 0.95,
+      "resampling_unit": "supplied report/company cluster",
+      "weighting": "question-weighted paired ratio bootstrap",
+      "difference_direction": "candidate minus baseline",
+      "metrics": {
+        "accuracy": {
+          "baseline": 0.0390625,
+          "candidate": 0.0390625,
+          "difference": 0.0,
+          "baseline_ci": [
+            0.0,
+            0.09821428571428571
+          ],
+          "candidate_ci": [
+            0.0,
+            0.10416666666666667
+          ],
+          "difference_ci": [
+            -0.027399141953936466,
+            0.038461538461538464
+          ]
+        },
+        "severe_rate": {
+          "baseline": 0.796875,
+          "candidate": 0.796875,
+          "difference": 0.0,
+          "baseline_ci": [
+            0.7058823529411765,
+            0.91
+          ],
+          "candidate_ci": [
+            0.7173884589119053,
+            0.8907563025210085
+          ],
+          "difference_ci": [
+            -0.06315789473684208,
+            0.040462427745664664
+          ]
+        },
+        "invalid_rate": {
+          "baseline": 0.0078125,
+          "candidate": 0.0,
+          "difference": -0.0078125,
+          "baseline_ci": [
+            0.0,
+            0.030303030303030304
+          ],
+          "candidate_ci": [
+            0.0,
+            0.0
+          ],
+          "difference_ci": [
+            -0.030303030303030304,
+            0.0
+          ]
+        },
+        "execution_exact_rate": {
+          "baseline": 0.0390625,
+          "candidate": 0.0390625,
+          "difference": 0.0,
+          "baseline_ci": [
+            0.0,
+            0.09821428571428571
+          ],
+          "candidate_ci": [
+            0.0,
+            0.10416666666666667
+          ],
+          "difference_ci": [
+            -0.027399141953936466,
+            0.038461538461538464
+          ]
+        },
+        "scale_error_rate": {
+          "baseline": 0.0703125,
+          "candidate": 0.0703125,
+          "difference": 0.0,
+          "baseline_ci": [
+            0.02361973135710978,
+            0.13446123130103108
+          ],
+          "candidate_ci": [
+            0.02361973135710978,
+            0.13446123130103108
+          ],
+          "difference_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "sign_error_rate": {
+          "baseline": 0.1640625,
+          "candidate": 0.140625,
+          "difference": -0.0234375,
+          "baseline_ci": [
+            0.10525254668930394,
+            0.23015873015873015
+          ],
+          "candidate_ci": [
+            0.08981700276576893,
+            0.2017563978754225
+          ],
+          "difference_ci": [
+            -0.05405405405405406,
+            0.010752688172043015
+          ]
+        }
+      },
+      "corrected_errors": 2,
+      "introduced_errors": 2,
+      "warnings": [],
+      "exact_corrected_errors": 2,
+      "exact_introduced_errors": 2
+    },
+    {
+      "model": "qwen05",
+      "dataset": "finqa",
+      "comparison": "C_vs_G",
+      "candidate_policy": "C",
+      "baseline_policy": "G",
+      "principal_constraint_contrast": false,
+      "cluster_unit": "company",
+      "n_items": 128,
+      "n_clusters": 26,
+      "n_boot": 4000,
+      "seed": 20261209,
+      "confidence": 0.95,
+      "resampling_unit": "supplied report/company cluster",
+      "weighting": "question-weighted paired ratio bootstrap",
+      "difference_direction": "candidate minus baseline",
+      "metrics": {
+        "accuracy": {
+          "baseline": 0.03125,
+          "candidate": 0.0390625,
+          "difference": 0.0078125,
+          "baseline_ci": [
+            0.0,
+            0.07954796862429607
+          ],
+          "candidate_ci": [
+            0.0,
+            0.10416666666666667
+          ],
+          "difference_ci": [
+            0.0,
+            0.02740040216161871
+          ]
+        },
+        "severe_rate": {
+          "baseline": 0.796875,
+          "candidate": 0.796875,
+          "difference": 0.0,
+          "baseline_ci": [
+            0.7218006356096427,
+            0.8823529411764706
+          ],
+          "candidate_ci": [
+            0.7173884589119053,
+            0.8907563025210085
+          ],
+          "difference_ci": [
+            -0.02777777777777779,
+            0.03226330121491422
+          ]
+        },
+        "invalid_rate": {
+          "baseline": 0.0,
+          "candidate": 0.0,
+          "difference": 0.0,
+          "baseline_ci": [
+            0.0,
+            0.0
+          ],
+          "candidate_ci": [
+            0.0,
+            0.0
+          ],
+          "difference_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "execution_exact_rate": {
+          "baseline": 0.03125,
+          "candidate": 0.0390625,
+          "difference": 0.0078125,
+          "baseline_ci": [
+            0.0,
+            0.07954796862429607
+          ],
+          "candidate_ci": [
+            0.0,
+            0.10416666666666667
+          ],
+          "difference_ci": [
+            0.0,
+            0.02740040216161871
+          ]
+        },
+        "scale_error_rate": {
+          "baseline": 0.0703125,
+          "candidate": 0.0703125,
+          "difference": 0.0,
+          "baseline_ci": [
+            0.02361973135710978,
+            0.13446123130103108
+          ],
+          "candidate_ci": [
+            0.02361973135710978,
+            0.13446123130103108
+          ],
+          "difference_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "sign_error_rate": {
+          "baseline": 0.1328125,
+          "candidate": 0.140625,
+          "difference": 0.0078125,
+          "baseline_ci": [
+            0.08148148148148149,
+            0.19048956661316216
+          ],
+          "candidate_ci": [
+            0.08981700276576893,
+            0.2017563978754225
+          ],
+          "difference_ci": [
+            0.0,
+            0.030537863532056394
+          ]
+        }
+      },
+      "corrected_errors": 1,
+      "introduced_errors": 0,
+      "warnings": [],
+      "exact_corrected_errors": 1,
+      "exact_introduced_errors": 0
+    },
+    {
+      "model": "qwen05",
+      "dataset": "finqa",
+      "comparison": "G_vs_B",
+      "candidate_policy": "G",
+      "baseline_policy": "B",
+      "principal_constraint_contrast": false,
+      "cluster_unit": "company",
+      "n_items": 128,
+      "n_clusters": 26,
+      "n_boot": 4000,
+      "seed": 20261209,
+      "confidence": 0.95,
+      "resampling_unit": "supplied report/company cluster",
+      "weighting": "question-weighted paired ratio bootstrap",
+      "difference_direction": "candidate minus baseline",
+      "metrics": {
+        "accuracy": {
+          "baseline": 0.0390625,
+          "candidate": 0.03125,
+          "difference": -0.0078125,
+          "baseline_ci": [
+            0.0,
+            0.09821428571428571
+          ],
+          "candidate_ci": [
+            0.0,
+            0.07954796862429607
+          ],
+          "difference_ci": [
+            -0.038461538461538464,
+            0.03261765408504542
+          ]
+        },
+        "severe_rate": {
+          "baseline": 0.796875,
+          "candidate": 0.796875,
+          "difference": 0.0,
+          "baseline_ci": [
+            0.7058823529411765,
+            0.91
+          ],
+          "candidate_ci": [
+            0.7218006356096427,
+            0.8823529411764706
+          ],
+          "difference_ci": [
+            -0.07318356867779206,
+            0.05294117647058816
+          ]
+        },
+        "invalid_rate": {
+          "baseline": 0.0078125,
+          "candidate": 0.0,
+          "difference": -0.0078125,
+          "baseline_ci": [
+            0.0,
+            0.030303030303030304
+          ],
+          "candidate_ci": [
+            0.0,
+            0.0
+          ],
+          "difference_ci": [
+            -0.030303030303030304,
+            0.0
+          ]
+        },
+        "execution_exact_rate": {
+          "baseline": 0.0390625,
+          "candidate": 0.03125,
+          "difference": -0.0078125,
+          "baseline_ci": [
+            0.0,
+            0.09821428571428571
+          ],
+          "candidate_ci": [
+            0.0,
+            0.07954796862429607
+          ],
+          "difference_ci": [
+            -0.038461538461538464,
+            0.03261765408504542
+          ]
+        },
+        "scale_error_rate": {
+          "baseline": 0.0703125,
+          "candidate": 0.0703125,
+          "difference": 0.0,
+          "baseline_ci": [
+            0.02361973135710978,
+            0.13446123130103108
+          ],
+          "candidate_ci": [
+            0.02361973135710978,
+            0.13446123130103108
+          ],
+          "difference_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "sign_error_rate": {
+          "baseline": 0.1640625,
+          "candidate": 0.1328125,
+          "difference": -0.03125,
+          "baseline_ci": [
+            0.10525254668930394,
+            0.23015873015873015
+          ],
+          "candidate_ci": [
+            0.08148148148148149,
+            0.19048956661316216
+          ],
+          "difference_ci": [
+            -0.06666666666666665,
+            0.0
+          ]
+        }
+      },
+      "corrected_errors": 2,
+      "introduced_errors": 3,
+      "warnings": [],
+      "exact_corrected_errors": 2,
+      "exact_introduced_errors": 3
+    },
+    {
+      "model": "qwen05",
+      "dataset": "finqa",
+      "comparison": "C_vs_A",
+      "candidate_policy": "C",
+      "baseline_policy": "A",
+      "principal_constraint_contrast": false,
+      "cluster_unit": "company",
+      "n_items": 128,
+      "n_clusters": 26,
+      "n_boot": 4000,
+      "seed": 20261209,
+      "confidence": 0.95,
+      "resampling_unit": "supplied report/company cluster",
+      "weighting": "question-weighted paired ratio bootstrap",
+      "difference_direction": "candidate minus baseline",
+      "metrics": {
+        "accuracy": {
+          "baseline": 0.03125,
+          "candidate": 0.0390625,
+          "difference": 0.0078125,
+          "baseline_ci": [
+            0.0,
+            0.08045977011494253
+          ],
+          "candidate_ci": [
+            0.0,
+            0.10416666666666667
+          ],
+          "difference_ci": [
+            -0.021743097429387487,
+            0.04964734924180088
+          ]
+        },
+        "severe_rate": {
+          "baseline": 0.8046875,
+          "candidate": 0.796875,
+          "difference": -0.0078125,
+          "baseline_ci": [
+            0.756578947368421,
+            0.87
+          ],
+          "candidate_ci": [
+            0.7173884589119053,
+            0.8907563025210085
+          ],
+          "difference_ci": [
+            -0.0736842105263158,
+            0.05264029278494257
+          ]
+        },
+        "invalid_rate": {
+          "baseline": 0.0,
+          "candidate": 0.0,
+          "difference": 0.0,
+          "baseline_ci": [
+            0.0,
+            0.0
+          ],
+          "candidate_ci": [
+            0.0,
+            0.0
+          ],
+          "difference_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "execution_exact_rate": {
+          "baseline": 0.03125,
+          "candidate": 0.0390625,
+          "difference": 0.0078125,
+          "baseline_ci": [
+            0.0,
+            0.08045977011494253
+          ],
+          "candidate_ci": [
+            0.0,
+            0.10416666666666667
+          ],
+          "difference_ci": [
+            -0.021743097429387487,
+            0.04964734924180088
+          ]
+        },
+        "scale_error_rate": {
+          "baseline": 0.046875,
+          "candidate": 0.0703125,
+          "difference": 0.0234375,
+          "baseline_ci": [
+            0.010526315789473684,
+            0.10091743119266056
+          ],
+          "candidate_ci": [
+            0.02361973135710978,
+            0.13446123130103108
+          ],
+          "difference_ci": [
+            -0.021276595744680847,
+            0.06451612903225806
+          ]
+        },
+        "sign_error_rate": {
+          "baseline": 0.125,
+          "candidate": 0.140625,
+          "difference": 0.015625,
+          "baseline_ci": [
+            0.0672253229650069,
+            0.17857142857142858
+          ],
+          "candidate_ci": [
+            0.08981700276576893,
+            0.2017563978754225
+          ],
+          "difference_ci": [
+            -0.010418030104712055,
+            0.05952380952380952
+          ]
+        }
+      },
+      "corrected_errors": 2,
+      "introduced_errors": 1,
+      "warnings": [],
+      "exact_corrected_errors": 2,
+      "exact_introduced_errors": 1
+    },
+    {
+      "model": "qwen05",
+      "dataset": "tatqa",
+      "comparison": "C_vs_R",
+      "candidate_policy": "C",
+      "baseline_policy": "R",
+      "principal_constraint_contrast": true,
+      "cluster_unit": "context",
+      "n_items": 128,
+      "n_clusters": 128,
+      "n_boot": 4000,
+      "seed": 20261209,
+      "confidence": 0.95,
+      "resampling_unit": "supplied report/company cluster",
+      "weighting": "question-weighted paired ratio bootstrap",
+      "difference_direction": "candidate minus baseline",
+      "metrics": {
+        "accuracy": {
+          "baseline": 0.09375,
+          "candidate": 0.09375,
+          "difference": 0.0,
+          "baseline_ci": [
+            0.046875,
+            0.1484375
+          ],
+          "candidate_ci": [
+            0.046875,
+            0.1484375
+          ],
+          "difference_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "severe_rate": {
+          "baseline": 0.7734375,
+          "candidate": 0.7734375,
+          "difference": 0.0,
+          "baseline_ci": [
+            0.703125,
+            0.84375
+          ],
+          "candidate_ci": [
+            0.703125,
+            0.84375
+          ],
+          "difference_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "invalid_rate": {
+          "baseline": 0.0078125,
+          "candidate": 0.0078125,
+          "difference": 0.0,
+          "baseline_ci": [
+            0.0,
+            0.0234375
+          ],
+          "candidate_ci": [
+            0.0,
+            0.0234375
+          ],
+          "difference_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "execution_exact_rate": {
+          "baseline": 0.0859375,
+          "candidate": 0.0859375,
+          "difference": 0.0,
+          "baseline_ci": [
+            0.0390625,
+            0.140625
+          ],
+          "candidate_ci": [
+            0.0390625,
+            0.140625
+          ],
+          "difference_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "scale_error_rate": {
+          "baseline": 0.0390625,
+          "candidate": 0.0390625,
+          "difference": 0.0,
+          "baseline_ci": [
+            0.0078125,
+            0.078125
+          ],
+          "candidate_ci": [
+            0.0078125,
+            0.078125
+          ],
+          "difference_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "sign_error_rate": {
+          "baseline": 0.21875,
+          "candidate": 0.21875,
+          "difference": 0.0,
+          "baseline_ci": [
+            0.1484375,
+            0.2890625
+          ],
+          "candidate_ci": [
+            0.1484375,
+            0.2890625
+          ],
+          "difference_ci": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "corrected_errors": 0,
+      "introduced_errors": 0,
+      "warnings": [],
+      "exact_corrected_errors": 0,
+      "exact_introduced_errors": 0
+    },
+    {
+      "model": "qwen05",
+      "dataset": "tatqa",
+      "comparison": "C_vs_B",
+      "candidate_policy": "C",
+      "baseline_policy": "B",
+      "principal_constraint_contrast": false,
+      "cluster_unit": "context",
+      "n_items": 128,
+      "n_clusters": 128,
+      "n_boot": 4000,
+      "seed": 20261209,
+      "confidence": 0.95,
+      "resampling_unit": "supplied report/company cluster",
+      "weighting": "question-weighted paired ratio bootstrap",
+      "difference_direction": "candidate minus baseline",
+      "metrics": {
+        "accuracy": {
+          "baseline": 0.109375,
+          "candidate": 0.09375,
+          "difference": -0.015625,
+          "baseline_ci": [
+            0.0625,
+            0.1640625
+          ],
+          "candidate_ci": [
+            0.046875,
+            0.1484375
+          ],
+          "difference_ci": [
+            -0.0390625,
+            0.0
+          ]
+        },
+        "severe_rate": {
+          "baseline": 0.7578125,
+          "candidate": 0.7734375,
+          "difference": 0.015625,
+          "baseline_ci": [
+            0.6796875,
+            0.828125
+          ],
+          "candidate_ci": [
+            0.703125,
+            0.84375
+          ],
+          "difference_ci": [
+            -0.0234375,
+            0.0546875
+          ]
+        },
+        "invalid_rate": {
+          "baseline": 0.0078125,
+          "candidate": 0.0078125,
+          "difference": 0.0,
+          "baseline_ci": [
+            0.0,
+            0.0234375
+          ],
+          "candidate_ci": [
+            0.0,
+            0.0234375
+          ],
+          "difference_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "execution_exact_rate": {
+          "baseline": 0.09375,
+          "candidate": 0.0859375,
+          "difference": -0.0078125,
+          "baseline_ci": [
+            0.046875,
+            0.1484375
+          ],
+          "candidate_ci": [
+            0.0390625,
+            0.140625
+          ],
+          "difference_ci": [
+            -0.0234375,
+            0.0
+          ]
+        },
+        "scale_error_rate": {
+          "baseline": 0.1171875,
+          "candidate": 0.0390625,
+          "difference": -0.078125,
+          "baseline_ci": [
+            0.0625,
+            0.1796875
+          ],
+          "candidate_ci": [
+            0.0078125,
+            0.078125
+          ],
+          "difference_ci": [
+            -0.1328125,
+            -0.03125
+          ]
+        },
+        "sign_error_rate": {
+          "baseline": 0.2265625,
+          "candidate": 0.21875,
+          "difference": -0.0078125,
+          "baseline_ci": [
+            0.15625,
+            0.3046875
+          ],
+          "candidate_ci": [
+            0.1484375,
+            0.2890625
+          ],
+          "difference_ci": [
+            -0.0703125,
+            0.046875
+          ]
+        }
+      },
+      "corrected_errors": 0,
+      "introduced_errors": 2,
+      "warnings": [],
+      "exact_corrected_errors": 0,
+      "exact_introduced_errors": 1
+    },
+    {
+      "model": "qwen05",
+      "dataset": "tatqa",
+      "comparison": "C_vs_G",
+      "candidate_policy": "C",
+      "baseline_policy": "G",
+      "principal_constraint_contrast": false,
+      "cluster_unit": "context",
+      "n_items": 128,
+      "n_clusters": 128,
+      "n_boot": 4000,
+      "seed": 20261209,
+      "confidence": 0.95,
+      "resampling_unit": "supplied report/company cluster",
+      "weighting": "question-weighted paired ratio bootstrap",
+      "difference_direction": "candidate minus baseline",
+      "metrics": {
+        "accuracy": {
+          "baseline": 0.0546875,
+          "candidate": 0.09375,
+          "difference": 0.0390625,
+          "baseline_ci": [
+            0.0234375,
+            0.09375
+          ],
+          "candidate_ci": [
+            0.046875,
+            0.1484375
+          ],
+          "difference_ci": [
+            0.0078125,
+            0.0703125
+          ]
+        },
+        "severe_rate": {
+          "baseline": 0.8828125,
+          "candidate": 0.7734375,
+          "difference": -0.109375,
+          "baseline_ci": [
+            0.8203125,
+            0.9375
+          ],
+          "candidate_ci": [
+            0.703125,
+            0.84375
+          ],
+          "difference_ci": [
+            -0.171875,
+            -0.046875
+          ]
+        },
+        "invalid_rate": {
+          "baseline": 0.0,
+          "candidate": 0.0078125,
+          "difference": 0.0078125,
+          "baseline_ci": [
+            0.0,
+            0.0
+          ],
+          "candidate_ci": [
+            0.0,
+            0.0234375
+          ],
+          "difference_ci": [
+            0.0,
+            0.0234375
+          ]
+        },
+        "execution_exact_rate": {
+          "baseline": 0.0546875,
+          "candidate": 0.0859375,
+          "difference": 0.03125,
+          "baseline_ci": [
+            0.0234375,
+            0.09375
+          ],
+          "candidate_ci": [
+            0.0390625,
+            0.140625
+          ],
+          "difference_ci": [
+            0.0078125,
+            0.0625
+          ]
+        },
+        "scale_error_rate": {
+          "baseline": 0.046875,
+          "candidate": 0.0390625,
+          "difference": -0.0078125,
+          "baseline_ci": [
+            0.015625,
+            0.0859375
+          ],
+          "candidate_ci": [
+            0.0078125,
+            0.078125
+          ],
+          "difference_ci": [
+            -0.0234375,
+            0.0
+          ]
+        },
+        "sign_error_rate": {
+          "baseline": 0.25,
+          "candidate": 0.21875,
+          "difference": -0.03125,
+          "baseline_ci": [
+            0.1796875,
+            0.328125
+          ],
+          "candidate_ci": [
+            0.1484375,
+            0.2890625
+          ],
+          "difference_ci": [
+            -0.078125,
+            0.015625
+          ]
+        }
+      },
+      "corrected_errors": 5,
+      "introduced_errors": 0,
+      "warnings": [],
+      "exact_corrected_errors": 4,
+      "exact_introduced_errors": 0
+    },
+    {
+      "model": "qwen05",
+      "dataset": "tatqa",
+      "comparison": "G_vs_B",
+      "candidate_policy": "G",
+      "baseline_policy": "B",
+      "principal_constraint_contrast": false,
+      "cluster_unit": "context",
+      "n_items": 128,
+      "n_clusters": 128,
+      "n_boot": 4000,
+      "seed": 20261209,
+      "confidence": 0.95,
+      "resampling_unit": "supplied report/company cluster",
+      "weighting": "question-weighted paired ratio bootstrap",
+      "difference_direction": "candidate minus baseline",
+      "metrics": {
+        "accuracy": {
+          "baseline": 0.109375,
+          "candidate": 0.0546875,
+          "difference": -0.0546875,
+          "baseline_ci": [
+            0.0625,
+            0.1640625
+          ],
+          "candidate_ci": [
+            0.0234375,
+            0.09375
+          ],
+          "difference_ci": [
+            -0.09375,
+            -0.015625
+          ]
+        },
+        "severe_rate": {
+          "baseline": 0.7578125,
+          "candidate": 0.8828125,
+          "difference": 0.125,
+          "baseline_ci": [
+            0.6796875,
+            0.828125
+          ],
+          "candidate_ci": [
+            0.8203125,
+            0.9375
+          ],
+          "difference_ci": [
+            0.0546875,
+            0.1953125
+          ]
+        },
+        "invalid_rate": {
+          "baseline": 0.0078125,
+          "candidate": 0.0,
+          "difference": -0.0078125,
+          "baseline_ci": [
+            0.0,
+            0.0234375
+          ],
+          "candidate_ci": [
+            0.0,
+            0.0
+          ],
+          "difference_ci": [
+            -0.0234375,
+            0.0
+          ]
+        },
+        "execution_exact_rate": {
+          "baseline": 0.09375,
+          "candidate": 0.0546875,
+          "difference": -0.0390625,
+          "baseline_ci": [
+            0.046875,
+            0.1484375
+          ],
+          "candidate_ci": [
+            0.0234375,
+            0.09375
+          ],
+          "difference_ci": [
+            -0.078125,
+            -0.0078125
+          ]
+        },
+        "scale_error_rate": {
+          "baseline": 0.1171875,
+          "candidate": 0.046875,
+          "difference": -0.0703125,
+          "baseline_ci": [
+            0.0625,
+            0.1796875
+          ],
+          "candidate_ci": [
+            0.015625,
+            0.0859375
+          ],
+          "difference_ci": [
+            -0.125,
+            -0.0234375
+          ]
+        },
+        "sign_error_rate": {
+          "baseline": 0.2265625,
+          "candidate": 0.25,
+          "difference": 0.0234375,
+          "baseline_ci": [
+            0.15625,
+            0.3046875
+          ],
+          "candidate_ci": [
+            0.1796875,
+            0.328125
+          ],
+          "difference_ci": [
+            -0.0546875,
+            0.1015625
+          ]
+        }
+      },
+      "corrected_errors": 0,
+      "introduced_errors": 7,
+      "warnings": [],
+      "exact_corrected_errors": 0,
+      "exact_introduced_errors": 5
+    },
+    {
+      "model": "qwen05",
+      "dataset": "tatqa",
+      "comparison": "C_vs_A",
+      "candidate_policy": "C",
+      "baseline_policy": "A",
+      "principal_constraint_contrast": false,
+      "cluster_unit": "context",
+      "n_items": 128,
+      "n_clusters": 128,
+      "n_boot": 4000,
+      "seed": 20261209,
+      "confidence": 0.95,
+      "resampling_unit": "supplied report/company cluster",
+      "weighting": "question-weighted paired ratio bootstrap",
+      "difference_direction": "candidate minus baseline",
+      "metrics": {
+        "accuracy": {
+          "baseline": 0.046875,
+          "candidate": 0.09375,
+          "difference": 0.046875,
+          "baseline_ci": [
+            0.015625,
+            0.0859375
+          ],
+          "candidate_ci": [
+            0.046875,
+            0.1484375
+          ],
+          "difference_ci": [
+            0.0078125,
+            0.09375
+          ]
+        },
+        "severe_rate": {
+          "baseline": 0.890625,
+          "candidate": 0.7734375,
+          "difference": -0.1171875,
+          "baseline_ci": [
+            0.8359375,
+            0.9453125
+          ],
+          "candidate_ci": [
+            0.703125,
+            0.84375
+          ],
+          "difference_ci": [
+            -0.1875,
+            -0.046875
+          ]
+        },
+        "invalid_rate": {
+          "baseline": 0.0,
+          "candidate": 0.0078125,
+          "difference": 0.0078125,
+          "baseline_ci": [
+            0.0,
+            0.0
+          ],
+          "candidate_ci": [
+            0.0,
+            0.0234375
+          ],
+          "difference_ci": [
+            0.0,
+            0.0234375
+          ]
+        },
+        "execution_exact_rate": {
+          "baseline": 0.046875,
+          "candidate": 0.0859375,
+          "difference": 0.0390625,
+          "baseline_ci": [
+            0.015625,
+            0.0859375
+          ],
+          "candidate_ci": [
+            0.0390625,
+            0.140625
+          ],
+          "difference_ci": [
+            0.0,
+            0.078125
+          ]
+        },
+        "scale_error_rate": {
+          "baseline": 0.046875,
+          "candidate": 0.0390625,
+          "difference": -0.0078125,
+          "baseline_ci": [
+            0.015625,
+            0.0859375
+          ],
+          "candidate_ci": [
+            0.0078125,
+            0.078125
+          ],
+          "difference_ci": [
+            -0.0234375,
+            0.0
+          ]
+        },
+        "sign_error_rate": {
+          "baseline": 0.25,
+          "candidate": 0.21875,
+          "difference": -0.03125,
+          "baseline_ci": [
+            0.1796875,
+            0.328125
+          ],
+          "candidate_ci": [
+            0.1484375,
+            0.2890625
+          ],
+          "difference_ci": [
+            -0.0859375,
+            0.0234375
+          ]
+        }
+      },
+      "corrected_errors": 7,
+      "introduced_errors": 1,
+      "warnings": [],
+      "exact_corrected_errors": 6,
+      "exact_introduced_errors": 1
+    },
+    {
+      "model": "qwen15",
+      "dataset": "finqa",
+      "comparison": "C_vs_R",
+      "candidate_policy": "C",
+      "baseline_policy": "R",
+      "principal_constraint_contrast": true,
+      "cluster_unit": "company",
+      "n_items": 128,
+      "n_clusters": 26,
+      "n_boot": 4000,
+      "seed": 20261209,
+      "confidence": 0.95,
+      "resampling_unit": "supplied report/company cluster",
+      "weighting": "question-weighted paired ratio bootstrap",
+      "difference_direction": "candidate minus baseline",
+      "metrics": {
+        "accuracy": {
+          "baseline": 0.1171875,
+          "candidate": 0.1171875,
+          "difference": 0.0,
+          "baseline_ci": [
+            0.06086956521739131,
+            0.17647058823529413
+          ],
+          "candidate_ci": [
+            0.06086956521739131,
+            0.17647058823529413
+          ],
+          "difference_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "severe_rate": {
+          "baseline": 0.828125,
+          "candidate": 0.828125,
+          "difference": 0.0,
+          "baseline_ci": [
+            0.7771074744839229,
+            0.8809523809523809
+          ],
+          "candidate_ci": [
+            0.7771074744839229,
+            0.8809523809523809
+          ],
+          "difference_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "invalid_rate": {
+          "baseline": 0.0078125,
+          "candidate": 0.0078125,
+          "difference": 0.0,
+          "baseline_ci": [
+            0.0,
+            0.02913335237007427
+          ],
+          "candidate_ci": [
+            0.0,
+            0.02913335237007427
+          ],
+          "difference_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "execution_exact_rate": {
+          "baseline": 0.1171875,
+          "candidate": 0.1171875,
+          "difference": 0.0,
+          "baseline_ci": [
+            0.06086956521739131,
+            0.17647058823529413
+          ],
+          "candidate_ci": [
+            0.06086956521739131,
+            0.17647058823529413
+          ],
+          "difference_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "scale_error_rate": {
+          "baseline": 0.3125,
+          "candidate": 0.3125,
+          "difference": 0.0,
+          "baseline_ci": [
+            0.21999450549450553,
+            0.3875968992248062
+          ],
+          "candidate_ci": [
+            0.21999450549450553,
+            0.3875968992248062
+          ],
+          "difference_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "sign_error_rate": {
+          "baseline": 0.1171875,
+          "candidate": 0.1171875,
+          "difference": 0.0,
+          "baseline_ci": [
+            0.07746478873239436,
+            0.1775752855659398
+          ],
+          "candidate_ci": [
+            0.07746478873239436,
+            0.1775752855659398
+          ],
+          "difference_ci": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "corrected_errors": 0,
+      "introduced_errors": 0,
+      "warnings": [],
+      "exact_corrected_errors": 0,
+      "exact_introduced_errors": 0
+    },
+    {
+      "model": "qwen15",
+      "dataset": "finqa",
+      "comparison": "C_vs_B",
+      "candidate_policy": "C",
+      "baseline_policy": "B",
+      "principal_constraint_contrast": false,
+      "cluster_unit": "company",
+      "n_items": 128,
+      "n_clusters": 26,
+      "n_boot": 4000,
+      "seed": 20261209,
+      "confidence": 0.95,
+      "resampling_unit": "supplied report/company cluster",
+      "weighting": "question-weighted paired ratio bootstrap",
+      "difference_direction": "candidate minus baseline",
+      "metrics": {
+        "accuracy": {
+          "baseline": 0.1015625,
+          "candidate": 0.1171875,
+          "difference": 0.015625,
+          "baseline_ci": [
+            0.06470515071700322,
+            0.14000318471337583
+          ],
+          "candidate_ci": [
+            0.06086956521739131,
+            0.17647058823529413
+          ],
+          "difference_ci": [
+            -0.027522935779816515,
+            0.06122896527031867
+          ]
+        },
+        "severe_rate": {
+          "baseline": 0.8359375,
+          "candidate": 0.828125,
+          "difference": -0.0078125,
+          "baseline_ci": [
+            0.7959183673469388,
+            0.8715655139967067
+          ],
+          "candidate_ci": [
+            0.7771074744839229,
+            0.8809523809523809
+          ],
+          "difference_ci": [
+            -0.04950699615416079,
+            0.033064738292011044
+          ]
+        },
+        "invalid_rate": {
+          "baseline": 0.0,
+          "candidate": 0.0078125,
+          "difference": 0.0078125,
+          "baseline_ci": [
+            0.0,
+            0.0
+          ],
+          "candidate_ci": [
+            0.0,
+            0.02913335237007427
+          ],
+          "difference_ci": [
+            0.0,
+            0.02913335237007427
+          ]
+        },
+        "execution_exact_rate": {
+          "baseline": 0.1015625,
+          "candidate": 0.1171875,
+          "difference": 0.015625,
+          "baseline_ci": [
+            0.06470515071700322,
+            0.14000318471337583
+          ],
+          "candidate_ci": [
+            0.06086956521739131,
+            0.17647058823529413
+          ],
+          "difference_ci": [
+            -0.027522935779816515,
+            0.06122896527031867
+          ]
+        },
+        "scale_error_rate": {
+          "baseline": 0.375,
+          "candidate": 0.3125,
+          "difference": -0.0625,
+          "baseline_ci": [
+            0.2692204301075269,
+            0.47413793103448276
+          ],
+          "candidate_ci": [
+            0.21999450549450553,
+            0.3875968992248062
+          ],
+          "difference_ci": [
+            -0.14444968553459123,
+            0.010869565217391297
+          ]
+        },
+        "sign_error_rate": {
+          "baseline": 0.0859375,
+          "candidate": 0.1171875,
+          "difference": 0.03125,
+          "baseline_ci": [
+            0.04300691244239633,
+            0.1376225877886745
+          ],
+          "candidate_ci": [
+            0.07746478873239436,
+            0.1775752855659398
+          ],
+          "difference_ci": [
+            0.0,
+            0.07563343519225874
+          ]
+        }
+      },
+      "corrected_errors": 4,
+      "introduced_errors": 2,
+      "warnings": [],
+      "exact_corrected_errors": 4,
+      "exact_introduced_errors": 2
+    },
+    {
+      "model": "qwen15",
+      "dataset": "finqa",
+      "comparison": "C_vs_G",
+      "candidate_policy": "C",
+      "baseline_policy": "G",
+      "principal_constraint_contrast": false,
+      "cluster_unit": "company",
+      "n_items": 128,
+      "n_clusters": 26,
+      "n_boot": 4000,
+      "seed": 20261209,
+      "confidence": 0.95,
+      "resampling_unit": "supplied report/company cluster",
+      "weighting": "question-weighted paired ratio bootstrap",
+      "difference_direction": "candidate minus baseline",
+      "metrics": {
+        "accuracy": {
+          "baseline": 0.1171875,
+          "candidate": 0.1171875,
+          "difference": 0.0,
+          "baseline_ci": [
+            0.06086956521739131,
+            0.17647058823529413
+          ],
+          "candidate_ci": [
+            0.06086956521739131,
+            0.17647058823529413
+          ],
+          "difference_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "severe_rate": {
+          "baseline": 0.828125,
+          "candidate": 0.828125,
+          "difference": 0.0,
+          "baseline_ci": [
+            0.7771074744839229,
+            0.8809523809523809
+          ],
+          "candidate_ci": [
+            0.7771074744839229,
+            0.8809523809523809
+          ],
+          "difference_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "invalid_rate": {
+          "baseline": 0.0078125,
+          "candidate": 0.0078125,
+          "difference": 0.0,
+          "baseline_ci": [
+            0.0,
+            0.02913335237007427
+          ],
+          "candidate_ci": [
+            0.0,
+            0.02913335237007427
+          ],
+          "difference_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "execution_exact_rate": {
+          "baseline": 0.1171875,
+          "candidate": 0.1171875,
+          "difference": 0.0,
+          "baseline_ci": [
+            0.06086956521739131,
+            0.17647058823529413
+          ],
+          "candidate_ci": [
+            0.06086956521739131,
+            0.17647058823529413
+          ],
+          "difference_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "scale_error_rate": {
+          "baseline": 0.3125,
+          "candidate": 0.3125,
+          "difference": 0.0,
+          "baseline_ci": [
+            0.21999450549450553,
+            0.3875968992248062
+          ],
+          "candidate_ci": [
+            0.21999450549450553,
+            0.3875968992248062
+          ],
+          "difference_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "sign_error_rate": {
+          "baseline": 0.1171875,
+          "candidate": 0.1171875,
+          "difference": 0.0,
+          "baseline_ci": [
+            0.07746478873239436,
+            0.1775752855659398
+          ],
+          "candidate_ci": [
+            0.07746478873239436,
+            0.1775752855659398
+          ],
+          "difference_ci": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "corrected_errors": 0,
+      "introduced_errors": 0,
+      "warnings": [],
+      "exact_corrected_errors": 0,
+      "exact_introduced_errors": 0
+    },
+    {
+      "model": "qwen15",
+      "dataset": "finqa",
+      "comparison": "G_vs_B",
+      "candidate_policy": "G",
+      "baseline_policy": "B",
+      "principal_constraint_contrast": false,
+      "cluster_unit": "company",
+      "n_items": 128,
+      "n_clusters": 26,
+      "n_boot": 4000,
+      "seed": 20261209,
+      "confidence": 0.95,
+      "resampling_unit": "supplied report/company cluster",
+      "weighting": "question-weighted paired ratio bootstrap",
+      "difference_direction": "candidate minus baseline",
+      "metrics": {
+        "accuracy": {
+          "baseline": 0.1015625,
+          "candidate": 0.1171875,
+          "difference": 0.015625,
+          "baseline_ci": [
+            0.06470515071700322,
+            0.14000318471337583
+          ],
+          "candidate_ci": [
+            0.06086956521739131,
+            0.17647058823529413
+          ],
+          "difference_ci": [
+            -0.027522935779816515,
+            0.06122896527031867
+          ]
+        },
+        "severe_rate": {
+          "baseline": 0.8359375,
+          "candidate": 0.828125,
+          "difference": -0.0078125,
+          "baseline_ci": [
+            0.7959183673469388,
+            0.8715655139967067
+          ],
+          "candidate_ci": [
+            0.7771074744839229,
+            0.8809523809523809
+          ],
+          "difference_ci": [
+            -0.04950699615416079,
+            0.033064738292011044
+          ]
+        },
+        "invalid_rate": {
+          "baseline": 0.0,
+          "candidate": 0.0078125,
+          "difference": 0.0078125,
+          "baseline_ci": [
+            0.0,
+            0.0
+          ],
+          "candidate_ci": [
+            0.0,
+            0.02913335237007427
+          ],
+          "difference_ci": [
+            0.0,
+            0.02913335237007427
+          ]
+        },
+        "execution_exact_rate": {
+          "baseline": 0.1015625,
+          "candidate": 0.1171875,
+          "difference": 0.015625,
+          "baseline_ci": [
+            0.06470515071700322,
+            0.14000318471337583
+          ],
+          "candidate_ci": [
+            0.06086956521739131,
+            0.17647058823529413
+          ],
+          "difference_ci": [
+            -0.027522935779816515,
+            0.06122896527031867
+          ]
+        },
+        "scale_error_rate": {
+          "baseline": 0.375,
+          "candidate": 0.3125,
+          "difference": -0.0625,
+          "baseline_ci": [
+            0.2692204301075269,
+            0.47413793103448276
+          ],
+          "candidate_ci": [
+            0.21999450549450553,
+            0.3875968992248062
+          ],
+          "difference_ci": [
+            -0.14444968553459123,
+            0.010869565217391297
+          ]
+        },
+        "sign_error_rate": {
+          "baseline": 0.0859375,
+          "candidate": 0.1171875,
+          "difference": 0.03125,
+          "baseline_ci": [
+            0.04300691244239633,
+            0.1376225877886745
+          ],
+          "candidate_ci": [
+            0.07746478873239436,
+            0.1775752855659398
+          ],
+          "difference_ci": [
+            0.0,
+            0.07563343519225874
+          ]
+        }
+      },
+      "corrected_errors": 4,
+      "introduced_errors": 2,
+      "warnings": [],
+      "exact_corrected_errors": 4,
+      "exact_introduced_errors": 2
+    },
+    {
+      "model": "qwen15",
+      "dataset": "finqa",
+      "comparison": "C_vs_A",
+      "candidate_policy": "C",
+      "baseline_policy": "A",
+      "principal_constraint_contrast": false,
+      "cluster_unit": "company",
+      "n_items": 128,
+      "n_clusters": 26,
+      "n_boot": 4000,
+      "seed": 20261209,
+      "confidence": 0.95,
+      "resampling_unit": "supplied report/company cluster",
+      "weighting": "question-weighted paired ratio bootstrap",
+      "difference_direction": "candidate minus baseline",
+      "metrics": {
+        "accuracy": {
+          "baseline": 0.15625,
+          "candidate": 0.1171875,
+          "difference": -0.0390625,
+          "baseline_ci": [
+            0.08333333333333333,
+            0.2413793103448276
+          ],
+          "candidate_ci": [
+            0.06086956521739131,
+            0.17647058823529413
+          ],
+          "difference_ci": [
+            -0.09890381895332388,
+            0.009261422637590869
+          ]
+        },
+        "severe_rate": {
+          "baseline": 0.78125,
+          "candidate": 0.828125,
+          "difference": 0.046875,
+          "baseline_ci": [
+            0.7019230769230769,
+            0.8409090909090909
+          ],
+          "candidate_ci": [
+            0.7771074744839229,
+            0.8809523809523809
+          ],
+          "difference_ci": [
+            0.0,
+            0.11215478315656834
+          ]
+        },
+        "invalid_rate": {
+          "baseline": 0.0078125,
+          "candidate": 0.0078125,
+          "difference": 0.0,
+          "baseline_ci": [
+            0.0,
+            0.02913335237007427
+          ],
+          "candidate_ci": [
+            0.0,
+            0.02913335237007427
+          ],
+          "difference_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "execution_exact_rate": {
+          "baseline": 0.1484375,
+          "candidate": 0.1171875,
+          "difference": -0.03125,
+          "baseline_ci": [
+            0.08107611287758348,
+            0.22388059701492538
+          ],
+          "candidate_ci": [
+            0.06086956521739131,
+            0.17647058823529413
+          ],
+          "difference_ci": [
+            -0.07865389719543484,
+            0.011494252873563204
+          ]
+        },
+        "scale_error_rate": {
+          "baseline": 0.3046875,
+          "candidate": 0.3125,
+          "difference": 0.0078125,
+          "baseline_ci": [
+            0.2095182724252492,
+            0.37419699844747284
+          ],
+          "candidate_ci": [
+            0.21999450549450553,
+            0.3875968992248062
+          ],
+          "difference_ci": [
+            -0.014492753623188415,
+            0.03947694111516417
+          ]
+        },
+        "sign_error_rate": {
+          "baseline": 0.125,
+          "candidate": 0.1171875,
+          "difference": -0.0078125,
+          "baseline_ci": [
+            0.07086439969340116,
+            0.20833333333333334
+          ],
+          "candidate_ci": [
+            0.07746478873239436,
+            0.1775752855659398
+          ],
+          "difference_ci": [
+            -0.04512132604237864,
+            0.02857142857142858
+          ]
+        }
+      },
+      "corrected_errors": 2,
+      "introduced_errors": 7,
+      "warnings": [],
+      "exact_corrected_errors": 2,
+      "exact_introduced_errors": 6
+    },
+    {
+      "model": "qwen15",
+      "dataset": "tatqa",
+      "comparison": "C_vs_R",
+      "candidate_policy": "C",
+      "baseline_policy": "R",
+      "principal_constraint_contrast": true,
+      "cluster_unit": "context",
+      "n_items": 128,
+      "n_clusters": 128,
+      "n_boot": 4000,
+      "seed": 20261209,
+      "confidence": 0.95,
+      "resampling_unit": "supplied report/company cluster",
+      "weighting": "question-weighted paired ratio bootstrap",
+      "difference_direction": "candidate minus baseline",
+      "metrics": {
+        "accuracy": {
+          "baseline": 0.2734375,
+          "candidate": 0.2734375,
+          "difference": 0.0,
+          "baseline_ci": [
+            0.1953125,
+            0.3515625
+          ],
+          "candidate_ci": [
+            0.1953125,
+            0.3515625
+          ],
+          "difference_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "severe_rate": {
+          "baseline": 0.6171875,
+          "candidate": 0.6171875,
+          "difference": 0.0,
+          "baseline_ci": [
+            0.53125,
+            0.703125
+          ],
+          "candidate_ci": [
+            0.53125,
+            0.703125
+          ],
+          "difference_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "invalid_rate": {
+          "baseline": 0.0,
+          "candidate": 0.0,
+          "difference": 0.0,
+          "baseline_ci": [
+            0.0,
+            0.0
+          ],
+          "candidate_ci": [
+            0.0,
+            0.0
+          ],
+          "difference_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "execution_exact_rate": {
+          "baseline": 0.265625,
+          "candidate": 0.265625,
+          "difference": 0.0,
+          "baseline_ci": [
+            0.1875,
+            0.34375
+          ],
+          "candidate_ci": [
+            0.1875,
+            0.34375
+          ],
+          "difference_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "scale_error_rate": {
+          "baseline": 0.21875,
+          "candidate": 0.21875,
+          "difference": 0.0,
+          "baseline_ci": [
+            0.15605468750000073,
+            0.2890625
+          ],
+          "candidate_ci": [
+            0.15605468750000073,
+            0.2890625
+          ],
+          "difference_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "sign_error_rate": {
+          "baseline": 0.140625,
+          "candidate": 0.140625,
+          "difference": 0.0,
+          "baseline_ci": [
+            0.0859375,
+            0.203125
+          ],
+          "candidate_ci": [
+            0.0859375,
+            0.203125
+          ],
+          "difference_ci": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "corrected_errors": 0,
+      "introduced_errors": 0,
+      "warnings": [],
+      "exact_corrected_errors": 0,
+      "exact_introduced_errors": 0
+    },
+    {
+      "model": "qwen15",
+      "dataset": "tatqa",
+      "comparison": "C_vs_B",
+      "candidate_policy": "C",
+      "baseline_policy": "B",
+      "principal_constraint_contrast": false,
+      "cluster_unit": "context",
+      "n_items": 128,
+      "n_clusters": 128,
+      "n_boot": 4000,
+      "seed": 20261209,
+      "confidence": 0.95,
+      "resampling_unit": "supplied report/company cluster",
+      "weighting": "question-weighted paired ratio bootstrap",
+      "difference_direction": "candidate minus baseline",
+      "metrics": {
+        "accuracy": {
+          "baseline": 0.3125,
+          "candidate": 0.2734375,
+          "difference": -0.0390625,
+          "baseline_ci": [
+            0.234375,
+            0.3984375
+          ],
+          "candidate_ci": [
+            0.1953125,
+            0.3515625
+          ],
+          "difference_ci": [
+            -0.109375,
+            0.03125
+          ]
+        },
+        "severe_rate": {
+          "baseline": 0.609375,
+          "candidate": 0.6171875,
+          "difference": 0.0078125,
+          "baseline_ci": [
+            0.5234375,
+            0.6875
+          ],
+          "candidate_ci": [
+            0.53125,
+            0.703125
+          ],
+          "difference_ci": [
+            -0.0703125,
+            0.078125
+          ]
+        },
+        "invalid_rate": {
+          "baseline": 0.0,
+          "candidate": 0.0,
+          "difference": 0.0,
+          "baseline_ci": [
+            0.0,
+            0.0
+          ],
+          "candidate_ci": [
+            0.0,
+            0.0
+          ],
+          "difference_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "execution_exact_rate": {
+          "baseline": 0.2890625,
+          "candidate": 0.265625,
+          "difference": -0.0234375,
+          "baseline_ci": [
+            0.2109375,
+            0.3671875
+          ],
+          "candidate_ci": [
+            0.1875,
+            0.34375
+          ],
+          "difference_ci": [
+            -0.0859375,
+            0.0390625
+          ]
+        },
+        "scale_error_rate": {
+          "baseline": 0.2734375,
+          "candidate": 0.21875,
+          "difference": -0.0546875,
+          "baseline_ci": [
+            0.1953125,
+            0.3515625
+          ],
+          "candidate_ci": [
+            0.15605468750000073,
+            0.2890625
+          ],
+          "difference_ci": [
+            -0.109375,
+            0.0
+          ]
+        },
+        "sign_error_rate": {
+          "baseline": 0.109375,
+          "candidate": 0.140625,
+          "difference": 0.03125,
+          "baseline_ci": [
+            0.0625,
+            0.1640625
+          ],
+          "candidate_ci": [
+            0.0859375,
+            0.203125
+          ],
+          "difference_ci": [
+            -0.03125,
+            0.09375
+          ]
+        }
+      },
+      "corrected_errors": 7,
+      "introduced_errors": 12,
+      "warnings": [],
+      "exact_corrected_errors": 7,
+      "exact_introduced_errors": 10
+    },
+    {
+      "model": "qwen15",
+      "dataset": "tatqa",
+      "comparison": "C_vs_G",
+      "candidate_policy": "C",
+      "baseline_policy": "G",
+      "principal_constraint_contrast": false,
+      "cluster_unit": "context",
+      "n_items": 128,
+      "n_clusters": 128,
+      "n_boot": 4000,
+      "seed": 20261209,
+      "confidence": 0.95,
+      "resampling_unit": "supplied report/company cluster",
+      "weighting": "question-weighted paired ratio bootstrap",
+      "difference_direction": "candidate minus baseline",
+      "metrics": {
+        "accuracy": {
+          "baseline": 0.2734375,
+          "candidate": 0.2734375,
+          "difference": 0.0,
+          "baseline_ci": [
+            0.1953125,
+            0.3515625
+          ],
+          "candidate_ci": [
+            0.1953125,
+            0.3515625
+          ],
+          "difference_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "severe_rate": {
+          "baseline": 0.6171875,
+          "candidate": 0.6171875,
+          "difference": 0.0,
+          "baseline_ci": [
+            0.53125,
+            0.703125
+          ],
+          "candidate_ci": [
+            0.53125,
+            0.703125
+          ],
+          "difference_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "invalid_rate": {
+          "baseline": 0.0,
+          "candidate": 0.0,
+          "difference": 0.0,
+          "baseline_ci": [
+            0.0,
+            0.0
+          ],
+          "candidate_ci": [
+            0.0,
+            0.0
+          ],
+          "difference_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "execution_exact_rate": {
+          "baseline": 0.265625,
+          "candidate": 0.265625,
+          "difference": 0.0,
+          "baseline_ci": [
+            0.1875,
+            0.34375
+          ],
+          "candidate_ci": [
+            0.1875,
+            0.34375
+          ],
+          "difference_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "scale_error_rate": {
+          "baseline": 0.21875,
+          "candidate": 0.21875,
+          "difference": 0.0,
+          "baseline_ci": [
+            0.15605468750000073,
+            0.2890625
+          ],
+          "candidate_ci": [
+            0.15605468750000073,
+            0.2890625
+          ],
+          "difference_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "sign_error_rate": {
+          "baseline": 0.140625,
+          "candidate": 0.140625,
+          "difference": 0.0,
+          "baseline_ci": [
+            0.0859375,
+            0.203125
+          ],
+          "candidate_ci": [
+            0.0859375,
+            0.203125
+          ],
+          "difference_ci": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "corrected_errors": 0,
+      "introduced_errors": 0,
+      "warnings": [],
+      "exact_corrected_errors": 0,
+      "exact_introduced_errors": 0
+    },
+    {
+      "model": "qwen15",
+      "dataset": "tatqa",
+      "comparison": "G_vs_B",
+      "candidate_policy": "G",
+      "baseline_policy": "B",
+      "principal_constraint_contrast": false,
+      "cluster_unit": "context",
+      "n_items": 128,
+      "n_clusters": 128,
+      "n_boot": 4000,
+      "seed": 20261209,
+      "confidence": 0.95,
+      "resampling_unit": "supplied report/company cluster",
+      "weighting": "question-weighted paired ratio bootstrap",
+      "difference_direction": "candidate minus baseline",
+      "metrics": {
+        "accuracy": {
+          "baseline": 0.3125,
+          "candidate": 0.2734375,
+          "difference": -0.0390625,
+          "baseline_ci": [
+            0.234375,
+            0.3984375
+          ],
+          "candidate_ci": [
+            0.1953125,
+            0.3515625
+          ],
+          "difference_ci": [
+            -0.109375,
+            0.03125
+          ]
+        },
+        "severe_rate": {
+          "baseline": 0.609375,
+          "candidate": 0.6171875,
+          "difference": 0.0078125,
+          "baseline_ci": [
+            0.5234375,
+            0.6875
+          ],
+          "candidate_ci": [
+            0.53125,
+            0.703125
+          ],
+          "difference_ci": [
+            -0.0703125,
+            0.078125
+          ]
+        },
+        "invalid_rate": {
+          "baseline": 0.0,
+          "candidate": 0.0,
+          "difference": 0.0,
+          "baseline_ci": [
+            0.0,
+            0.0
+          ],
+          "candidate_ci": [
+            0.0,
+            0.0
+          ],
+          "difference_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "execution_exact_rate": {
+          "baseline": 0.2890625,
+          "candidate": 0.265625,
+          "difference": -0.0234375,
+          "baseline_ci": [
+            0.2109375,
+            0.3671875
+          ],
+          "candidate_ci": [
+            0.1875,
+            0.34375
+          ],
+          "difference_ci": [
+            -0.0859375,
+            0.0390625
+          ]
+        },
+        "scale_error_rate": {
+          "baseline": 0.2734375,
+          "candidate": 0.21875,
+          "difference": -0.0546875,
+          "baseline_ci": [
+            0.1953125,
+            0.3515625
+          ],
+          "candidate_ci": [
+            0.15605468750000073,
+            0.2890625
+          ],
+          "difference_ci": [
+            -0.109375,
+            0.0
+          ]
+        },
+        "sign_error_rate": {
+          "baseline": 0.109375,
+          "candidate": 0.140625,
+          "difference": 0.03125,
+          "baseline_ci": [
+            0.0625,
+            0.1640625
+          ],
+          "candidate_ci": [
+            0.0859375,
+            0.203125
+          ],
+          "difference_ci": [
+            -0.03125,
+            0.09375
+          ]
+        }
+      },
+      "corrected_errors": 7,
+      "introduced_errors": 12,
+      "warnings": [],
+      "exact_corrected_errors": 7,
+      "exact_introduced_errors": 10
+    },
+    {
+      "model": "qwen15",
+      "dataset": "tatqa",
+      "comparison": "C_vs_A",
+      "candidate_policy": "C",
+      "baseline_policy": "A",
+      "principal_constraint_contrast": false,
+      "cluster_unit": "context",
+      "n_items": 128,
+      "n_clusters": 128,
+      "n_boot": 4000,
+      "seed": 20261209,
+      "confidence": 0.95,
+      "resampling_unit": "supplied report/company cluster",
+      "weighting": "question-weighted paired ratio bootstrap",
+      "difference_direction": "candidate minus baseline",
+      "metrics": {
+        "accuracy": {
+          "baseline": 0.2578125,
+          "candidate": 0.2734375,
+          "difference": 0.015625,
+          "baseline_ci": [
+            0.1875,
+            0.3359375
+          ],
+          "candidate_ci": [
+            0.1953125,
+            0.3515625
+          ],
+          "difference_ci": [
+            -0.0234375,
+            0.0546875
+          ]
+        },
+        "severe_rate": {
+          "baseline": 0.6171875,
+          "candidate": 0.6171875,
+          "difference": 0.0,
+          "baseline_ci": [
+            0.53125,
+            0.6953125
+          ],
+          "candidate_ci": [
+            0.53125,
+            0.703125
+          ],
+          "difference_ci": [
+            -0.0390625,
+            0.0390625
+          ]
+        },
+        "invalid_rate": {
+          "baseline": 0.0,
+          "candidate": 0.0,
+          "difference": 0.0,
+          "baseline_ci": [
+            0.0,
+            0.0
+          ],
+          "candidate_ci": [
+            0.0,
+            0.0
+          ],
+          "difference_ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "execution_exact_rate": {
+          "baseline": 0.25,
+          "candidate": 0.265625,
+          "difference": 0.015625,
+          "baseline_ci": [
+            0.1796875,
+            0.328125
+          ],
+          "candidate_ci": [
+            0.1875,
+            0.34375
+          ],
+          "difference_ci": [
+            -0.0234375,
+            0.0546875
+          ]
+        },
+        "scale_error_rate": {
+          "baseline": 0.203125,
+          "candidate": 0.21875,
+          "difference": 0.015625,
+          "baseline_ci": [
+            0.140625,
+            0.2734375
+          ],
+          "candidate_ci": [
+            0.15605468750000073,
+            0.2890625
+          ],
+          "difference_ci": [
+            0.0,
+            0.0390625
+          ]
+        },
+        "sign_error_rate": {
+          "baseline": 0.1484375,
+          "candidate": 0.140625,
+          "difference": -0.0078125,
+          "baseline_ci": [
+            0.0859375,
+            0.2109375
+          ],
+          "candidate_ci": [
+            0.0859375,
+            0.203125
+          ],
+          "difference_ci": [
+            -0.046875,
+            0.03125
+          ]
+        }
+      },
+      "corrected_errors": 4,
+      "introduced_errors": 2,
+      "warnings": [],
+      "exact_corrected_errors": 4,
+      "exact_introduced_errors": 2
+    }
+  ],
+  "calibration": [
+    {
+      "model": "qwen05",
+      "dataset": "finqa",
+      "policy": "A",
+      "label": "No memory",
+      "n_development": 64,
+      "n_correction_memories": 63,
+      "n_calibration": 64,
+      "n": 64,
+      "correct": 1,
+      "execution_exact": 1,
+      "severe": 55,
+      "invalid": 2,
+      "scale_error": 3,
+      "sign_error": 7,
+      "accuracy": 0.015625,
+      "execution_exact_rate": 0.015625,
+      "severe_rate": 0.859375,
+      "invalid_rate": 0.03125,
+      "scale_error_rate": 0.046875,
+      "sign_error_rate": 0.109375,
+      "reuses": 0,
+      "memory_reuse_coverage": 0.0,
+      "protected_n": 38,
+      "protected_severe": 34,
+      "protected_severe_rate": 0.8947368421052632,
+      "risk_utility": -0.4140625,
+      "ordinary_utility": 0.015625,
+      "other_threshold": null,
+      "protected_threshold": null,
+      "passes_support_screen": true,
+      "passes_observed_severe_screens": true,
+      "frozen_utc": "2026-12-09T14:05:48.836532+00:00"
+    },
+    {
+      "model": "qwen05",
+      "dataset": "finqa",
+      "policy": "N",
+      "label": "Naive correction retrieval",
+      "n_development": 64,
+      "n_correction_memories": 63,
+      "n_calibration": 64,
+      "n": 64,
+      "correct": 4,
+      "execution_exact": 4,
+      "severe": 55,
+      "invalid": 0,
+      "scale_error": 5,
+      "sign_error": 6,
+      "accuracy": 0.0625,
+      "execution_exact_rate": 0.0625,
+      "severe_rate": 0.859375,
+      "invalid_rate": 0.0,
+      "scale_error_rate": 0.078125,
+      "sign_error_rate": 0.09375,
+      "reuses": 64,
+      "memory_reuse_coverage": 1.0,
+      "protected_n": 38,
+      "protected_severe": 30,
+      "protected_severe_rate": 0.7894736842105263,
+      "risk_utility": -0.3771875,
+      "ordinary_utility": 0.0525,
+      "other_threshold": null,
+      "protected_threshold": null,
+      "passes_support_screen": true,
+      "passes_observed_severe_screens": true,
+      "frozen_utc": "2026-12-09T14:05:48.836532+00:00"
+    },
+    {
+      "model": "qwen05",
+      "dataset": "finqa",
+      "policy": "B",
+      "label": "Same-family correction retrieval",
+      "n_development": 64,
+      "n_correction_memories": 63,
+      "n_calibration": 64,
+      "n": 64,
+      "correct": 4,
+      "execution_exact": 4,
+      "severe": 51,
+      "invalid": 0,
+      "scale_error": 4,
+      "sign_error": 7,
+      "accuracy": 0.0625,
+      "execution_exact_rate": 0.0625,
+      "severe_rate": 0.796875,
+      "invalid_rate": 0.0,
+      "scale_error_rate": 0.0625,
+      "sign_error_rate": 0.109375,
+      "reuses": 64,
+      "memory_reuse_coverage": 1.0,
+      "protected_n": 38,
+      "protected_severe": 29,
+      "protected_severe_rate": 0.7631578947368421,
+      "risk_utility": -0.3459375,
+      "ordinary_utility": 0.0525,
+      "other_threshold": null,
+      "protected_threshold": null,
+      "passes_support_screen": true,
+      "passes_observed_severe_screens": true,
+      "frozen_utc": "2026-12-09T14:05:48.836532+00:00"
+    },
+    {
+      "model": "qwen05",
+      "dataset": "finqa",
+      "policy": "G",
+      "label": "Accuracy and reuse-cost gate",
+      "n_development": 64,
+      "n_correction_memories": 63,
+      "n_calibration": 64,
+      "n": 64,
+      "correct": 5,
+      "execution_exact": 5,
+      "severe": 51,
+      "invalid": 2,
+      "scale_error": 3,
+      "sign_error": 7,
+      "accuracy": 0.078125,
+      "execution_exact_rate": 0.078125,
+      "severe_rate": 0.796875,
+      "invalid_rate": 0.03125,
+      "scale_error_rate": 0.046875,
+      "sign_error_rate": 0.109375,
+      "reuses": 40,
+      "memory_reuse_coverage": 0.625,
+      "protected_n": 38,
+      "protected_severe": 30,
+      "protected_severe_rate": 0.7894736842105263,
+      "risk_utility": -0.3265625,
+      "ordinary_utility": 0.071875,
+      "other_threshold": 0.2,
+      "protected_threshold": 0.2,
+      "passes_support_screen": true,
+      "passes_observed_severe_screens": true,
+      "frozen_utc": "2026-12-09T14:05:48.836532+00:00"
+    },
+    {
+      "model": "qwen05",
+      "dataset": "finqa",
+      "policy": "R",
+      "label": "Unconstrained risk-utility gate",
+      "n_development": 64,
+      "n_correction_memories": 63,
+      "n_calibration": 64,
+      "n": 64,
+      "correct": 5,
+      "execution_exact": 5,
+      "severe": 50,
+      "invalid": 2,
+      "scale_error": 4,
+      "sign_error": 6,
+      "accuracy": 0.078125,
+      "execution_exact_rate": 0.078125,
+      "severe_rate": 0.78125,
+      "invalid_rate": 0.03125,
+      "scale_error_rate": 0.0625,
+      "sign_error_rate": 0.09375,
+      "reuses": 45,
+      "memory_reuse_coverage": 0.703125,
+      "protected_n": 38,
+      "protected_severe": 29,
+      "protected_severe_rate": 0.7631578947368421,
+      "risk_utility": -0.31953125,
+      "ordinary_utility": 0.07109375,
+      "other_threshold": 0.2,
+      "protected_threshold": 0.1,
+      "passes_support_screen": true,
+      "passes_observed_severe_screens": true,
+      "frozen_utc": "2026-12-09T14:05:48.836532+00:00"
+    },
+    {
+      "model": "qwen05",
+      "dataset": "finqa",
+      "policy": "C",
+      "label": "HCLM-inspired constrained gate",
+      "n_development": 64,
+      "n_correction_memories": 63,
+      "n_calibration": 64,
+      "n": 64,
+      "correct": 5,
+      "execution_exact": 5,
+      "severe": 50,
+      "invalid": 2,
+      "scale_error": 4,
+      "sign_error": 6,
+      "accuracy": 0.078125,
+      "execution_exact_rate": 0.078125,
+      "severe_rate": 0.78125,
+      "invalid_rate": 0.03125,
+      "scale_error_rate": 0.0625,
+      "sign_error_rate": 0.09375,
+      "reuses": 45,
+      "memory_reuse_coverage": 0.703125,
+      "protected_n": 38,
+      "protected_severe": 29,
+      "protected_severe_rate": 0.7631578947368421,
+      "risk_utility": -0.31953125,
+      "ordinary_utility": 0.07109375,
+      "other_threshold": 0.2,
+      "protected_threshold": 0.1,
+      "passes_support_screen": true,
+      "passes_observed_severe_screens": true,
+      "frozen_utc": "2026-12-09T14:05:48.836532+00:00"
+    },
+    {
+      "model": "qwen05",
+      "dataset": "tatqa",
+      "policy": "A",
+      "label": "No memory",
+      "n_development": 64,
+      "n_correction_memories": 59,
+      "n_calibration": 64,
+      "n": 64,
+      "correct": 4,
+      "execution_exact": 3,
+      "severe": 55,
+      "invalid": 0,
+      "scale_error": 5,
+      "sign_error": 15,
+      "accuracy": 0.0625,
+      "execution_exact_rate": 0.046875,
+      "severe_rate": 0.859375,
+      "invalid_rate": 0.0,
+      "scale_error_rate": 0.078125,
+      "sign_error_rate": 0.234375,
+      "reuses": 0,
+      "memory_reuse_coverage": 0.0,
+      "protected_n": 21,
+      "protected_severe": 19,
+      "protected_severe_rate": 0.9047619047619048,
+      "risk_utility": -0.3671875,
+      "ordinary_utility": 0.0625,
+      "other_threshold": null,
+      "protected_threshold": null,
+      "passes_support_screen": true,
+      "passes_observed_severe_screens": true,
+      "frozen_utc": "2026-12-09T14:13:59.844510+00:00"
+    },
+    {
+      "model": "qwen05",
+      "dataset": "tatqa",
+      "policy": "N",
+      "label": "Naive correction retrieval",
+      "n_development": 64,
+      "n_correction_memories": 59,
+      "n_calibration": 64,
+      "n": 64,
+      "correct": 5,
+      "execution_exact": 5,
+      "severe": 49,
+      "invalid": 0,
+      "scale_error": 9,
+      "sign_error": 15,
+      "accuracy": 0.078125,
+      "execution_exact_rate": 0.078125,
+      "severe_rate": 0.765625,
+      "invalid_rate": 0.0,
+      "scale_error_rate": 0.140625,
+      "sign_error_rate": 0.234375,
+      "reuses": 64,
+      "memory_reuse_coverage": 1.0,
+      "protected_n": 21,
+      "protected_severe": 19,
+      "protected_severe_rate": 0.9047619047619048,
+      "risk_utility": -0.3146875,
+      "ordinary_utility": 0.068125,
+      "other_threshold": null,
+      "protected_threshold": null,
+      "passes_support_screen": true,
+      "passes_observed_severe_screens": true,
+      "frozen_utc": "2026-12-09T14:13:59.844510+00:00"
+    },
+    {
+      "model": "qwen05",
+      "dataset": "tatqa",
+      "policy": "B",
+      "label": "Same-family correction retrieval",
+      "n_development": 64,
+      "n_correction_memories": 59,
+      "n_calibration": 64,
+      "n": 64,
+      "correct": 5,
+      "execution_exact": 5,
+      "severe": 48,
+      "invalid": 0,
+      "scale_error": 8,
+      "sign_error": 15,
+      "accuracy": 0.078125,
+      "execution_exact_rate": 0.078125,
+      "severe_rate": 0.75,
+      "invalid_rate": 0.0,
+      "scale_error_rate": 0.125,
+      "sign_error_rate": 0.234375,
+      "reuses": 64,
+      "memory_reuse_coverage": 1.0,
+      "protected_n": 21,
+      "protected_severe": 19,
+      "protected_severe_rate": 0.9047619047619048,
+      "risk_utility": -0.306875,
+      "ordinary_utility": 0.068125,
+      "other_threshold": null,
+      "protected_threshold": null,
+      "passes_support_screen": true,
+      "passes_observed_severe_screens": true,
+      "frozen_utc": "2026-12-09T14:13:59.844510+00:00"
+    },
+    {
+      "model": "qwen05",
+      "dataset": "tatqa",
+      "policy": "G",
+      "label": "Accuracy and reuse-cost gate",
+      "n_development": 64,
+      "n_correction_memories": 59,
+      "n_calibration": 64,
+      "n": 64,
+      "correct": 6,
+      "execution_exact": 5,
+      "severe": 53,
+      "invalid": 0,
+      "scale_error": 5,
+      "sign_error": 13,
+      "accuracy": 0.09375,
+      "execution_exact_rate": 0.078125,
+      "severe_rate": 0.828125,
+      "invalid_rate": 0.0,
+      "scale_error_rate": 0.078125,
+      "sign_error_rate": 0.203125,
+      "reuses": 10,
+      "memory_reuse_coverage": 0.15625,
+      "protected_n": 21,
+      "protected_severe": 19,
+      "protected_severe_rate": 0.9047619047619048,
+      "risk_utility": -0.321875,
+      "ordinary_utility": 0.0921875,
+      "other_threshold": 0.4,
+      "protected_threshold": 1.01,
+      "passes_support_screen": true,
+      "passes_observed_severe_screens": true,
+      "frozen_utc": "2026-12-09T14:13:59.844510+00:00"
+    },
+    {
+      "model": "qwen05",
+      "dataset": "tatqa",
+      "policy": "R",
+      "label": "Unconstrained risk-utility gate",
+      "n_development": 64,
+      "n_correction_memories": 59,
+      "n_calibration": 64,
+      "n": 64,
+      "correct": 5,
+      "execution_exact": 5,
+      "severe": 48,
+      "invalid": 0,
+      "scale_error": 5,
+      "sign_error": 15,
+      "accuracy": 0.078125,
+      "execution_exact_rate": 0.078125,
+      "severe_rate": 0.75,
+      "invalid_rate": 0.0,
+      "scale_error_rate": 0.078125,
+      "sign_error_rate": 0.234375,
+      "reuses": 43,
+      "memory_reuse_coverage": 0.671875,
+      "protected_n": 21,
+      "protected_severe": 19,
+      "protected_severe_rate": 0.9047619047619048,
+      "risk_utility": -0.30359375,
+      "ordinary_utility": 0.07140625,
+      "other_threshold": 0.0,
+      "protected_threshold": 1.01,
+      "passes_support_screen": true,
+      "passes_observed_severe_screens": true,
+      "frozen_utc": "2026-12-09T14:13:59.844510+00:00"
+    },
+    {
+      "model": "qwen05",
+      "dataset": "tatqa",
+      "policy": "C",
+      "label": "HCLM-inspired constrained gate",
+      "n_development": 64,
+      "n_correction_memories": 59,
+      "n_calibration": 64,
+      "n": 64,
+      "correct": 5,
+      "execution_exact": 5,
+      "severe": 48,
+      "invalid": 0,
+      "scale_error": 5,
+      "sign_error": 15,
+      "accuracy": 0.078125,
+      "execution_exact_rate": 0.078125,
+      "severe_rate": 0.75,
+      "invalid_rate": 0.0,
+      "scale_error_rate": 0.078125,
+      "sign_error_rate": 0.234375,
+      "reuses": 43,
+      "memory_reuse_coverage": 0.671875,
+      "protected_n": 21,
+      "protected_severe": 19,
+      "protected_severe_rate": 0.9047619047619048,
+      "risk_utility": -0.30359375,
+      "ordinary_utility": 0.07140625,
+      "other_threshold": 0.0,
+      "protected_threshold": 1.01,
+      "passes_support_screen": true,
+      "passes_observed_severe_screens": true,
+      "frozen_utc": "2026-12-09T14:13:59.844510+00:00"
+    },
+    {
+      "model": "qwen15",
+      "dataset": "finqa",
+      "policy": "A",
+      "label": "No memory",
+      "n_development": 64,
+      "n_correction_memories": 55,
+      "n_calibration": 64,
+      "n": 64,
+      "correct": 8,
+      "execution_exact": 7,
+      "severe": 53,
+      "invalid": 2,
+      "scale_error": 14,
+      "sign_error": 6,
+      "accuracy": 0.125,
+      "execution_exact_rate": 0.109375,
+      "severe_rate": 0.828125,
+      "invalid_rate": 0.03125,
+      "scale_error_rate": 0.21875,
+      "sign_error_rate": 0.09375,
+      "reuses": 0,
+      "memory_reuse_coverage": 0.0,
+      "protected_n": 38,
+      "protected_severe": 32,
+      "protected_severe_rate": 0.8421052631578947,
+      "risk_utility": -0.2890625,
+      "ordinary_utility": 0.125,
+      "other_threshold": null,
+      "protected_threshold": null,
+      "passes_support_screen": true,
+      "passes_observed_severe_screens": true,
+      "frozen_utc": "2026-12-09T14:07:18.915972+00:00"
+    },
+    {
+      "model": "qwen15",
+      "dataset": "finqa",
+      "policy": "N",
+      "label": "Naive correction retrieval",
+      "n_development": 64,
+      "n_correction_memories": 55,
+      "n_calibration": 64,
+      "n": 64,
+      "correct": 9,
+      "execution_exact": 8,
+      "severe": 52,
+      "invalid": 2,
+      "scale_error": 19,
+      "sign_error": 5,
+      "accuracy": 0.140625,
+      "execution_exact_rate": 0.125,
+      "severe_rate": 0.8125,
+      "invalid_rate": 0.03125,
+      "scale_error_rate": 0.296875,
+      "sign_error_rate": 0.078125,
+      "reuses": 64,
+      "memory_reuse_coverage": 1.0,
+      "protected_n": 38,
+      "protected_severe": 32,
+      "protected_severe_rate": 0.8421052631578947,
+      "risk_utility": -0.275625,
+      "ordinary_utility": 0.130625,
+      "other_threshold": null,
+      "protected_threshold": null,
+      "passes_support_screen": true,
+      "passes_observed_severe_screens": true,
+      "frozen_utc": "2026-12-09T14:07:18.915972+00:00"
+    },
+    {
+      "model": "qwen15",
+      "dataset": "finqa",
+      "policy": "B",
+      "label": "Same-family correction retrieval",
+      "n_development": 64,
+      "n_correction_memories": 55,
+      "n_calibration": 64,
+      "n": 64,
+      "correct": 10,
+      "execution_exact": 9,
+      "severe": 50,
+      "invalid": 0,
+      "scale_error": 17,
+      "sign_error": 8,
+      "accuracy": 0.15625,
+      "execution_exact_rate": 0.140625,
+      "severe_rate": 0.78125,
+      "invalid_rate": 0.0,
+      "scale_error_rate": 0.265625,
+      "sign_error_rate": 0.125,
+      "reuses": 64,
+      "memory_reuse_coverage": 1.0,
+      "protected_n": 38,
+      "protected_severe": 32,
+      "protected_severe_rate": 0.8421052631578947,
+      "risk_utility": -0.244375,
+      "ordinary_utility": 0.14625,
+      "other_threshold": null,
+      "protected_threshold": null,
+      "passes_support_screen": true,
+      "passes_observed_severe_screens": true,
+      "frozen_utc": "2026-12-09T14:07:18.915972+00:00"
+    },
+    {
+      "model": "qwen15",
+      "dataset": "finqa",
+      "policy": "G",
+      "label": "Accuracy and reuse-cost gate",
+      "n_development": 64,
+      "n_correction_memories": 55,
+      "n_calibration": 64,
+      "n": 64,
+      "correct": 11,
+      "execution_exact": 10,
+      "severe": 50,
+      "invalid": 0,
+      "scale_error": 14,
+      "sign_error": 8,
+      "accuracy": 0.171875,
+      "execution_exact_rate": 0.15625,
+      "severe_rate": 0.78125,
+      "invalid_rate": 0.0,
+      "scale_error_rate": 0.21875,
+      "sign_error_rate": 0.125,
+      "reuses": 26,
+      "memory_reuse_coverage": 0.40625,
+      "protected_n": 38,
+      "protected_severe": 32,
+      "protected_severe_rate": 0.8421052631578947,
+      "risk_utility": -0.2228125,
+      "ordinary_utility": 0.1678125,
+      "other_threshold": 0.0,
+      "protected_threshold": 1.01,
+      "passes_support_screen": true,
+      "passes_observed_severe_screens": true,
+      "frozen_utc": "2026-12-09T14:07:18.915972+00:00"
+    },
+    {
+      "model": "qwen15",
+      "dataset": "finqa",
+      "policy": "R",
+      "label": "Unconstrained risk-utility gate",
+      "n_development": 64,
+      "n_correction_memories": 55,
+      "n_calibration": 64,
+      "n": 64,
+      "correct": 11,
+      "execution_exact": 10,
+      "severe": 50,
+      "invalid": 0,
+      "scale_error": 14,
+      "sign_error": 8,
+      "accuracy": 0.171875,
+      "execution_exact_rate": 0.15625,
+      "severe_rate": 0.78125,
+      "invalid_rate": 0.0,
+      "scale_error_rate": 0.21875,
+      "sign_error_rate": 0.125,
+      "reuses": 26,
+      "memory_reuse_coverage": 0.40625,
+      "protected_n": 38,
+      "protected_severe": 32,
+      "protected_severe_rate": 0.8421052631578947,
+      "risk_utility": -0.2228125,
+      "ordinary_utility": 0.1678125,
+      "other_threshold": 0.0,
+      "protected_threshold": 1.01,
+      "passes_support_screen": true,
+      "passes_observed_severe_screens": true,
+      "frozen_utc": "2026-12-09T14:07:18.915972+00:00"
+    },
+    {
+      "model": "qwen15",
+      "dataset": "finqa",
+      "policy": "C",
+      "label": "HCLM-inspired constrained gate",
+      "n_development": 64,
+      "n_correction_memories": 55,
+      "n_calibration": 64,
+      "n": 64,
+      "correct": 11,
+      "execution_exact": 10,
+      "severe": 50,
+      "invalid": 0,
+      "scale_error": 14,
+      "sign_error": 8,
+      "accuracy": 0.171875,
+      "execution_exact_rate": 0.15625,
+      "severe_rate": 0.78125,
+      "invalid_rate": 0.0,
+      "scale_error_rate": 0.21875,
+      "sign_error_rate": 0.125,
+      "reuses": 26,
+      "memory_reuse_coverage": 0.40625,
+      "protected_n": 38,
+      "protected_severe": 32,
+      "protected_severe_rate": 0.8421052631578947,
+      "risk_utility": -0.2228125,
+      "ordinary_utility": 0.1678125,
+      "other_threshold": 0.0,
+      "protected_threshold": 1.01,
+      "passes_support_screen": true,
+      "passes_observed_severe_screens": true,
+      "frozen_utc": "2026-12-09T14:07:18.915972+00:00"
+    },
+    {
+      "model": "qwen15",
+      "dataset": "tatqa",
+      "policy": "A",
+      "label": "No memory",
+      "n_development": 64,
+      "n_correction_memories": 49,
+      "n_calibration": 64,
+      "n": 64,
+      "correct": 19,
+      "execution_exact": 17,
+      "severe": 43,
+      "invalid": 0,
+      "scale_error": 10,
+      "sign_error": 10,
+      "accuracy": 0.296875,
+      "execution_exact_rate": 0.265625,
+      "severe_rate": 0.671875,
+      "invalid_rate": 0.0,
+      "scale_error_rate": 0.15625,
+      "sign_error_rate": 0.15625,
+      "reuses": 0,
+      "memory_reuse_coverage": 0.0,
+      "protected_n": 21,
+      "protected_severe": 21,
+      "protected_severe_rate": 1.0,
+      "risk_utility": -0.0390625,
+      "ordinary_utility": 0.296875,
+      "other_threshold": null,
+      "protected_threshold": null,
+      "passes_support_screen": true,
+      "passes_observed_severe_screens": true,
+      "frozen_utc": "2026-12-09T14:17:36.758763+00:00"
+    },
+    {
+      "model": "qwen15",
+      "dataset": "tatqa",
+      "policy": "N",
+      "label": "Naive correction retrieval",
+      "n_development": 64,
+      "n_correction_memories": 49,
+      "n_calibration": 64,
+      "n": 64,
+      "correct": 15,
+      "execution_exact": 13,
+      "severe": 43,
+      "invalid": 1,
+      "scale_error": 17,
+      "sign_error": 7,
+      "accuracy": 0.234375,
+      "execution_exact_rate": 0.203125,
+      "severe_rate": 0.671875,
+      "invalid_rate": 0.015625,
+      "scale_error_rate": 0.265625,
+      "sign_error_rate": 0.109375,
+      "reuses": 64,
+      "memory_reuse_coverage": 1.0,
+      "protected_n": 21,
+      "protected_severe": 21,
+      "protected_severe_rate": 1.0,
+      "risk_utility": -0.1115625,
+      "ordinary_utility": 0.224375,
+      "other_threshold": null,
+      "protected_threshold": null,
+      "passes_support_screen": true,
+      "passes_observed_severe_screens": true,
+      "frozen_utc": "2026-12-09T14:17:36.758763+00:00"
+    },
+    {
+      "model": "qwen15",
+      "dataset": "tatqa",
+      "policy": "B",
+      "label": "Same-family correction retrieval",
+      "n_development": 64,
+      "n_correction_memories": 49,
+      "n_calibration": 64,
+      "n": 64,
+      "correct": 19,
+      "execution_exact": 18,
+      "severe": 41,
+      "invalid": 0,
+      "scale_error": 16,
+      "sign_error": 11,
+      "accuracy": 0.296875,
+      "execution_exact_rate": 0.28125,
+      "severe_rate": 0.640625,
+      "invalid_rate": 0.0,
+      "scale_error_rate": 0.25,
+      "sign_error_rate": 0.171875,
+      "reuses": 64,
+      "memory_reuse_coverage": 1.0,
+      "protected_n": 21,
+      "protected_severe": 21,
+      "protected_severe_rate": 1.0,
+      "risk_utility": -0.0334375,
+      "ordinary_utility": 0.286875,
+      "other_threshold": null,
+      "protected_threshold": null,
+      "passes_support_screen": true,
+      "passes_observed_severe_screens": true,
+      "frozen_utc": "2026-12-09T14:17:36.758763+00:00"
+    },
+    {
+      "model": "qwen15",
+      "dataset": "tatqa",
+      "policy": "G",
+      "label": "Accuracy and reuse-cost gate",
+      "n_development": 64,
+      "n_correction_memories": 49,
+      "n_calibration": 64,
+      "n": 64,
+      "correct": 20,
+      "execution_exact": 19,
+      "severe": 42,
+      "invalid": 0,
+      "scale_error": 10,
+      "sign_error": 12,
+      "accuracy": 0.3125,
+      "execution_exact_rate": 0.296875,
+      "severe_rate": 0.65625,
+      "invalid_rate": 0.0,
+      "scale_error_rate": 0.15625,
+      "sign_error_rate": 0.1875,
+      "reuses": 10,
+      "memory_reuse_coverage": 0.15625,
+      "protected_n": 21,
+      "protected_severe": 21,
+      "protected_severe_rate": 1.0,
+      "risk_utility": -0.0171875,
+      "ordinary_utility": 0.3109375,
+      "other_threshold": 0.4,
+      "protected_threshold": 0.65,
+      "passes_support_screen": true,
+      "passes_observed_severe_screens": true,
+      "frozen_utc": "2026-12-09T14:17:36.758763+00:00"
+    },
+    {
+      "model": "qwen15",
+      "dataset": "tatqa",
+      "policy": "R",
+      "label": "Unconstrained risk-utility gate",
+      "n_development": 64,
+      "n_correction_memories": 49,
+      "n_calibration": 64,
+      "n": 64,
+      "correct": 20,
+      "execution_exact": 19,
+      "severe": 42,
+      "invalid": 0,
+      "scale_error": 10,
+      "sign_error": 12,
+      "accuracy": 0.3125,
+      "execution_exact_rate": 0.296875,
+      "severe_rate": 0.65625,
+      "invalid_rate": 0.0,
+      "scale_error_rate": 0.15625,
+      "sign_error_rate": 0.1875,
+      "reuses": 10,
+      "memory_reuse_coverage": 0.15625,
+      "protected_n": 21,
+      "protected_severe": 21,
+      "protected_severe_rate": 1.0,
+      "risk_utility": -0.0171875,
+      "ordinary_utility": 0.3109375,
+      "other_threshold": 0.4,
+      "protected_threshold": 0.65,
+      "passes_support_screen": true,
+      "passes_observed_severe_screens": true,
+      "frozen_utc": "2026-12-09T14:17:36.758763+00:00"
+    },
+    {
+      "model": "qwen15",
+      "dataset": "tatqa",
+      "policy": "C",
+      "label": "HCLM-inspired constrained gate",
+      "n_development": 64,
+      "n_correction_memories": 49,
+      "n_calibration": 64,
+      "n": 64,
+      "correct": 20,
+      "execution_exact": 19,
+      "severe": 42,
+      "invalid": 0,
+      "scale_error": 10,
+      "sign_error": 12,
+      "accuracy": 0.3125,
+      "execution_exact_rate": 0.296875,
+      "severe_rate": 0.65625,
+      "invalid_rate": 0.0,
+      "scale_error_rate": 0.15625,
+      "sign_error_rate": 0.1875,
+      "reuses": 10,
+      "memory_reuse_coverage": 0.15625,
+      "protected_n": 21,
+      "protected_severe": 21,
+      "protected_severe_rate": 1.0,
+      "risk_utility": -0.0171875,
+      "ordinary_utility": 0.3109375,
+      "other_threshold": 0.4,
+      "protected_threshold": 0.65,
+      "passes_support_screen": true,
+      "passes_observed_severe_screens": true,
+      "frozen_utc": "2026-12-09T14:17:36.758763+00:00"
+    }
+  ],
+  "generation_summary": [
+    {
+      "model": "qwen05",
+      "dataset": "finqa",
+      "split": "calibration",
+      "logged_condition": "A",
+      "cost_interpretation": "Actual logged generation events; condition is the first cache-miss caller",
+      "n_unique_prompts": 64,
+      "seconds_sum": 153.1060267660032,
+      "seconds_mean": 2.3922816682188,
+      "seconds_median": 2.269891467000434,
+      "seconds_p95": 4.664314754199764,
+      "prompt_tokens_sum": 31439,
+      "prompt_tokens_mean": 491.234375,
+      "completion_tokens_sum": 937,
+      "completion_tokens_mean": 14.640625,
+      "completion_tokens_p95": 31.849999999999994,
+      "total_tokens_sum": 32376,
+      "missing_token_usage_records": 0,
+      "n_actual_generation_events": 64,
+      "requested_policy_slots": null,
+      "prompt_identical_reuse_slots": null
+    },
+    {
+      "model": "qwen05",
+      "dataset": "finqa",
+      "split": "calibration",
+      "logged_condition": "ALL",
+      "cost_interpretation": "Actual logged generation events; condition is the first cache-miss caller",
+      "n_unique_prompts": 157,
+      "seconds_sum": 404.33412230400245,
+      "seconds_mean": 2.575376575184729,
+      "seconds_median": 2.42829724800049,
+      "seconds_p95": 4.6595250872000165,
+      "prompt_tokens_sum": 91398,
+      "prompt_tokens_mean": 582.1528662420383,
+      "completion_tokens_sum": 2322,
+      "completion_tokens_mean": 14.789808917197453,
+      "completion_tokens_p95": 29.19999999999999,
+      "total_tokens_sum": 93720,
+      "missing_token_usage_records": 0,
+      "n_actual_generation_events": 157,
+      "requested_policy_slots": 192,
+      "prompt_identical_reuse_slots": 35
+    },
+    {
+      "model": "qwen05",
+      "dataset": "finqa",
+      "split": "calibration",
+      "logged_condition": "B",
+      "cost_interpretation": "Actual logged generation events; condition is the first cache-miss caller",
+      "n_unique_prompts": 29,
+      "seconds_sum": 41.52165077399968,
+      "seconds_mean": 1.431781061172403,
+      "seconds_median": 1.4577607850005734,
+      "seconds_p95": 1.8551260063999504,
+      "prompt_tokens_sum": 18693,
+      "prompt_tokens_mean": 644.5862068965517,
+      "completion_tokens_sum": 456,
+      "completion_tokens_mean": 15.724137931034482,
+      "completion_tokens_p95": 27.0,
+      "total_tokens_sum": 19149,
+      "missing_token_usage_records": 0,
+      "n_actual_generation_events": 29,
+      "requested_policy_slots": null,
+      "prompt_identical_reuse_slots": null
+    },
+    {
+      "model": "qwen05",
+      "dataset": "finqa",
+      "split": "calibration",
+      "logged_condition": "N",
+      "cost_interpretation": "Actual logged generation events; condition is the first cache-miss caller",
+      "n_unique_prompts": 64,
+      "seconds_sum": 209.70644476399957,
+      "seconds_mean": 3.2766631994374933,
+      "seconds_median": 3.1219266914999935,
+      "seconds_p95": 5.1566114943498595,
+      "prompt_tokens_sum": 41266,
+      "prompt_tokens_mean": 644.78125,
+      "completion_tokens_sum": 929,
+      "completion_tokens_mean": 14.515625,
+      "completion_tokens_p95": 27.69999999999999,
+      "total_tokens_sum": 42195,
+      "missing_token_usage_records": 0,
+      "n_actual_generation_events": 64,
+      "requested_policy_slots": null,
+      "prompt_identical_reuse_slots": null
+    },
+    {
+      "model": "qwen05",
+      "dataset": "finqa",
+      "split": "development",
+      "logged_condition": "ALL",
+      "cost_interpretation": "Actual logged generation events; condition is the first cache-miss caller",
+      "n_unique_prompts": 64,
+      "seconds_sum": 140.8390791619995,
+      "seconds_mean": 2.2006106119062423,
+      "seconds_median": 2.0266875614997844,
+      "seconds_p95": 3.902427449749938,
+      "prompt_tokens_sum": 30062,
+      "prompt_tokens_mean": 469.71875,
+      "completion_tokens_sum": 808,
+      "completion_tokens_mean": 12.625,
+      "completion_tokens_p95": 26.849999999999994,
+      "total_tokens_sum": 30870,
+      "missing_token_usage_records": 0,
+      "n_actual_generation_events": 64,
+      "requested_policy_slots": null,
+      "prompt_identical_reuse_slots": null
+    },
+    {
+      "model": "qwen05",
+      "dataset": "finqa",
+      "split": "development",
+      "logged_condition": "development",
+      "cost_interpretation": "Actual logged generation events; condition is the first cache-miss caller",
+      "n_unique_prompts": 64,
+      "seconds_sum": 140.8390791619995,
+      "seconds_mean": 2.2006106119062423,
+      "seconds_median": 2.0266875614997844,
+      "seconds_p95": 3.902427449749938,
+      "prompt_tokens_sum": 30062,
+      "prompt_tokens_mean": 469.71875,
+      "completion_tokens_sum": 808,
+      "completion_tokens_mean": 12.625,
+      "completion_tokens_p95": 26.849999999999994,
+      "total_tokens_sum": 30870,
+      "missing_token_usage_records": 0,
+      "n_actual_generation_events": 64,
+      "requested_policy_slots": null,
+      "prompt_identical_reuse_slots": null
+    },
+    {
+      "model": "qwen05",
+      "dataset": "finqa",
+      "split": "test",
+      "logged_condition": "A",
+      "cost_interpretation": "Actual logged generation events; condition is the first cache-miss caller",
+      "n_unique_prompts": 128,
+      "seconds_sum": 284.817605248003,
+      "seconds_mean": 2.2251375410000236,
+      "seconds_median": 2.010076491000291,
+      "seconds_p95": 3.960972399100001,
+      "prompt_tokens_sum": 59504,
+      "prompt_tokens_mean": 464.875,
+      "completion_tokens_sum": 1750,
+      "completion_tokens_mean": 13.671875,
+      "completion_tokens_p95": 29.0,
+      "total_tokens_sum": 61254,
+      "missing_token_usage_records": 0,
+      "n_actual_generation_events": 128,
+      "requested_policy_slots": null,
+      "prompt_identical_reuse_slots": null
+    },
+    {
+      "model": "qwen05",
+      "dataset": "finqa",
+      "split": "test",
+      "logged_condition": "ALL",
+      "cost_interpretation": "Actual logged generation events; condition is the first cache-miss caller",
+      "n_unique_prompts": 329,
+      "seconds_sum": 584.9049664080057,
+      "seconds_mean": 1.7778266456170388,
+      "seconds_median": 1.6186781950000295,
+      "seconds_p95": 2.9697726969998257,
+      "prompt_tokens_sum": 183867,
+      "prompt_tokens_mean": 558.8662613981763,
+      "completion_tokens_sum": 4957,
+      "completion_tokens_mean": 15.066869300911854,
+      "completion_tokens_p95": 29.0,
+      "total_tokens_sum": 188824,
+      "missing_token_usage_records": 0,
+      "n_actual_generation_events": 329,
+      "requested_policy_slots": 384,
+      "prompt_identical_reuse_slots": 55
+    },
+    {
+      "model": "qwen05",
+      "dataset": "finqa",
+      "split": "test",
+      "logged_condition": "B",
+      "cost_interpretation": "Actual logged generation events; condition is the first cache-miss caller",
+      "n_unique_prompts": 73,
+      "seconds_sum": 104.76144258000659,
+      "seconds_mean": 1.4350882545206383,
+      "seconds_median": 1.407118379000167,
+      "seconds_p95": 2.189671294400068,
+      "prompt_tokens_sum": 45124,
+      "prompt_tokens_mean": 618.1369863013699,
+      "completion_tokens_sum": 1158,
+      "completion_tokens_mean": 15.863013698630137,
+      "completion_tokens_p95": 31.999999999999957,
+      "total_tokens_sum": 46282,
+      "missing_token_usage_records": 0,
+      "n_actual_generation_events": 73,
+      "requested_policy_slots": null,
+      "prompt_identical_reuse_slots": null
+    },
+    {
+      "model": "qwen05",
+      "dataset": "finqa",
+      "split": "test",
+      "logged_condition": "N",
+      "cost_interpretation": "Actual logged generation events; condition is the first cache-miss caller",
+      "n_unique_prompts": 128,
+      "seconds_sum": 195.32591857999614,
+      "seconds_mean": 1.5259837389062199,
+      "seconds_median": 1.4957233690001885,
+      "seconds_p95": 2.2737439809495754,
+      "prompt_tokens_sum": 79239,
+      "prompt_tokens_mean": 619.0546875,
+      "completion_tokens_sum": 2049,
+      "completion_tokens_mean": 16.0078125,
+      "completion_tokens_p95": 29.0,
+      "total_tokens_sum": 81288,
+      "missing_token_usage_records": 0,
+      "n_actual_generation_events": 128,
+      "requested_policy_slots": null,
+      "prompt_identical_reuse_slots": null
+    },
+    {
+      "model": "qwen05",
+      "dataset": "tatqa",
+      "split": "calibration",
+      "logged_condition": "A",
+      "cost_interpretation": "Actual logged generation events; condition is the first cache-miss caller",
+      "n_unique_prompts": 64,
+      "seconds_sum": 177.54563719899852,
+      "seconds_mean": 2.774150581234352,
+      "seconds_median": 2.6770778044997314,
+      "seconds_p95": 4.228197219000367,
+      "prompt_tokens_sum": 33989,
+      "prompt_tokens_mean": 531.078125,
+      "completion_tokens_sum": 1180,
+      "completion_tokens_mean": 18.4375,
+      "completion_tokens_p95": 27.849999999999994,
+      "total_tokens_sum": 35169,
+      "missing_token_usage_records": 0,
+      "n_actual_generation_events": 64,
+      "requested_policy_slots": null,
+      "prompt_identical_reuse_slots": null
+    },
+    {
+      "model": "qwen05",
+      "dataset": "tatqa",
+      "split": "calibration",
+      "logged_condition": "ALL",
+      "cost_interpretation": "Actual logged generation events; condition is the first cache-miss caller",
+      "n_unique_prompts": 158,
+      "seconds_sum": 340.6280942330013,
+      "seconds_mean": 2.1558740141329196,
+      "seconds_median": 1.9502973910002765,
+      "seconds_p95": 3.9309260299501605,
+      "prompt_tokens_sum": 101163,
+      "prompt_tokens_mean": 640.2721518987341,
+      "completion_tokens_sum": 2877,
+      "completion_tokens_mean": 18.20886075949367,
+      "completion_tokens_p95": 29.0,
+      "total_tokens_sum": 104040,
+      "missing_token_usage_records": 0,
+      "n_actual_generation_events": 158,
+      "requested_policy_slots": 192,
+      "prompt_identical_reuse_slots": 34
+    },
+    {
+      "model": "qwen05",
+      "dataset": "tatqa",
+      "split": "calibration",
+      "logged_condition": "B",
+      "cost_interpretation": "Actual logged generation events; condition is the first cache-miss caller",
+      "n_unique_prompts": 30,
+      "seconds_sum": 46.63338691100034,
+      "seconds_mean": 1.5544462303666782,
+      "seconds_median": 1.5656036859995766,
+      "seconds_p95": 2.0561841026996714,
+      "prompt_tokens_sum": 21397,
+      "prompt_tokens_mean": 713.2333333333333,
+      "completion_tokens_sum": 475,
+      "completion_tokens_mean": 15.833333333333334,
+      "completion_tokens_p95": 26.549999999999997,
+      "total_tokens_sum": 21872,
+      "missing_token_usage_records": 0,
+      "n_actual_generation_events": 30,
+      "requested_policy_slots": null,
+      "prompt_identical_reuse_slots": null
+    },
+    {
+      "model": "qwen05",
+      "dataset": "tatqa",
+      "split": "calibration",
+      "logged_condition": "N",
+      "cost_interpretation": "Actual logged generation events; condition is the first cache-miss caller",
+      "n_unique_prompts": 64,
+      "seconds_sum": 116.44907012300246,
+      "seconds_mean": 1.8195167206719134,
+      "seconds_median": 1.8221991284999604,
+      "seconds_p95": 2.4027581104998714,
+      "prompt_tokens_sum": 45777,
+      "prompt_tokens_mean": 715.265625,
+      "completion_tokens_sum": 1222,
+      "completion_tokens_mean": 19.09375,
+      "completion_tokens_p95": 29.0,
+      "total_tokens_sum": 46999,
+      "missing_token_usage_records": 0,
+      "n_actual_generation_events": 64,
+      "requested_policy_slots": null,
+      "prompt_identical_reuse_slots": null
+    },
+    {
+      "model": "qwen05",
+      "dataset": "tatqa",
+      "split": "development",
+      "logged_condition": "ALL",
+      "cost_interpretation": "Actual logged generation events; condition is the first cache-miss caller",
+      "n_unique_prompts": 64,
+      "seconds_sum": 172.98272617400198,
+      "seconds_mean": 2.702855096468781,
+      "seconds_median": 2.6132166985003096,
+      "seconds_p95": 4.611207416249862,
+      "prompt_tokens_sum": 34060,
+      "prompt_tokens_mean": 532.1875,
+      "completion_tokens_sum": 1155,
+      "completion_tokens_mean": 18.046875,
+      "completion_tokens_p95": 30.849999999999994,
+      "total_tokens_sum": 35215,
+      "missing_token_usage_records": 0,
+      "n_actual_generation_events": 64,
+      "requested_policy_slots": null,
+      "prompt_identical_reuse_slots": null
+    },
+    {
+      "model": "qwen05",
+      "dataset": "tatqa",
+      "split": "development",
+      "logged_condition": "development",
+      "cost_interpretation": "Actual logged generation events; condition is the first cache-miss caller",
+      "n_unique_prompts": 64,
+      "seconds_sum": 172.98272617400198,
+      "seconds_mean": 2.702855096468781,
+      "seconds_median": 2.6132166985003096,
+      "seconds_p95": 4.611207416249862,
+      "prompt_tokens_sum": 34060,
+      "prompt_tokens_mean": 532.1875,
+      "completion_tokens_sum": 1155,
+      "completion_tokens_mean": 18.046875,
+      "completion_tokens_p95": 30.849999999999994,
+      "total_tokens_sum": 35215,
+      "missing_token_usage_records": 0,
+      "n_actual_generation_events": 64,
+      "requested_policy_slots": null,
+      "prompt_identical_reuse_slots": null
+    },
+    {
+      "model": "qwen05",
+      "dataset": "tatqa",
+      "split": "test",
+      "logged_condition": "A",
+      "cost_interpretation": "Actual logged generation events; condition is the first cache-miss caller",
+      "n_unique_prompts": 128,
+      "seconds_sum": 365.75703808900016,
+      "seconds_mean": 2.8574768600703138,
+      "seconds_median": 2.65531647600028,
+      "seconds_p95": 4.802113348050033,
+      "prompt_tokens_sum": 68416,
+      "prompt_tokens_mean": 534.5,
+      "completion_tokens_sum": 2336,
+      "completion_tokens_mean": 18.25,
+      "completion_tokens_p95": 29.0,
+      "total_tokens_sum": 70752,
+      "missing_token_usage_records": 0,
+      "n_actual_generation_events": 128,
+      "requested_policy_slots": null,
+      "prompt_identical_reuse_slots": null
+    },
+    {
+      "model": "qwen05",
+      "dataset": "tatqa",
+      "split": "test",
+      "logged_condition": "ALL",
+      "cost_interpretation": "Actual logged generation events; condition is the first cache-miss caller",
+      "n_unique_prompts": 329,
+      "seconds_sum": 722.7057471170074,
+      "seconds_mean": 2.196674003395159,
+      "seconds_median": 1.994157348999579,
+      "seconds_p95": 4.167099401000084,
+      "prompt_tokens_sum": 211353,
+      "prompt_tokens_mean": 642.4103343465046,
+      "completion_tokens_sum": 5884,
+      "completion_tokens_mean": 17.88449848024316,
+      "completion_tokens_p95": 29.0,
+      "total_tokens_sum": 217237,
+      "missing_token_usage_records": 0,
+      "n_actual_generation_events": 329,
+      "requested_policy_slots": 384,
+      "prompt_identical_reuse_slots": 55
+    },
+    {
+      "model": "qwen05",
+      "dataset": "tatqa",
+      "split": "test",
+      "logged_condition": "B",
+      "cost_interpretation": "Actual logged generation events; condition is the first cache-miss caller",
+      "n_unique_prompts": 73,
+      "seconds_sum": 120.24807455500195,
+      "seconds_mean": 1.6472338980137253,
+      "seconds_median": 1.6001018890001433,
+      "seconds_p95": 2.2055041794003043,
+      "prompt_tokens_sum": 51163,
+      "prompt_tokens_mean": 700.8630136986301,
+      "completion_tokens_sum": 1216,
+      "completion_tokens_mean": 16.65753424657534,
+      "completion_tokens_p95": 29.39999999999999,
+      "total_tokens_sum": 52379,
+      "missing_token_usage_records": 0,
+      "n_actual_generation_events": 73,
+      "requested_policy_slots": null,
+      "prompt_identical_reuse_slots": null
+    },
+    {
+      "model": "qwen05",
+      "dataset": "tatqa",
+      "split": "test",
+      "logged_condition": "N",
+      "cost_interpretation": "Actual logged generation events; condition is the first cache-miss caller",
+      "n_unique_prompts": 128,
+      "seconds_sum": 236.70063447300527,
+      "seconds_mean": 1.8492237068203536,
+      "seconds_median": 1.834782511999947,
+      "seconds_p95": 2.536412284200014,
+      "prompt_tokens_sum": 91774,
+      "prompt_tokens_mean": 716.984375,
+      "completion_tokens_sum": 2332,
+      "completion_tokens_mean": 18.21875,
+      "completion_tokens_p95": 30.949999999999974,
+      "total_tokens_sum": 94106,
+      "missing_token_usage_records": 0,
+      "n_actual_generation_events": 128,
+      "requested_policy_slots": null,
+      "prompt_identical_reuse_slots": null
+    },
+    {
+      "model": "qwen15",
+      "dataset": "finqa",
+      "split": "calibration",
+      "logged_condition": "A",
+      "cost_interpretation": "Actual logged generation events; condition is the first cache-miss caller",
+      "n_unique_prompts": 64,
+      "seconds_sum": 197.4891182479996,
+      "seconds_mean": 3.085767472624994,
+      "seconds_median": 2.845231374999912,
+      "seconds_p95": 4.726516004950097,
+      "prompt_tokens_sum": 31439,
+      "prompt_tokens_mean": 491.234375,
+      "completion_tokens_sum": 1267,
+      "completion_tokens_mean": 19.796875,
+      "completion_tokens_p95": 43.4499999999999,
+      "total_tokens_sum": 32706,
+      "missing_token_usage_records": 0,
+      "n_actual_generation_events": 64,
+      "requested_policy_slots": null,
+      "prompt_identical_reuse_slots": null
+    },
+    {
+      "model": "qwen15",
+      "dataset": "finqa",
+      "split": "calibration",
+      "logged_condition": "ALL",
+      "cost_interpretation": "Actual logged generation events; condition is the first cache-miss caller",
+      "n_unique_prompts": 158,
+      "seconds_sum": 490.99891763799405,
+      "seconds_mean": 3.1075880863164183,
+      "seconds_median": 2.898220027499974,
+      "seconds_p95": 5.371868087800522,
+      "prompt_tokens_sum": 92222,
+      "prompt_tokens_mean": 583.6835443037975,
+      "completion_tokens_sum": 3093,
+      "completion_tokens_mean": 19.575949367088608,
+      "completion_tokens_p95": 33.60000000000002,
+      "total_tokens_sum": 95315,
+      "missing_token_usage_records": 0,
+      "n_actual_generation_events": 158,
+      "requested_policy_slots": 192,
+      "prompt_identical_reuse_slots": 34
+    },
+    {
+      "model": "qwen15",
+      "dataset": "finqa",
+      "split": "calibration",
+      "logged_condition": "B",
+      "cost_interpretation": "Actual logged generation events; condition is the first cache-miss caller",
+      "n_unique_prompts": 30,
+      "seconds_sum": 55.61772957100038,
+      "seconds_mean": 1.853924319033346,
+      "seconds_median": 1.8705043219997606,
+      "seconds_p95": 2.4674077114504587,
+      "prompt_tokens_sum": 19346,
+      "prompt_tokens_mean": 644.8666666666667,
+      "completion_tokens_sum": 558,
+      "completion_tokens_mean": 18.6,
+      "completion_tokens_p95": 31.64999999999999,
+      "total_tokens_sum": 19904,
+      "missing_token_usage_records": 0,
+      "n_actual_generation_events": 30,
+      "requested_policy_slots": null,
+      "prompt_identical_reuse_slots": null
+    },
+    {
+      "model": "qwen15",
+      "dataset": "finqa",
+      "split": "calibration",
+      "logged_condition": "N",
+      "cost_interpretation": "Actual logged generation events; condition is the first cache-miss caller",
+      "n_unique_prompts": 64,
+      "seconds_sum": 237.89206981899406,
+      "seconds_mean": 3.717063590921782,
+      "seconds_median": 3.6871405070000947,
+      "seconds_p95": 5.891195779550159,
+      "prompt_tokens_sum": 41437,
+      "prompt_tokens_mean": 647.453125,
+      "completion_tokens_sum": 1268,
+      "completion_tokens_mean": 19.8125,
+      "completion_tokens_p95": 30.69999999999999,
+      "total_tokens_sum": 42705,
+      "missing_token_usage_records": 0,
+      "n_actual_generation_events": 64,
+      "requested_policy_slots": null,
+      "prompt_identical_reuse_slots": null
+    },
+    {
+      "model": "qwen15",
+      "dataset": "finqa",
+      "split": "development",
+      "logged_condition": "ALL",
+      "cost_interpretation": "Actual logged generation events; condition is the first cache-miss caller",
+      "n_unique_prompts": 64,
+      "seconds_sum": 187.09559109399925,
+      "seconds_mean": 2.9233686108437382,
+      "seconds_median": 2.6099919704997774,
+      "seconds_p95": 4.901262713299682,
+      "prompt_tokens_sum": 30062,
+      "prompt_tokens_mean": 469.71875,
+      "completion_tokens_sum": 1135,
+      "completion_tokens_mean": 17.734375,
+      "completion_tokens_p95": 32.849999999999994,
+      "total_tokens_sum": 31197,
+      "missing_token_usage_records": 0,
+      "n_actual_generation_events": 64,
+      "requested_policy_slots": null,
+      "prompt_identical_reuse_slots": null
+    },
+    {
+      "model": "qwen15",
+      "dataset": "finqa",
+      "split": "development",
+      "logged_condition": "development",
+      "cost_interpretation": "Actual logged generation events; condition is the first cache-miss caller",
+      "n_unique_prompts": 64,
+      "seconds_sum": 187.09559109399925,
+      "seconds_mean": 2.9233686108437382,
+      "seconds_median": 2.6099919704997774,
+      "seconds_p95": 4.901262713299682,
+      "prompt_tokens_sum": 30062,
+      "prompt_tokens_mean": 469.71875,
+      "completion_tokens_sum": 1135,
+      "completion_tokens_mean": 17.734375,
+      "completion_tokens_p95": 32.849999999999994,
+      "total_tokens_sum": 31197,
+      "missing_token_usage_records": 0,
+      "n_actual_generation_events": 64,
+      "requested_policy_slots": null,
+      "prompt_identical_reuse_slots": null
+    },
+    {
+      "model": "qwen15",
+      "dataset": "finqa",
+      "split": "test",
+      "logged_condition": "A",
+      "cost_interpretation": "Actual logged generation events; condition is the first cache-miss caller",
+      "n_unique_prompts": 128,
+      "seconds_sum": 377.38349545900473,
+      "seconds_mean": 2.9483085582734745,
+      "seconds_median": 2.644327595500272,
+      "seconds_p95": 4.368909965400007,
+      "prompt_tokens_sum": 59504,
+      "prompt_tokens_mean": 464.875,
+      "completion_tokens_sum": 2312,
+      "completion_tokens_mean": 18.0625,
+      "completion_tokens_p95": 30.0,
+      "total_tokens_sum": 61816,
+      "missing_token_usage_records": 0,
+      "n_actual_generation_events": 128,
+      "requested_policy_slots": null,
+      "prompt_identical_reuse_slots": null
+    },
+    {
+      "model": "qwen15",
+      "dataset": "finqa",
+      "split": "test",
+      "logged_condition": "ALL",
+      "cost_interpretation": "Actual logged generation events; condition is the first cache-miss caller",
+      "n_unique_prompts": 327,
+      "seconds_sum": 774.6038379410056,
+      "seconds_mean": 2.3688190762721884,
+      "seconds_median": 2.1849814600000173,
+      "seconds_p95": 3.9229453288000506,
+      "prompt_tokens_sum": 183945,
+      "prompt_tokens_mean": 562.5229357798165,
+      "completion_tokens_sum": 6022,
+      "completion_tokens_mean": 18.415902140672785,
+      "completion_tokens_p95": 30.0,
+      "total_tokens_sum": 189967,
+      "missing_token_usage_records": 0,
+      "n_actual_generation_events": 327,
+      "requested_policy_slots": 384,
+      "prompt_identical_reuse_slots": 57
+    },
+    {
+      "model": "qwen15",
+      "dataset": "finqa",
+      "split": "test",
+      "logged_condition": "B",
+      "cost_interpretation": "Actual logged generation events; condition is the first cache-miss caller",
+      "n_unique_prompts": 71,
+      "seconds_sum": 129.68149491000077,
+      "seconds_mean": 1.82649992830987,
+      "seconds_median": 1.7805125060003775,
+      "seconds_p95": 2.4806399330000204,
+      "prompt_tokens_sum": 43952,
+      "prompt_tokens_mean": 619.0422535211268,
+      "completion_tokens_sum": 1241,
+      "completion_tokens_mean": 17.47887323943662,
+      "completion_tokens_p95": 28.0,
+      "total_tokens_sum": 45193,
+      "missing_token_usage_records": 0,
+      "n_actual_generation_events": 71,
+      "requested_policy_slots": null,
+      "prompt_identical_reuse_slots": null
+    },
+    {
+      "model": "qwen15",
+      "dataset": "finqa",
+      "split": "test",
+      "logged_condition": "N",
+      "cost_interpretation": "Actual logged generation events; condition is the first cache-miss caller",
+      "n_unique_prompts": 128,
+      "seconds_sum": 267.5388475720001,
+      "seconds_mean": 2.090147246656251,
+      "seconds_median": 2.0272588094994717,
+      "seconds_p95": 2.891708085950085,
+      "prompt_tokens_sum": 80489,
+      "prompt_tokens_mean": 628.8203125,
+      "completion_tokens_sum": 2469,
+      "completion_tokens_mean": 19.2890625,
+      "completion_tokens_p95": 30.0,
+      "total_tokens_sum": 82958,
+      "missing_token_usage_records": 0,
+      "n_actual_generation_events": 128,
+      "requested_policy_slots": null,
+      "prompt_identical_reuse_slots": null
+    },
+    {
+      "model": "qwen15",
+      "dataset": "tatqa",
+      "split": "calibration",
+      "logged_condition": "A",
+      "cost_interpretation": "Actual logged generation events; condition is the first cache-miss caller",
+      "n_unique_prompts": 64,
+      "seconds_sum": 209.58539869200013,
+      "seconds_mean": 3.274771854562502,
+      "seconds_median": 3.1475854150003215,
+      "seconds_p95": 5.162620879800442,
+      "prompt_tokens_sum": 33989,
+      "prompt_tokens_mean": 531.078125,
+      "completion_tokens_sum": 997,
+      "completion_tokens_mean": 15.578125,
+      "completion_tokens_p95": 26.0,
+      "total_tokens_sum": 34986,
+      "missing_token_usage_records": 0,
+      "n_actual_generation_events": 64,
+      "requested_policy_slots": null,
+      "prompt_identical_reuse_slots": null
+    },
+    {
+      "model": "qwen15",
+      "dataset": "tatqa",
+      "split": "calibration",
+      "logged_condition": "ALL",
+      "cost_interpretation": "Actual logged generation events; condition is the first cache-miss caller",
+      "n_unique_prompts": 159,
+      "seconds_sum": 401.6041751290022,
+      "seconds_mean": 2.5258124221949827,
+      "seconds_median": 2.2988598319998346,
+      "seconds_p95": 4.6527453682997475,
+      "prompt_tokens_sum": 102099,
+      "prompt_tokens_mean": 642.1320754716982,
+      "completion_tokens_sum": 2578,
+      "completion_tokens_mean": 16.21383647798742,
+      "completion_tokens_p95": 27.0,
+      "total_tokens_sum": 104677,
+      "missing_token_usage_records": 0,
+      "n_actual_generation_events": 159,
+      "requested_policy_slots": 192,
+      "prompt_identical_reuse_slots": 33
+    },
+    {
+      "model": "qwen15",
+      "dataset": "tatqa",
+      "split": "calibration",
+      "logged_condition": "B",
+      "cost_interpretation": "Actual logged generation events; condition is the first cache-miss caller",
+      "n_unique_prompts": 31,
+      "seconds_sum": 54.02747568400264,
+      "seconds_mean": 1.7428217962581496,
+      "seconds_median": 1.6973054000000047,
+      "seconds_p95": 2.2766157770001882,
+      "prompt_tokens_sum": 22377,
+      "prompt_tokens_mean": 721.8387096774194,
+      "completion_tokens_sum": 407,
+      "completion_tokens_mean": 13.129032258064516,
+      "completion_tokens_p95": 21.5,
+      "total_tokens_sum": 22784,
+      "missing_token_usage_records": 0,
+      "n_actual_generation_events": 31,
+      "requested_policy_slots": null,
+      "prompt_identical_reuse_slots": null
+    },
+    {
+      "model": "qwen15",
+      "dataset": "tatqa",
+      "split": "calibration",
+      "logged_condition": "N",
+      "cost_interpretation": "Actual logged generation events; condition is the first cache-miss caller",
+      "n_unique_prompts": 64,
+      "seconds_sum": 137.99130075299945,
+      "seconds_mean": 2.1561140742656164,
+      "seconds_median": 2.0535634380003103,
+      "seconds_p95": 2.8673402817001716,
+      "prompt_tokens_sum": 45733,
+      "prompt_tokens_mean": 714.578125,
+      "completion_tokens_sum": 1174,
+      "completion_tokens_mean": 18.34375,
+      "completion_tokens_p95": 28.69999999999999,
+      "total_tokens_sum": 46907,
+      "missing_token_usage_records": 0,
+      "n_actual_generation_events": 64,
+      "requested_policy_slots": null,
+      "prompt_identical_reuse_slots": null
+    },
+    {
+      "model": "qwen15",
+      "dataset": "tatqa",
+      "split": "development",
+      "logged_condition": "ALL",
+      "cost_interpretation": "Actual logged generation events; condition is the first cache-miss caller",
+      "n_unique_prompts": 64,
+      "seconds_sum": 215.52848800200263,
+      "seconds_mean": 3.367632625031291,
+      "seconds_median": 3.2882052355002998,
+      "seconds_p95": 5.785347370100224,
+      "prompt_tokens_sum": 34060,
+      "prompt_tokens_mean": 532.1875,
+      "completion_tokens_sum": 1170,
+      "completion_tokens_mean": 18.28125,
+      "completion_tokens_p95": 31.549999999999983,
+      "total_tokens_sum": 35230,
+      "missing_token_usage_records": 0,
+      "n_actual_generation_events": 64,
+      "requested_policy_slots": null,
+      "prompt_identical_reuse_slots": null
+    },
+    {
+      "model": "qwen15",
+      "dataset": "tatqa",
+      "split": "development",
+      "logged_condition": "development",
+      "cost_interpretation": "Actual logged generation events; condition is the first cache-miss caller",
+      "n_unique_prompts": 64,
+      "seconds_sum": 215.52848800200263,
+      "seconds_mean": 3.367632625031291,
+      "seconds_median": 3.2882052355002998,
+      "seconds_p95": 5.785347370100224,
+      "prompt_tokens_sum": 34060,
+      "prompt_tokens_mean": 532.1875,
+      "completion_tokens_sum": 1170,
+      "completion_tokens_mean": 18.28125,
+      "completion_tokens_p95": 31.549999999999983,
+      "total_tokens_sum": 35230,
+      "missing_token_usage_records": 0,
+      "n_actual_generation_events": 64,
+      "requested_policy_slots": null,
+      "prompt_identical_reuse_slots": null
+    },
+    {
+      "model": "qwen15",
+      "dataset": "tatqa",
+      "split": "test",
+      "logged_condition": "A",
+      "cost_interpretation": "Actual logged generation events; condition is the first cache-miss caller",
+      "n_unique_prompts": 128,
+      "seconds_sum": 406.08555452599467,
+      "seconds_mean": 3.1725433947343333,
+      "seconds_median": 2.8507642699996723,
+      "seconds_p95": 5.496939836250019,
+      "prompt_tokens_sum": 68416,
+      "prompt_tokens_mean": 534.5,
+      "completion_tokens_sum": 2113,
+      "completion_tokens_mean": 16.5078125,
+      "completion_tokens_p95": 29.0,
+      "total_tokens_sum": 70529,
+      "missing_token_usage_records": 0,
+      "n_actual_generation_events": 128,
+      "requested_policy_slots": null,
+      "prompt_identical_reuse_slots": null
+    },
+    {
+      "model": "qwen15",
+      "dataset": "tatqa",
+      "split": "test",
+      "logged_condition": "ALL",
+      "cost_interpretation": "Actual logged generation events; condition is the first cache-miss caller",
+      "n_unique_prompts": 326,
+      "seconds_sum": 806.2418966670084,
+      "seconds_mean": 2.4731346523527864,
+      "seconds_median": 2.2345661814997584,
+      "seconds_p95": 4.596918042998823,
+      "prompt_tokens_sum": 210086,
+      "prompt_tokens_mean": 644.4355828220858,
+      "completion_tokens_sum": 5622,
+      "completion_tokens_mean": 17.245398773006134,
+      "completion_tokens_p95": 29.0,
+      "total_tokens_sum": 215708,
+      "missing_token_usage_records": 0,
+      "n_actual_generation_events": 326,
+      "requested_policy_slots": 384,
+      "prompt_identical_reuse_slots": 58
+    },
+    {
+      "model": "qwen15",
+      "dataset": "tatqa",
+      "split": "test",
+      "logged_condition": "B",
+      "cost_interpretation": "Actual logged generation events; condition is the first cache-miss caller",
+      "n_unique_prompts": 70,
+      "seconds_sum": 123.8559558810075,
+      "seconds_mean": 1.7693707983001072,
+      "seconds_median": 1.685357632000887,
+      "seconds_p95": 2.471918447500092,
+      "prompt_tokens_sum": 49364,
+      "prompt_tokens_mean": 705.2,
+      "completion_tokens_sum": 1065,
+      "completion_tokens_mean": 15.214285714285714,
+      "completion_tokens_p95": 26.0,
+      "total_tokens_sum": 50429,
+      "missing_token_usage_records": 0,
+      "n_actual_generation_events": 70,
+      "requested_policy_slots": null,
+      "prompt_identical_reuse_slots": null
+    },
+    {
+      "model": "qwen15",
+      "dataset": "tatqa",
+      "split": "test",
+      "logged_condition": "N",
+      "cost_interpretation": "Actual logged generation events; condition is the first cache-miss caller",
+      "n_unique_prompts": 128,
+      "seconds_sum": 276.30038626000623,
+      "seconds_mean": 2.1585967676562987,
+      "seconds_median": 2.143320266500268,
+      "seconds_p95": 2.8516654449498215,
+      "prompt_tokens_sum": 92306,
+      "prompt_tokens_mean": 721.140625,
+      "completion_tokens_sum": 2444,
+      "completion_tokens_mean": 19.09375,
+      "completion_tokens_p95": 29.0,
+      "total_tokens_sum": 94750,
+      "missing_token_usage_records": 0,
+      "n_actual_generation_events": 128,
+      "requested_policy_slots": null,
+      "prompt_identical_reuse_slots": null
+    }
+  ],
+  "model_run_summary": [
+    {
+      "model": "qwen05",
+      "logged_run_started_utc": "2026-12-09T14:01:37.197754+00:00",
+      "logged_run_completed_utc": "2026-12-09T14:35:49.693191+00:00",
+      "logged_run_elapsed_seconds": 2052.495437,
+      "threads": 3,
+      "llama_cpp": "0.3.38",
+      "n_actual_generation_events": 1101,
+      "n_traces": 1101,
+      "n_unique_prompts": 1101,
+      "seconds_sum": 2366.3947353980184,
+      "seconds_mean": 2.1493140194350757,
+      "seconds_median": 1.9223177940002643,
+      "seconds_p95": 4.026795091999702,
+      "prompt_tokens_sum": 651903,
+      "prompt_tokens_mean": 592.100817438692,
+      "completion_tokens_sum": 18003,
+      "completion_tokens_mean": 16.35149863760218,
+      "completion_tokens_p95": 29.0,
+      "total_tokens_sum": 669906,
+      "missing_token_usage_records": 0,
+      "note": "Marker elapsed time excludes model loading; a resumed run can have earlier cached events. Generation sums are not deployment latency comparisons."
+    },
+    {
+      "model": "qwen15",
+      "logged_run_started_utc": "2026-12-09T14:01:38.236196+00:00",
+      "logged_run_completed_utc": "2026-12-09T14:43:59.697508+00:00",
+      "logged_run_elapsed_seconds": 2541.461312,
+      "threads": 5,
+      "llama_cpp": "0.3.38",
+      "n_actual_generation_events": 1098,
+      "n_traces": 1098,
+      "n_unique_prompts": 1098,
+      "seconds_sum": 2876.072906471012,
+      "seconds_mean": 2.619374231758663,
+      "seconds_median": 2.318884243999946,
+      "seconds_p95": 4.668146826500242,
+      "prompt_tokens_sum": 652474,
+      "prompt_tokens_mean": 594.2386156648452,
+      "completion_tokens_sum": 19620,
+      "completion_tokens_mean": 17.868852459016395,
+      "completion_tokens_p95": 29.0,
+      "total_tokens_sum": 672094,
+      "missing_token_usage_records": 0,
+      "note": "Marker elapsed time excludes model loading; a resumed run can have earlier cached events. Generation sums are not deployment latency comparisons."
+    }
+  ],
+  "warnings": []
+}
