@@ -5,7 +5,7 @@
 **HUMAN-CENTERED LEARNING MECHANICS**  
 [Kim Phuc Tran](https://orcid.org/0000-0002-6005-1497) · ENSAIT, Université de Lille · GEMTEX
 
-[Try the lab](https://kimphuctran.github.io/hclm/#lab) · [Read the preprint](https://arxiv.org/abs/2605.22940) · [Explore the figures](https://kimphuctran.github.io/hclm/figures/) · [Download the offline lab](https://raw.githubusercontent.com/kimphuctran/hclm/master/docs/HCLM_Lab.html)
+[Try the lab](https://kimphuctran.github.io/HCLM-CAN-WE-TRUST-THE-NEXT-AI-UPDATE/#lab) · [Read the preprint](https://arxiv.org/abs/2605.22940) · [Explore the figures](https://kimphuctran.github.io/HCLM-CAN-WE-TRUST-THE-NEXT-AI-UPDATE/figures/) · [Download the offline lab](https://raw.githubusercontent.com/kimphuctran/HCLM-CAN-WE-TRUST-THE-NEXT-AI-UPDATE/master/docs/HCLM_Lab.html)
 
 **I developed Human-Centered Learning Mechanics (HCLM) so domain experts can shape how AI learns.** Experts bring knowledge that training data can miss. They help decide what the model should improve, what it must preserve and when an update should wait.
 
@@ -23,13 +23,13 @@ This is an example of how to design a test. The [junction simulation](https://gi
 
 ## Why the seventh update stops
 
-[![At attempt seven, the fastest feasible entropy decrease falls below the requested rate.](docs/figures/feasibility.png)](https://kimphuctran.github.io/hclm/figures/#feasibility)
+[![At attempt seven, the fastest feasible entropy decrease falls below the requested rate.](docs/figures/feasibility.png)](https://kimphuctran.github.io/HCLM-CAN-WE-TRUST-THE-NEXT-AI-UPDATE/figures/#feasibility)
 
 In this two-parameter simulation, the first six updates reduce task loss from **1.0375 to 0.3166**. At the seventh attempt, the protected risk is **0.1438**, comfortably below the **0.24** limit. Why stop?
 
 The team also asked the model to reduce a measure of how widely its internal representations vary. Under the remaining constraints, the fastest attainable local decrease is now about **0.01275**. The request is **0.05**. HCLM can identify that conflict before changing the model.
 
-**Try it in [the simulator](https://kimphuctran.github.io/hclm/#lab)**
+**Try it in [the simulator](https://kimphuctran.github.io/HCLM-CAN-WE-TRUST-THE-NEXT-AI-UPDATE/#lab)**
 
 1. Select **Balanced** and click **Single step** seven times. The seventh attempt leaves the model unchanged.
 2. Change only **Entropy decrease r** to **0.01**. The lab resets automatically. Repeat the seven steps. The first six states match, then the seventh update passes.
@@ -66,12 +66,12 @@ These related studies explore different parts of the decision. Each has its own 
 ### Economics, finance and education
 
 - **Economics and investment.** A better demand forecast can bring forward an irreversible equipment purchase. In the [investment lab](https://kimphuctran.github.io/ai-investment-confidence/), vary the weight given to AI. Does the proposed investment date change because demand improved or because management became more confident in the forecast?
-- **Finance.** A treasury team has eight additional checks for 48 payments. If several risk estimates share an error, a new ranking can drop a critical supplier from review. The [payment simulator](https://kimphuctran.github.io/hclm/figures/erp-review.html) compares review lists under uncertainty. Payment authority stays with the team.
+- **Finance.** A treasury team has eight additional checks for 48 payments. If several risk estimates share an error, a new ranking can drop a critical supplier from review. The [payment simulator](https://kimphuctran.github.io/HCLM-CAN-WE-TRUST-THE-NEXT-AI-UPDATE/figures/erp-review.html) compares review lists under uncertainty. Payment authority stays with the team.
 - **Education.** An AI tutor can improve today’s answers while reducing independent practice. In a [learning simulation](https://kimphuctran.github.io/human-ai-co-adaptation/), direct advice led during training. A week later, unaided accuracy was **54.10%** with direct advice and **76.54%** with guided practice. These are simulated outcomes. Which measure should govern the next tutor update?
 
 ### Scientific discovery with AI
 
-**Which observation would make us change our minds?** If two explanations fit the current data, a useful next experiment is one for which their predictions differ. A research team can record that disagreement, the cost of obtaining evidence and the finding that would make it revise its choice. [Explore an example of conflicting explanations](https://kimphuctran.github.io/hclm/figures/#chatbot).
+**Which observation would make us change our minds?** If two explanations fit the current data, a useful next experiment is one for which their predictions differ. A research team can record that disagreement, the cost of obtaining evidence and the finding that would make it revise its choice. [Explore an example of conflicting explanations](https://kimphuctran.github.io/HCLM-CAN-WE-TRUST-THE-NEXT-AI-UPDATE/figures/#chatbot).
 
 Two proposed research applications illustrate how this principle could guide model evaluation.
 
@@ -107,8 +107,8 @@ HCLM accepted **6 updates**. The other **54 attempts** repeated the same infeasi
 The simulation uses Python 3.10+ and the standard library. The browser lab runs entirely on your device.
 
 ```bash
-git clone https://github.com/kimphuctran/hclm.git
-cd hclm
+git clone https://github.com/kimphuctran/HCLM-CAN-WE-TRUST-THE-NEXT-AI-UPDATE.git
+cd HCLM-CAN-WE-TRUST-THE-NEXT-AI-UPDATE
 python -m unittest discover -s tests -v
 python run_experiment.py
 python -m http.server 8000 --directory docs
@@ -154,7 +154,7 @@ This simulation covers the update mechanism. The preprint discusses separate req
 
 ## Citation
 
-[HCLM preprint](https://arxiv.org/abs/2605.22940) · [DOI](https://doi.org/10.48550/arXiv.2605.22940) · [All research figures](https://kimphuctran.github.io/hclm/figures/all.html)
+[HCLM preprint](https://arxiv.org/abs/2605.22940) · [DOI](https://doi.org/10.48550/arXiv.2605.22940) · [All research figures](https://kimphuctran.github.io/HCLM-CAN-WE-TRUST-THE-NEXT-AI-UPDATE/figures/all.html)
 
 ```bibtex
 @misc{tran2026hclm,

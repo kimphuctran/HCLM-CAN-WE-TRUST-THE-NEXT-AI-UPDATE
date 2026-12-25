@@ -5,7 +5,7 @@
 **HUMAN-CENTERED LEARNING MECHANICS**  
 [Kim Phuc Tran](https://orcid.org/0000-0002-6005-1497) · ENSAIT, Université de Lille · GEMTEX
 
-[Essayer le simulateur](https://kimphuctran.github.io/hclm/?lang=fr#lab) · [Lire la prépublication](https://arxiv.org/abs/2605.22940) · [Explorer les figures](https://kimphuctran.github.io/hclm/figures/?lang=fr) · [Télécharger le simulateur hors ligne](https://raw.githubusercontent.com/kimphuctran/hclm/master/docs/HCLM_Lab.html)
+[Essayer le simulateur](https://kimphuctran.github.io/HCLM-CAN-WE-TRUST-THE-NEXT-AI-UPDATE/?lang=fr#lab) · [Lire la prépublication](https://arxiv.org/abs/2605.22940) · [Explorer les figures](https://kimphuctran.github.io/HCLM-CAN-WE-TRUST-THE-NEXT-AI-UPDATE/figures/?lang=fr) · [Télécharger le simulateur hors ligne](https://raw.githubusercontent.com/kimphuctran/HCLM-CAN-WE-TRUST-THE-NEXT-AI-UPDATE/master/docs/HCLM_Lab.html)
 
 **J’ai développé Human-Centered Learning Mechanics (HCLM) pour que les spécialistes d’un domaine puissent guider l’apprentissage de l’IA.** Leur expertise aide à définir ce que le modèle doit améliorer, ce qu’il doit préserver et quand il faut suspendre une mise à jour.
 
@@ -23,13 +23,13 @@ Cet exemple illustre la conception d’un test. La [simulation du carrefour](htt
 
 ## Pourquoi la septième mise à jour est-elle suspendue ?
 
-[![À la septième tentative, la baisse d’entropie maximale réalisable devient inférieure à la baisse demandée.](docs/figures/feasibility.png)](https://kimphuctran.github.io/hclm/figures/?lang=fr#feasibility)
+[![À la septième tentative, la baisse d’entropie maximale réalisable devient inférieure à la baisse demandée.](docs/figures/feasibility.png)](https://kimphuctran.github.io/HCLM-CAN-WE-TRUST-THE-NEXT-AI-UPDATE/figures/?lang=fr#feasibility)
 
 Dans cette simulation à deux paramètres, les six premières mises à jour font passer la perte associée à la tâche de **1,0375 à 0,3166**. À la septième tentative, le risque surveillé vaut **0,1438**, bien en deçà du plafond de **0,24**. Pourquoi s’arrêter ?
 
 L’équipe a aussi demandé au modèle de réduire une mesure de la dispersion de ses représentations internes. Compte tenu des autres contraintes, la baisse locale maximale réalisable est désormais d’environ **0,01275**. L’équipe demande **0,05**. HCLM peut détecter cette incompatibilité avant de modifier le modèle.
 
-**Faites l’essai dans [le simulateur](https://kimphuctran.github.io/hclm/?lang=fr#lab)**
+**Faites l’essai dans [le simulateur](https://kimphuctran.github.io/HCLM-CAN-WE-TRUST-THE-NEXT-AI-UPDATE/?lang=fr#lab)**
 
 1. Sélectionnez **Équilibré** et cliquez sept fois sur **Un pas**. À la septième tentative, le modèle reste inchangé.
 2. Modifiez uniquement **Baisse d’entropie r** en fixant sa valeur à **0.01**. Le simulateur se réinitialise automatiquement. Répétez les sept pas. Les six premiers états sont identiques à ceux du premier essai, puis la septième mise à jour est acceptée.
@@ -66,12 +66,12 @@ Les études présentées ici explorent différentes facettes de la décision. Ch
 ### Économie, finance et éducation
 
 - **Économie et investissement.** Une meilleure prévision de la demande peut avancer la date d’un achat d’équipement irréversible. Dans le [simulateur d’investissement](https://kimphuctran.github.io/ai-investment-confidence/?lang=fr), faites varier le poids accordé à l’IA. Si la date proposée change, est-ce parce que les perspectives de demande s’améliorent ou parce que la direction accorde davantage de crédit à la prévision ?
-- **Finance.** Une équipe de trésorerie peut effectuer huit contrôles supplémentaires sur 48 paiements. Si plusieurs estimations du risque partagent une même erreur, un nouveau classement peut écarter du contrôle un fournisseur essentiel. Le [simulateur de paiements](https://kimphuctran.github.io/hclm/figures/erp-review.html?lang=fr) compare les listes de paiements à vérifier en tenant compte de cette incertitude. L’équipe conserve le pouvoir d’autoriser les paiements.
+- **Finance.** Une équipe de trésorerie peut effectuer huit contrôles supplémentaires sur 48 paiements. Si plusieurs estimations du risque partagent une même erreur, un nouveau classement peut écarter du contrôle un fournisseur essentiel. Le [simulateur de paiements](https://kimphuctran.github.io/HCLM-CAN-WE-TRUST-THE-NEXT-AI-UPDATE/figures/erp-review.html?lang=fr) compare les listes de paiements à vérifier en tenant compte de cette incertitude. L’équipe conserve le pouvoir d’autoriser les paiements.
 - **Éducation.** Un tuteur d’IA peut améliorer les réponses du jour tout en laissant moins de place à la pratique autonome. Dans une [simulation d’apprentissage](https://kimphuctran.github.io/human-ai-co-adaptation/?lang=fr), les conseils directs donnaient les meilleurs résultats pendant l’entraînement. Une semaine plus tard, sans assistance, le taux de bonnes réponses atteignait **54,10 %** après des conseils directs et **76,54 %** après une pratique guidée. Ces résultats sont simulés. Quel indicateur devrait guider la prochaine mise à jour du tuteur ?
 
 ### Découverte scientifique avec l’IA
 
-**Quelle observation nous ferait changer d’avis ?** Lorsque deux explications concordent avec les données disponibles, une expérience utile est celle pour laquelle elles conduisent à des prédictions différentes. L’équipe de recherche peut consigner ce désaccord, le coût de la collecte de nouvelles données et le résultat qui la conduirait à revoir son choix. [Explorer un exemple d’explications concurrentes](https://kimphuctran.github.io/hclm/figures/?lang=fr#chatbot).
+**Quelle observation nous ferait changer d’avis ?** Lorsque deux explications concordent avec les données disponibles, une expérience utile est celle pour laquelle elles conduisent à des prédictions différentes. L’équipe de recherche peut consigner ce désaccord, le coût de la collecte de nouvelles données et le résultat qui la conduirait à revoir son choix. [Explorer un exemple d’explications concurrentes](https://kimphuctran.github.io/HCLM-CAN-WE-TRUST-THE-NEXT-AI-UPDATE/figures/?lang=fr#chatbot).
 
 Deux pistes de recherche illustrent comment ce principe pourrait guider l’évaluation des modèles.
 
@@ -107,8 +107,8 @@ HCLM a accepté **6 mises à jour**. Les **54 autres tentatives** ont répété 
 La simulation utilise Python 3.10 ou une version ultérieure et sa bibliothèque standard. Le simulateur s’exécute entièrement sur votre appareil, dans le navigateur.
 
 ```bash
-git clone https://github.com/kimphuctran/hclm.git
-cd hclm
+git clone https://github.com/kimphuctran/HCLM-CAN-WE-TRUST-THE-NEXT-AI-UPDATE.git
+cd HCLM-CAN-WE-TRUST-THE-NEXT-AI-UPDATE
 python -m unittest discover -s tests -v
 python run_experiment.py
 python -m http.server 8000 --directory docs
@@ -154,7 +154,7 @@ Cette démonstration synthétique illustre le mécanisme de mise à jour. L’ar
 
 ## Référence
 
-[Prépublication HCLM](https://arxiv.org/abs/2605.22940) · [DOI](https://doi.org/10.48550/arXiv.2605.22940) · [Toutes les figures de recherche](https://kimphuctran.github.io/hclm/figures/all.html?lang=fr)
+[Prépublication HCLM](https://arxiv.org/abs/2605.22940) · [DOI](https://doi.org/10.48550/arXiv.2605.22940) · [Toutes les figures de recherche](https://kimphuctran.github.io/HCLM-CAN-WE-TRUST-THE-NEXT-AI-UPDATE/figures/all.html?lang=fr)
 
 ```bibtex
 @misc{tran2026hclm,

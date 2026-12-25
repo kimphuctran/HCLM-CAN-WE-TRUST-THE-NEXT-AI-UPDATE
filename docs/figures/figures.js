@@ -8,7 +8,7 @@ const figures = [
     "sourceName": "HCLM · 2-D teaching simulation · arXiv 2605.22940v3",
     "details": "The model starts with a task gradient. HCLM limits how it can be changed to control representation entropy. Here the engineer requires at least 35% of the baseline local task progress, an entropy decrease rate of 0.05, a budget of 0.90 and a risk cap of 0.24. Approval can be paused. These illustrative checks do not certify risk for a whole population.",
     "url": "https://arxiv.org/abs/2605.22940v3",
-    "lab": "https://kimphuctran.github.io/hclm/"
+    "lab": "https://kimphuctran.github.io/HCLM-CAN-WE-TRUST-THE-NEXT-AI-UPDATE/"
   },
   {
     "id": "feasibility",
@@ -18,8 +18,8 @@ const figures = [
     "alt": "At attempt six the correction lands on the boundary of the feasible set. At attempt seven the maximum attainable local rate of entropy decrease drops to 0.01275, below the required 0.05.",
     "sourceName": "HCLM · Default synthetic run · Local bounds from the 2-D model",
     "details": "At attempt 6 the nearest feasible intervention changes from the proposal (−0.474, −0.426) to (−0.582, −0.333). Risk rises from 0.1094 to 0.1438, still below 0.24. At each state, varying only the requested rate locates the largest feasible value. It falls from 0.25813 to 0.01275. The last accepted state remains in use.",
-    "url": "https://github.com/kimphuctran/hclm/blob/master/hclm.py",
-    "lab": "https://kimphuctran.github.io/hclm/"
+    "url": "https://github.com/kimphuctran/HCLM-CAN-WE-TRUST-THE-NEXT-AI-UPDATE/blob/master/hclm.py",
+    "lab": "https://kimphuctran.github.io/HCLM-CAN-WE-TRUST-THE-NEXT-AI-UPDATE/"
   },
   {
     "id": "sovereignty",
@@ -206,7 +206,7 @@ const figures = [
     "sourceName": "Sidharta Gautama (supervisor) · Kim Phuc Tran (co-supervisor)",
     "details": "Dongxu Shen’s doctoral project, Reliable Smart Textile Sensing for Human Centred Assembly, is supervised by Sidharta Gautama and co-supervised by Kim Phuc Tran. The planned study combines textile surface electromyography (sEMG), two inertial sensors and assembly records. Independent measurements will check whether performance and signal quality changed. Human-Centered Learning Mechanics (HCLM) constrains candidate updates to limit false alerts and missed changes. Process failure mode and effects analysis (pFMEA) guides the next inspection.",
     "url": "https://arxiv.org/abs/2605.22940v3",
-    "lab": "https://kimphuctran.github.io/hclm/"
+    "lab": "https://kimphuctran.github.io/HCLM-CAN-WE-TRUST-THE-NEXT-AI-UPDATE/"
   },
   {
     "id": "chatbot",
@@ -327,7 +327,7 @@ const figures = [
     "sourceName": "Kim Phuc Tran · ERP Payment Review · Synthetic example",
     "details": "After mandatory controls, the finance team has eight additional human checks for 48 synthetic payments. It compares proposed lists under a shared uncertainty budget. At the default settings no individual swap gives a positive lower bound. Replacing two records together does, while keeping the critical supplier on the list. The €96.84 estimate depends on the model assumptions. The simulator recommends a review list and cannot authorise payments. The linked dashboard extends this example to pooled audits, incident limits and continuous risks. With a correctly specified logistic model, a pair bound allowed 162 revisions across 4,000 simulated batches, versus 17 with individual bounds. Neither method increased expected incident loss in these trials.",
     "url": "https://github.com/kimphuctran/erp-payment-review/tree/master/pooled-audits",
-    "lab": "https://kimphuctran.github.io/hclm/figures/erp-review.html"
+    "lab": "https://kimphuctran.github.io/HCLM-CAN-WE-TRUST-THE-NEXT-AI-UPDATE/figures/erp-review.html"
   },
   {
     "id": "ai-rollout",

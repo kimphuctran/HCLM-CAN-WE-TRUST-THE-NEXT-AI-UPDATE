@@ -5,7 +5,7 @@
 **HUMAN-CENTERED LEARNING MECHANICS**  
 [Kim Phuc Tran](https://orcid.org/0000-0002-6005-1497) · ENSAIT, Université de Lille · GEMTEX
 
-[Thử mô phỏng](https://kimphuctran.github.io/hclm/?lang=vi#lab) · [Đọc bản tiền ấn phẩm](https://arxiv.org/abs/2605.22940) · [Khám phá các hình minh họa](https://kimphuctran.github.io/hclm/figures/?lang=vi) · [Tải phiên bản ngoại tuyến](https://raw.githubusercontent.com/kimphuctran/hclm/master/docs/HCLM_Lab.html)
+[Thử mô phỏng](https://kimphuctran.github.io/HCLM-CAN-WE-TRUST-THE-NEXT-AI-UPDATE/?lang=vi#lab) · [Đọc bản tiền ấn phẩm](https://arxiv.org/abs/2605.22940) · [Khám phá các hình minh họa](https://kimphuctran.github.io/HCLM-CAN-WE-TRUST-THE-NEXT-AI-UPDATE/figures/?lang=vi) · [Tải phiên bản ngoại tuyến](https://raw.githubusercontent.com/kimphuctran/HCLM-CAN-WE-TRUST-THE-NEXT-AI-UPDATE/master/docs/HCLM_Lab.html)
 
 **Tôi phát triển Human-Centered Learning Mechanics (HCLM) với một nguyên tắc lấy con người làm trung tâm.** Chuyên gia dùng kiến thức và kinh nghiệm thực tế để định hướng cách AI học. Họ xác định điều mô hình cần cải thiện, điều phải giữ được và khi nào cần tạm dừng cập nhật.
 
@@ -23,13 +23,13 @@ Hãy hình dung một chiếc xe tự hành đi tới giao lộ khuất tầm nh
 
 ## Vì sao lần cập nhật thứ bảy phải dừng?
 
-[![Ở lần thứ bảy, tốc độ giảm entropy khả thi tối đa đã thấp hơn mức yêu cầu.](docs/figures/feasibility.png)](https://kimphuctran.github.io/hclm/figures/?lang=vi#feasibility)
+[![Ở lần thứ bảy, tốc độ giảm entropy khả thi tối đa đã thấp hơn mức yêu cầu.](docs/figures/feasibility.png)](https://kimphuctran.github.io/HCLM-CAN-WE-TRUST-THE-NEXT-AI-UPDATE/figures/?lang=vi#feasibility)
 
 Trong mô phỏng hai tham số, sáu lần cập nhật đầu tiên làm giá trị hàm mất mát giảm từ **1,0375 xuống 0,3166**. Đến lần thứ bảy, chỉ số rủi ro vẫn ở **0,1438**, thấp hơn ngưỡng **0,24**. Vậy vì sao phải dừng?
 
 Nhóm nghiên cứu còn yêu cầu giảm một đại lượng đo độ phân tán của các biểu diễn bên trong mô hình. Khi giữ nguyên các ràng buộc còn lại, tốc độ giảm cục bộ tối đa chỉ đạt khoảng **0,01275**. Mức yêu cầu là **0,05**. HCLM phát hiện xung đột này trước khi thay đổi mô hình.
 
-**Tự kiểm tra trong [phòng thí nghiệm tương tác](https://kimphuctran.github.io/hclm/?lang=vi#lab)**
+**Tự kiểm tra trong [phòng thí nghiệm tương tác](https://kimphuctran.github.io/HCLM-CAN-WE-TRUST-THE-NEXT-AI-UPDATE/?lang=vi#lab)**
 
 1. Chọn **Cân bằng**, sau đó bấm **Một bước** bảy lần. Ở lần thứ bảy, mô hình giữ nguyên trạng thái.
 2. Chỉ đổi **Mức giảm entropy r** thành **0.01**. Mô phỏng tự khởi động lại. Bấm bảy lần như trước. Sáu trạng thái đầu giống hệt nhau, nhưng lần cập nhật thứ bảy được chấp nhận.
@@ -66,12 +66,12 @@ Các nghiên cứu liên quan dưới đây xem xét từng khía cạnh của v
 ### Kinh tế, tài chính và giáo dục
 
 - **Kinh tế và đầu tư.** Một dự báo nhu cầu mới có thể khiến doanh nghiệp mua thiết bị sớm hơn dù khó thu hồi vốn nếu đổi ý. Trong [mô phỏng đầu tư](https://kimphuctran.github.io/ai-investment-confidence/?lang=vi), hãy thay đổi trọng số dành cho dự báo của AI. Thời điểm đầu tư thay đổi vì nhu cầu tốt lên hay vì nhà quản lý tin tưởng AI hơn?
-- **Tài chính.** Bộ phận ngân quỹ có thể kiểm tra thêm tám giao dịch trong số 48 khoản thanh toán. Khi nhiều ước lượng rủi ro cùng sai theo một hướng, bảng xếp hạng mới có thể loại một nhà cung cấp quan trọng khỏi danh sách cần kiểm tra. [Mô phỏng thanh toán](https://kimphuctran.github.io/hclm/figures/erp-review.html?lang=vi) so sánh các danh sách khi còn bất định. Quyền duyệt thanh toán vẫn thuộc về con người.
+- **Tài chính.** Bộ phận ngân quỹ có thể kiểm tra thêm tám giao dịch trong số 48 khoản thanh toán. Khi nhiều ước lượng rủi ro cùng sai theo một hướng, bảng xếp hạng mới có thể loại một nhà cung cấp quan trọng khỏi danh sách cần kiểm tra. [Mô phỏng thanh toán](https://kimphuctran.github.io/HCLM-CAN-WE-TRUST-THE-NEXT-AI-UPDATE/figures/erp-review.html?lang=vi) so sánh các danh sách khi còn bất định. Quyền duyệt thanh toán vẫn thuộc về con người.
 - **Giáo dục.** Trợ giảng AI có thể giúp người học trả lời đúng hơn hôm nay nhưng làm giảm cơ hội tự luyện tập. Trong [mô phỏng quá trình học](https://kimphuctran.github.io/human-ai-co-adaptation/?lang=vi), nhóm được cho đáp án trực tiếp đạt kết quả tốt hơn khi luyện tập. Một tuần sau, khi không còn trợ giúp, tỷ lệ trả lời đúng là **54,10%** ở nhóm này và **76,54%** ở nhóm được hướng dẫn tự làm. Nếu cập nhật trợ giảng, ta nên ưu tiên kết quả nào?
 
 ### Khám phá tri thức khoa học với AI
 
-**Quan sát nào có thể khiến chúng ta thay đổi kết luận?** Khi hai giả thuyết cùng giải thích được dữ liệu hiện có, hãy tìm một thí nghiệm mà chúng dự đoán kết quả khác nhau. Nhóm nghiên cứu có thể ghi trước điểm bất đồng, chi phí thu thập bằng chứng và kết quả nào sẽ khiến họ đổi hướng. [Xem ví dụ về hai giả thuyết cạnh tranh](https://kimphuctran.github.io/hclm/figures/?lang=vi#chatbot).
+**Quan sát nào có thể khiến chúng ta thay đổi kết luận?** Khi hai giả thuyết cùng giải thích được dữ liệu hiện có, hãy tìm một thí nghiệm mà chúng dự đoán kết quả khác nhau. Nhóm nghiên cứu có thể ghi trước điểm bất đồng, chi phí thu thập bằng chứng và kết quả nào sẽ khiến họ đổi hướng. [Xem ví dụ về hai giả thuyết cạnh tranh](https://kimphuctran.github.io/HCLM-CAN-WE-TRUST-THE-NEXT-AI-UPDATE/figures/?lang=vi#chatbot).
 
 Hai hướng nghiên cứu sau minh họa cách áp dụng nguyên tắc này vào việc đánh giá mô hình.
 
@@ -107,8 +107,8 @@ HCLM chấp nhận **6 lần cập nhật**. Trong **54 lần còn lại**, cùn
 Mô phỏng sử dụng Python 3.10 trở lên và thư viện chuẩn. Phòng thí nghiệm trên trình duyệt chạy hoàn toàn trên thiết bị của bạn.
 
 ```bash
-git clone https://github.com/kimphuctran/hclm.git
-cd hclm
+git clone https://github.com/kimphuctran/HCLM-CAN-WE-TRUST-THE-NEXT-AI-UPDATE.git
+cd HCLM-CAN-WE-TRUST-THE-NEXT-AI-UPDATE
 python -m unittest discover -s tests -v
 python run_experiment.py
 python -m http.server 8000 --directory docs
@@ -152,7 +152,7 @@ Mô phỏng minh họa này không tái hiện 288 lượt chạy mạng nơ-ron
 
 ## Trích dẫn
 
-[Bản tiền ấn phẩm HCLM](https://arxiv.org/abs/2605.22940) · [DOI](https://doi.org/10.48550/arXiv.2605.22940) · [Tất cả hình minh họa](https://kimphuctran.github.io/hclm/figures/all.html?lang=vi)
+[Bản tiền ấn phẩm HCLM](https://arxiv.org/abs/2605.22940) · [DOI](https://doi.org/10.48550/arXiv.2605.22940) · [Tất cả hình minh họa](https://kimphuctran.github.io/HCLM-CAN-WE-TRUST-THE-NEXT-AI-UPDATE/figures/all.html?lang=vi)
 
 ```bibtex
 @misc{tran2026hclm,

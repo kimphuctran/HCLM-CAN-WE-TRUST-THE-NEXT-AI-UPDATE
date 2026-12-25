@@ -5,7 +5,7 @@
 **HUMAN-CENTERED LEARNING MECHANICS**  
 [Kim Phuc Tran](https://orcid.org/0000-0002-6005-1497) · ENSAIT, Université de Lille · GEMTEX
 
-[Probeer het lab](https://kimphuctran.github.io/hclm/?lang=nl#lab) · [Lees de preprint](https://arxiv.org/abs/2605.22940) · [Verken de figuren](https://kimphuctran.github.io/hclm/figures/?lang=nl) · [Download het offline lab](https://raw.githubusercontent.com/kimphuctran/hclm/master/docs/HCLM_Lab.html)
+[Probeer het lab](https://kimphuctran.github.io/HCLM-CAN-WE-TRUST-THE-NEXT-AI-UPDATE/?lang=nl#lab) · [Lees de preprint](https://arxiv.org/abs/2605.22940) · [Verken de figuren](https://kimphuctran.github.io/HCLM-CAN-WE-TRUST-THE-NEXT-AI-UPDATE/figures/?lang=nl) · [Download het offline lab](https://raw.githubusercontent.com/kimphuctran/HCLM-CAN-WE-TRUST-THE-NEXT-AI-UPDATE/master/docs/HCLM_Lab.html)
 
 **Ik heb Human-Centered Learning Mechanics (HCLM) ontwikkeld om vakexperts invloed te geven op de manier waarop AI leert.** Met hun vakkennis helpen ze bepalen wat het model moet verbeteren, wat het moet behouden en wanneer een update moet wachten.
 
@@ -23,13 +23,13 @@ Dit voorbeeld laat zien hoe je een toets ontwerpt. De [kruispuntsimulatie](https
 
 ## Waarom de zevende update uitblijft
 
-[![Bij de zevende poging kan de entropie niet meer zo snel afnemen als het team vraagt.](docs/figures/feasibility.png)](https://kimphuctran.github.io/hclm/figures/?lang=nl#feasibility)
+[![Bij de zevende poging kan de entropie niet meer zo snel afnemen als het team vraagt.](docs/figures/feasibility.png)](https://kimphuctran.github.io/HCLM-CAN-WE-TRUST-THE-NEXT-AI-UPDATE/figures/?lang=nl#feasibility)
 
 In deze simulatie met twee parameters verlagen de eerste zes updates het taakverlies van **1,0375 naar 0,3166**. Bij de zevende poging bedraagt het risico voor de te beschermen uitkomst **0,1438**, ruim onder de grens van **0,24**. Waarom dan stoppen?
 
 Het team wil ook dat de spreiding van de interne representaties van het model afneemt. De entropie dient daarvoor als maat. Onder de overige voorwaarden kan de entropie op dit punt hooguit met een snelheid van **0,01275** dalen. Het team vraagt **0,05**. HCLM kan dit conflict vaststellen voordat het model verandert.
 
-**Probeer het zelf in [de simulator](https://kimphuctran.github.io/hclm/?lang=nl#lab)**
+**Probeer het zelf in [de simulator](https://kimphuctran.github.io/HCLM-CAN-WE-TRUST-THE-NEXT-AI-UPDATE/?lang=nl#lab)**
 
 1. Kies **Evenwichtig** en klik zeven keer op **Eén stap**. Bij de zevende poging blijft het model ongewijzigd.
 2. Verander alleen **Entropiedaling r** in **0.01**. Het lab keert automatisch terug naar de begintoestand. Herhaal de zeven stappen. De eerste zes toestanden zijn identiek aan die in de eerste simulatie. Nu wordt ook de zevende update goedgekeurd.
@@ -66,12 +66,12 @@ De volgende verwante studies belichten elk een ander aspect van die beslissing. 
 ### Economie, financiën en onderwijs
 
 - **Economie en investeringen.** Een betere vraagprognose kan een bedrijf ertoe brengen eerder een machine te kopen, ook als die beslissing onomkeerbaar is. Verander in het [investeringslab](https://kimphuctran.github.io/ai-investment-confidence/?lang=nl) het gewicht van de AI-prognose. Verschuift het voorgestelde investeringsmoment doordat de vraag aantrekt of doordat de bedrijfsleiding meer vertrouwen krijgt in de prognose?
-- **Financiën.** Een treasuryteam kan bij 48 betalingen acht extra controles uitvoeren. Als meerdere risicoschattingen dezelfde fout bevatten, kan een cruciale leverancier bij een nieuwe rangschikking van de controlelijst verdwijnen. De [betalingssimulator](https://kimphuctran.github.io/hclm/figures/erp-review.html?lang=nl) vergelijkt controlelijsten onder onzekerheid. Het team blijft bevoegd om betalingen goed te keuren.
+- **Financiën.** Een treasuryteam kan bij 48 betalingen acht extra controles uitvoeren. Als meerdere risicoschattingen dezelfde fout bevatten, kan een cruciale leverancier bij een nieuwe rangschikking van de controlelijst verdwijnen. De [betalingssimulator](https://kimphuctran.github.io/HCLM-CAN-WE-TRUST-THE-NEXT-AI-UPDATE/figures/erp-review.html?lang=nl) vergelijkt controlelijsten onder onzekerheid. Het team blijft bevoegd om betalingen goed te keuren.
 - **Onderwijs.** Met een AI-tutor kunnen leerlingen vandaag meer vragen goed beantwoorden, terwijl ze minder zelfstandig oefenen. In een [leersimulatie](https://kimphuctran.github.io/human-ai-co-adaptation/?lang=nl) leverde direct advies tijdens de training de beste resultaten op. Een week later, zonder hulp, was **54,10%** van de antwoorden juist na direct advies en **76,54%** na begeleid oefenen. Dit zijn simulatieresultaten. Welke maatstaf moet de doorslag geven bij de volgende update van de tutor?
 
 ### Wetenschappelijke ontdekkingen met AI
 
-**Welke waarneming zou ons van mening doen veranderen?** Als twee verklaringen bij de beschikbare gegevens passen, is het zinvol een experiment te kiezen waarvoor ze verschillende voorspellingen opleveren. Het onderzoeksteam kan dat verschil vastleggen, bepalen wat het kost om de nodige gegevens te verzamelen en vooraf aangeven bij welke bevinding het zijn keuze zou herzien. [Bekijk een voorbeeld van strijdige verklaringen](https://kimphuctran.github.io/hclm/figures/?lang=nl#chatbot).
+**Welke waarneming zou ons van mening doen veranderen?** Als twee verklaringen bij de beschikbare gegevens passen, is het zinvol een experiment te kiezen waarvoor ze verschillende voorspellingen opleveren. Het onderzoeksteam kan dat verschil vastleggen, bepalen wat het kost om de nodige gegevens te verzamelen en vooraf aangeven bij welke bevinding het zijn keuze zou herzien. [Bekijk een voorbeeld van strijdige verklaringen](https://kimphuctran.github.io/HCLM-CAN-WE-TRUST-THE-NEXT-AI-UPDATE/figures/?lang=nl#chatbot).
 
 Twee mogelijke onderzoekstoepassingen illustreren hoe dit principe de evaluatie van een model kan sturen.
 
@@ -107,8 +107,8 @@ HCLM keurde **6 updates** goed. Bij de overige **54 pogingen** kreeg de regelaar
 De simulatie gebruikt Python 3.10 of hoger en de standaardbibliotheek. Het browserlab draait volledig op je eigen apparaat.
 
 ```bash
-git clone https://github.com/kimphuctran/hclm.git
-cd hclm
+git clone https://github.com/kimphuctran/HCLM-CAN-WE-TRUST-THE-NEXT-AI-UPDATE.git
+cd HCLM-CAN-WE-TRUST-THE-NEXT-AI-UPDATE
 python -m unittest discover -s tests -v
 python run_experiment.py
 python -m http.server 8000 --directory docs
@@ -154,7 +154,7 @@ Deze synthetische demonstratie illustreert het mechanisme voor modelupdates. De 
 
 ## Bronvermelding
 
-[HCLM-preprint](https://arxiv.org/abs/2605.22940) · [DOI](https://doi.org/10.48550/arXiv.2605.22940) · [Alle onderzoeksfiguren](https://kimphuctran.github.io/hclm/figures/all.html?lang=nl)
+[HCLM-preprint](https://arxiv.org/abs/2605.22940) · [DOI](https://doi.org/10.48550/arXiv.2605.22940) · [Alle onderzoeksfiguren](https://kimphuctran.github.io/HCLM-CAN-WE-TRUST-THE-NEXT-AI-UPDATE/figures/all.html?lang=nl)
 
 ```bibtex
 @misc{tran2026hclm,
