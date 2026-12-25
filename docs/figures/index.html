@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Research in figures · Kim Phuc Tran</title>
-<meta name="description" content="Explore six research areas and 32 figures on HCLM, explainable AI, health, cognition, business analytics, innovation, strategy and cybersecurity.">
-<link rel="preload" href="research-map.svg" as="image">
+<meta name="description" content="Explore three research areas in 32 figures on AI for business, human-centred learning and reliable industrial systems.">
+<link rel="preload" href="research-map.svg?v=3areas" as="image">
 <style>
 *{box-sizing:border-box}
 :root{color:#14334a;background:#f2f5f4;font:16px/1.45 Arial,Helvetica,sans-serif;--accent:#006e68;--hair:#d1dfdf;--paper:#fbfcfa}
@@ -61,29 +61,34 @@ h1,.embed h1{font-size:clamp(23px,6.8vw,32px);line-height:1.13;margin:16px 0}
 [hidden]{display:none!important}
 #overview{position:relative;margin:18px 0 0}
 #overview img{display:block;width:100%;height:auto}
-#overview .topics{position:absolute;inset:42% 0 16% 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1%}
-#overview .topic{display:grid;grid-template-rows:1fr 1fr}
-#overview .topic a{display:block;text-decoration:none;border-radius:6px;border:2px solid transparent}
-#overview .topic a:hover,#overview .topic a:focus-visible{background:rgba(0,110,104,.045);border-color:#228479}
-#overview .topic h2,#overview .topic a span,#overview .loop,main.overview #question{position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap;margin:0}
+#overview .topics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+#overview .topic{display:block;color:inherit;text-decoration:none;border-left:3px solid var(--tone);padding:2px 6px 6px 12px}
+#overview .topic h2{color:var(--tone);font-size:1.04rem;line-height:1.3;margin:0 0 7px;text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
+#overview .topic .number{font-size:.85em;font-variant-numeric:tabular-nums;margin-right:3px}
+#overview .topic>span{display:block;font-size:.96rem;line-height:1.38;color:#395365}
+#overview .topic .prompt{font-weight:600;color:#123147;margin:0 0 5px}
+#overview .topic:hover,#overview .topic:focus-visible{background:rgba(0,110,104,.045)}
+#overview .loop{color:#006c68;font-weight:600;margin:12px 0}
+main.overview #question{margin:14px 0 16px;font-size:clamp(23px,3vw,31px);letter-spacing:-.3px}
 main.overview figcaption{font-size:16px;font-weight:400;padding:8px 12px;margin:6px 0 0}
 .embed #overview{margin:8px 0 0}
 .embed main.overview{padding-top:8px}
 .embed main.overview footer{margin-top:8px}
 .embed main.overview details{margin-top:8px;padding-top:6px}
 @media(min-width:710px) and (max-height:700px){.embed main.overview{max-width:min(100%,max(730px,calc(220vh - 425px)))}}
+@media(min-width:710px){
+ html[lang=en] #overview .topics{position:absolute;inset:28.47222% 1.484375% 20.13889%;gap:1.93237%}
+ html[lang=en] #overview .topic{border:2px solid transparent;padding:0;border-radius:6px}
+ html[lang=en] #overview .topic:hover,html[lang=en] #overview .topic:focus-visible{border-color:var(--tone)}
+ html[lang=en] #overview .topic>*,html[lang=en] #overview .loop,html[lang=en] main.overview #question{position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap;margin:0}
+}
+html:not([lang=en]) #overview img{display:none}
 @media(max-width:709px){
  #overview img{display:none}
- #overview .topics,#overview .topic,#overview .topic h2,#overview .topic a span,#overview .loop,main.overview #question{position:static;width:auto;height:auto;white-space:normal;clip-path:none;overflow:visible;display:block}
- main.overview #question{margin:14px 0 16px;font-size:clamp(23px,5vw,29px);letter-spacing:-.3px}
- #overview .topic{border-left:3px solid var(--tone);margin:0 0 12px;padding:0 0 0 10px}
- #overview .topic h2{color:var(--tone);font-size:1.08rem;margin:0 0 4px}
- #overview .topic a{padding:5px 3px;color:inherit;line-height:1.3}
- #overview .topic a span{font-size:.91rem;color:#395365}
- #overview .topic a .name{font-size:1rem;font-weight:600;color:#123147;margin-bottom:3px;text-decoration:underline;text-underline-offset:2px;text-decoration-color:#9bb8bc}
- #overview .loop{color:#006c68;font-weight:600;margin:9px 0}
+ #overview .topics{grid-template-columns:1fr;gap:12px}
  main.overview figcaption{font-size:.93rem}
 }
+@media(max-width:709px) and (max-height:300px){.embed .toolbar{position:static}}
 #erpStart,#erpClose{width:auto;padding:0 10px;font-weight:600;white-space:nowrap;color:#006e68;background:#e4f4ef;border-color:#94cabe}
 #erpStart:hover,#erpClose:hover{background:#c9e8df}
 #erpDialog{width:100%;height:100%;max-width:1180px;max-height:100%;border:0;padding:0;margin:auto;background:#f2f6f5}
@@ -101,18 +106,6 @@ h1,h2,h3,p,a{overflow-wrap:anywhere}
 @media print{#gallery-lang{display:none}}
 
 @media (max-width:560px){.toolbar{flex-wrap:wrap}.tools{flex:1 0 100%}.actions{width:100%}#gallery-lang{margin-right:auto}.links a{white-space:normal}}
-@media (min-width:710px){html:not([lang=en]) #overview .topics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}}
-html:not([lang=en]) #overview img{display:none}
-html:not([lang=en]) #overview .topics,html:not([lang=en]) #overview .topic,html:not([lang=en]) #overview .topic h2,html:not([lang=en]) #overview .topic a span,html:not([lang=en]) #overview .loop,html:not([lang=en]) main.overview #question{position:static;width:auto;height:auto;white-space:normal;clip-path:none;overflow:visible;display:block}
-html:not([lang=en]) main.overview #question{margin:14px 0 16px;font-size:clamp(23px,5vw,29px);letter-spacing:-.3px}
-html:not([lang=en]) #overview .topic{border-left:3px solid var(--tone);margin:0 0 12px;padding:0 0 0 10px}
-html:not([lang=en]) #overview .topic h2{color:var(--tone);font-size:1.08rem;margin:0 0 4px}
-html:not([lang=en]) #overview .topic a{padding:5px 3px;color:inherit;line-height:1.3}
-html:not([lang=en]) #overview .topic a span{font-size:.91rem;color:#395365}
-html:not([lang=en]) #overview .topic a .name{font-size:1rem;font-weight:600;color:#123147;margin-bottom:3px;text-decoration:underline;text-underline-offset:2px;text-decoration-color:#9bb8bc}
-html:not([lang=en]) #overview .loop{color:#006c68;font-weight:600;margin:9px 0}
-html:not([lang=en]) main.overview figcaption{font-size:.93rem}
-@media(min-width:710px){html:not([lang=en]) #overview .topics{display:grid}}
 </style>
 <script>if(self!==top)document.documentElement.classList.add('embed')</script>
 </head>
@@ -126,19 +119,23 @@ html:not([lang=en]) main.overview figcaption{font-size:.93rem}
 <figure>
 <h1 id="question" aria-live="polite">How can AI improve decisions under uncertainty while people and organisations retain the judgement and authority to change course?</h1>
 <div id="overview">
-<img src="research-map.svg" width="1280" height="576" alt="">
-<div class="topics"><div class="topic" style="--tone:#006c68"><h2>Assess the evidence</h2>
-<a href="https://sites.google.com/view/kim-phuc-tran#h.nu0siusxppd4_l" target="_blank" rel="noopener" title="Industrial monitoring and explainable anomaly detection"><span class="name">Industrial monitoring and explainable anomaly detection</span><span>Trace an alarm to its source.</span></a>
-<a href="https://sites.google.com/view/kim-phuc-tran#h.qxvq0zvgb9jf_l" target="_blank" rel="noopener" title="Cybersecurity, federated learning and digital health"><span class="name">Cybersecurity, federated learning and digital health</span><span>Test the reliability of shared signals.</span></a>
-</div>
-<div class="topic" style="--tone:#2d54a0"><h2>Choose an action</h2>
-<a href="https://sites.google.com/view/kim-phuc-tran#h.mg0m8hoc2hs_l" target="_blank" rel="noopener" title="Decision theory, optimisation and control"><span class="name">Decision theory, optimisation and control</span><span>Find actions within safety limits.</span></a>
-<a href="https://sites.google.com/view/kim-phuc-tran#h.i1ih1984n6ps_l" target="_blank" rel="noopener" title="Business analytics, supply chains and public investment"><span class="name">Business analytics, supply chains and public investment</span><span>Allocate limited time and capital.</span></a>
-</div>
-<div class="topic" style="--tone:#88411f"><h2>Learn from outcomes</h2>
-<a href="https://sites.google.com/view/kim-phuc-tran#h.rvf0s4u7tftl_l" target="_blank" rel="noopener" title="Philosophy, psychology and cognitive science of AI"><span class="name">Philosophy, psychology and cognitive science of AI</span><span>Test how advice shapes judgement.</span></a>
-<a href="https://sites.google.com/view/kim-phuc-tran#h.phqj8ybirwhw_l" target="_blank" rel="noopener" title="Human-centred AI and collective learning"><span class="name">Human-centred AI and collective learning</span><span>Share lessons and revise procedures.</span></a>
-</div>
+<img src="research-map.svg?v=3areas" width="1280" height="576" alt="">
+<div class="topics">
+<a class="topic" style="--tone:#006c68" href="https://sites.google.com/view/kim-phuc-tran#h.lftprnwtvgav_l" target="_blank" rel="noopener" title="AI for business, innovation and strategy">
+  <h2><span class="number">01</span> AI for business, innovation and strategy</h2>
+  <span class="prompt">When should a firm scale an AI pilot?</span>
+  <span>Compare the value of expanding now with the value of waiting for better evidence.</span>
+</a>
+<a class="topic" style="--tone:#2d54a0" href="https://sites.google.com/view/kim-phuc-tran#h.phqj8ybirwhw_l" target="_blank" rel="noopener" title="Human-centred AI for knowledge discovery and collective learning">
+  <h2><span class="number">02</span> Human-centred AI for knowledge discovery and collective learning</h2>
+  <span class="prompt">What evidence would change a team’s mind?</span>
+  <span>Use domain expertise to test rival explanations and share what the team learns.</span>
+</a>
+<a class="topic" style="--tone:#88411f" href="https://sites.google.com/view/kim-phuc-tran#h.nu0siusxppd4_l" target="_blank" rel="noopener" title="Industrial AI, decision intelligence and reliable systems">
+  <h2><span class="number">03</span> Industrial AI, decision intelligence and reliable systems</h2>
+  <span class="prompt">When should an alarm stop production?</span>
+  <span>Trace the alert to its source and weigh the cost of a missed fault against a shutdown.</span>
+</a>
 </div>
 <p class="loop">What teams learn changes what they measure and when they intervene.</p>
 </div>
@@ -146,7 +143,7 @@ html:not([lang=en]) main.overview figcaption{font-size:.93rem}
 <div class="panel"><img src="hclm.svg" alt=""></div>
 <div class="panel"><img src="hclm.svg" alt=""></div>
 </div>
-<figcaption id="message">Select a research area to open its projects. The return path shows how experience changes the next decision.</figcaption>
+<figcaption id="message">Select a research area to read about the work, or choose a figure to explore the evidence.</figcaption>
 </figure>
 <footer>
 <div class="links"><button id="erpStart" aria-haspopup="dialog" hidden>Open ERP demo</button><a id="lab" href="../" target="_blank" rel="noopener">Open lab ↗</a><a id="source" href="https://arxiv.org/abs/2605.22940v3" target="_blank" rel="noopener">Source ↗</a><a class="mini" href="all.html" target="_blank" rel="noopener">All figures ↗</a><a class="mini" id="open" target="_blank" rel="noopener">Full view ↗</a></div>
@@ -167,50 +164,59 @@ const titles=['HCLM · The decision','HCLM · Feasibility','AI sovereignty','Hum
   'Smart healthcare · ECG','Wearable technology','HCLM · UGent PhD',
   'Chatbot psychology','Cognitive friction','AI cognition · Access',
   "Business analytics · Pricing", "AI · Demand forecasts", "AI · Investment timing", "AI strategy · Delegation", "Creative output", "AI in marketing", "Critical infrastructure", "ERP payment review · Demo", "AI pilot · Business value", "Cyber incident recovery"];
-const sections={"0": "Learning and decisions", "8": "Industrial AI and control", "12": "Explainability and control charts", "16": "Health and smart textiles", "19": "Psychology and AI cognition", "22": "Business analytics", "24": "AI, innovation and strategy", "28": "Cybersecurity and AI governance"};
+// Keep the published figure numbers and hash links stable across the three areas.
+const areas = [
+  {"title": "Business, innovation and strategy", "ids": ["ba-decision", "ai-forecast", "ai-innovation", "ai-strategy", "creative-output", "ai-marketing", "ai-rollout", "supplier"]},
+  {"title": "Knowledge discovery and collective learning", "ids": ["hclm", "feasibility", "sovereignty", "co-adaptation", "adaptive", "task-relative", "tex-know", "mipst-know", "chatbot", "cognitive-friction", "functional-access"]},
+  {"title": "Industrial AI and reliable systems", "ids": ["anomaly", "federated", "digital-control", "xai-design", "ml-charts", "chart-diagnosis", "chart-selection", "smart-health", "wearable", "ugent-hclm", "critical-infrastructure", "enterprise-security", "cyber-recovery"]}
+];
+const byFigureId=new Map(figures.map((f,i)=>[f.id,i]));
+const order=areas.flatMap(area=>area.ids.map(id=>byFigureId.get(id)));
+const figureNumber=i=>i===6?31:i===7?32:i>7?i-1:i+1;
+const optionLabel=(i,title)=>num(figureNumber(i))+' · '+title;
 el('choice').append(new Option('Research overview','overview'));
-let group;
-figures.forEach((f,i)=>{
-  if(sections[i]){
-    group=document.createElement('optgroup');
-    group.label=sections[i];
-    el('choice').append(group);
+for(const area of areas){
+  const group=document.createElement('optgroup');
+  group.label=area.title;
+  for(const id of area.ids){
+    const i=byFigureId.get(id);
+    group.append(new Option(optionLabel(i,titles[i]),id));
   }
-  group.append(new Option(titles[i],f.id));
-});
+  el('choice').append(group);
+}
 let idx=-1;
 const main=document.querySelector('main');
 function overview(remember=true){
   idx=-1;
   main.classList.add('overview');
   el('choice').value='overview';
-  el('count').textContent='Six themes';
+  el('count').textContent='Three research areas';
   el('question').textContent="How can AI improve decisions under uncertainty while people and organisations retain the judgement and authority to change course?";
-  el('message').textContent="Select a research area to open its projects. The return path shows how experience changes the next decision.";
+  el('message').textContent="Select a research area to read about the work, or choose a figure to explore the evidence.";
   el('overview').hidden=false;
   el('view').hidden=true;
   el('erpStart').hidden=true;
   el('lab').hidden=true;
   el('source').href='https://sites.google.com/view/kim-phuc-tran#h.c37eo3cqvhiy_l';
   el('source').textContent='Research interests';
-  el('description').textContent="A factory alarm, a payment flagged for review and an unusual ECG reading pose a common problem. Someone must judge whether the evidence is reliable, decide whether to intervene and retain the authority to change course. I study how the consequences of that choice can improve the next decision. Human-Centered Learning Mechanics gives me a way to study when a model should update under explicit risk limits.";
+  el('description').textContent="A firm is considering extending an AI pilot to a second factory. Would fewer false alarms justify the investment? Engineers can test whether the same signals still indicate a fault. Teams can then decide which findings transfer to the second site and which decisions need local review.";
   el('credit').textContent='Kim Phuc Tran · Research programme';
   el('more').open=false;
-  for(const suffix of ['svg','png'])el(suffix).href='research-map.'+suffix;
+  for(const suffix of ['svg','png'])el(suffix).href='research-map.'+suffix+'?v=3areas';
   el('open').href=new URL('./#overview',location.href);
   document.title='Research overview · Kim Phuc Tran';
   window.refreshGalleryText?.();
   if(remember){try{history.replaceState(null,'','#overview')}catch(e){}}
 }
 function show(i,remember=true){
-  if(i===-1 || i===figures.length)return overview(remember);
-  idx=i===-2 ? figures.length-1 : (i+figures.length)%figures.length;
+  if(i<0||i>=figures.length)return overview(remember);
+  idx=i;
   main.classList.remove('overview');
   el('overview').hidden=true;
   el('view').hidden=false;
   el('lab').textContent='Open lab';
   const f=figures[idx], ext=f.id;
-  el('choice').value=ext;el('count').textContent='Figure '+(idx===6?31:idx===7?32:idx>7?idx-1:idx+1)+' of '+figures.length;
+  el('choice').value=ext;el('count').textContent='Figure '+figureNumber(idx)+' of '+figures.length;
   el('question').textContent=f.title;el('message').textContent=f.caption;
   el('view').setAttribute('aria-label',f.alt);
   document.querySelectorAll('.panel img').forEach(image=>image.src=ext+'.svg');
@@ -227,14 +233,18 @@ function show(i,remember=true){
 }
 const readHash=()=>show(figures.findIndex(f=>f.id===location.hash.slice(1)),false);
 readHash();window.addEventListener('hashchange',readHash);
-el('choice').onchange=()=>show(el('choice').selectedIndex-1);
-el('next').onclick=()=>show(idx+1);el('prev').onclick=()=>show(idx-1);
+el('choice').onchange=()=>show(byFigureId.get(el('choice').value)??-1);
+function step(delta){
+  const sequence=[-1,...order];
+  show(sequence[(sequence.indexOf(idx)+delta+sequence.length)%sequence.length]);
+}
+el('next').onclick=()=>step(1);el('prev').onclick=()=>step(-1);
 el('erpStart').onclick=()=>{
  if(!el('erpFrame').src)el('erpFrame').src='erp-review.html?lang='+document.documentElement.lang;
  el('erpDialog').showModal();
 };
 el('erpClose').onclick=()=>el('erpDialog').close();
-document.addEventListener('keydown',e=>{if(el('erpDialog').open)return;if(e.altKey||e.ctrlKey||e.metaKey||e.target.tagName==='SELECT')return;if(e.key==='ArrowRight')show(idx+1);if(e.key==='ArrowLeft')show(idx-1)});
+document.addEventListener('keydown',e=>{if(el('erpDialog').open)return;if(e.altKey||e.ctrlKey||e.metaKey||e.target.tagName==='SELECT')return;if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1)});
 </script>
-<script src="gallery-i18n.js"></script>
+<script src="gallery-i18n.js?v=3areas"></script>
 </body></html>

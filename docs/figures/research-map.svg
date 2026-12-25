@@ -1,49 +1,87 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="576" viewBox="0 0 1280 576" role="img" aria-labelledby="t d">
-<title id="t">How can AI improve decisions under uncertainty while people and organisations retain the judgement and authority to change course?</title><desc id="d">Six research areas form a feedback loop. Trusted observations guide decisions. People assess their consequences and use what they learn to revise the evidence and the rules.</desc>
+<title id="t">How can AI improve decisions under uncertainty while people and organisations retain the judgement and authority to change course?</title>
+<desc id="d">Three research areas form a feedback loop. AI for business, innovation and strategy asks when to expand an AI pilot. Human-centred AI for knowledge discovery and collective learning asks what evidence would change a team’s mind. Industrial AI, decision intelligence and reliable systems asks when an alarm should stop production. What teams learn changes what they measure and when they intervene.</desc>
 <rect width="1280" height="576" fill="#fbfcfa"/>
-<text x="22" y="28" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-size="16" letter-spacing="2.1" font-weight="700" fill="#006c68">KIM PHUC TRAN</text>
-<text x="1258" y="28" text-anchor="end" font-family="Arial, Liberation Sans, sans-serif" font-size="16" letter-spacing="1.8" font-weight="700" fill="#3e596b">RESEARCH PROGRAMME</text>
-<path d="M222 22H1014" fill="none" stroke="#bacecd" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="640" y="83" text-anchor="middle" font-family="Georgia, Liberation Serif, serif" font-size="38" letter-spacing="-0.45" font-weight="400" fill="#123147">How can AI improve decisions under uncertainty while people</text>
-<text x="640" y="128" text-anchor="middle" font-family="Georgia, Liberation Serif, serif" font-size="38" letter-spacing="-0.45" font-weight="400" fill="#123147">and organisations retain the judgement and authority to change course?</text>
-<rect x="19" y="168" width="398" height="62" rx="31" fill="#006c68"/>
-<text x="218" y="208" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="27" letter-spacing="-0.4" font-weight="700" fill="#ffffff">Assess the evidence</text>
-<path d="M417 199h19m-6 -6 6 6-6 6" fill="none" stroke="#123147" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="46" cy="280" r="26" fill="#e0f2ee"/><g transform="translate(29 263) scale(.85)" stroke="#006c68" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round" fill="none"><path d="M1 22h7l4-9 5 18 7-25 5 16h10"/><path d="M1 35h38M1 6h12" opacity=".45"/><circle cx="24" cy="6" r="3" fill="white"/></g>
-<text x="83" y="275" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-size="21" letter-spacing="-0.43" font-weight="700" fill="#123147">Industrial monitoring and</text>
-<text x="83" y="301" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-size="21" letter-spacing="-0.43" font-weight="700" fill="#123147">explainable anomaly detection</text>
-<text x="83" y="331" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-size="19" letter-spacing="-0.32" font-weight="400" fill="#3e596b">Trace an alarm to its source.</text>
-<path d="M27 356h382" fill="none" stroke="#cddcde" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="46" cy="403" r="26" fill="#e0f2ee"/><g transform="translate(29 386) scale(.85)" stroke="#006c68" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round" fill="none"><path d="M20 2Q27 8 36 8v10q0 12-16 20Q4 30 4 18V8q9 0 16-6Z"/><path d="M7 20h7l3-6 5 12 3-6h8"/></g>
-<text x="83" y="398" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-size="21" letter-spacing="-0.43" font-weight="700" fill="#123147">Cybersecurity, federated learning</text>
-<text x="83" y="424" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-size="21" letter-spacing="-0.43" font-weight="700" fill="#123147">and digital health</text>
-<text x="83" y="454" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-size="19" letter-spacing="-0.32" font-weight="400" fill="#3e596b">Test the reliability of shared signals.</text>
-<rect x="441" y="168" width="398" height="62" rx="31" fill="#2d54a0"/>
-<text x="640" y="208" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="27" letter-spacing="-0.4" font-weight="700" fill="#ffffff">Choose an action</text>
-<path d="M839 199h19m-6 -6 6 6-6 6" fill="none" stroke="#123147" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M429 257V476" fill="none" stroke="#c6d6d7" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="468" cy="280" r="26" fill="#e8eefb"/><g transform="translate(451 263) scale(.85)" stroke="#2d54a0" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round" fill="none"><path d="M4 20h9Q18 20 18 15v-3Q18 7 23 7h8M18 18v10q0 5 5 5h8"/><circle cx="5" cy="20" r="3" fill="white"/><circle cx="34" cy="7" r="4"/><path d="m29 32 4 4 6-8"/></g>
-<text x="505" y="275" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-size="21" letter-spacing="-0.43" font-weight="700" fill="#123147">Decision theory, optimisation</text>
-<text x="505" y="301" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-size="21" letter-spacing="-0.43" font-weight="700" fill="#123147">and control</text>
-<text x="505" y="331" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-size="19" letter-spacing="-0.32" font-weight="400" fill="#3e596b">Find actions within safety limits.</text>
-<path d="M449 356h382" fill="none" stroke="#cddcde" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="468" cy="403" r="26" fill="#e8eefb"/><g transform="translate(451 386) scale(.85)" stroke="#2d54a0" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round" fill="none"><path d="M3 36h35M6 32V22h6v10M18 32V13h6v19M30 32V5h6v27M5 14 23 3"/></g>
-<text x="505" y="398" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-size="21" letter-spacing="-0.43" font-weight="700" fill="#123147">Business analytics, supply chains</text>
-<text x="505" y="424" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-size="21" letter-spacing="-0.43" font-weight="700" fill="#123147">and public investment</text>
-<text x="505" y="454" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-size="19" letter-spacing="-0.32" font-weight="400" fill="#3e596b">Allocate limited time and capital.</text>
-<rect x="863" y="168" width="398" height="62" rx="31" fill="#88411f"/>
-<text x="1062" y="208" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="27" letter-spacing="-0.4" font-weight="700" fill="#ffffff">Learn from outcomes</text>
-<path d="M851 257V476" fill="none" stroke="#c6d6d7" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="890" cy="280" r="26" fill="#f9ede5"/><g transform="translate(873 263) scale(.85)" stroke="#88411f" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round" fill="none"><path d="M11 37v-8C-1 14 10 2 22 3c8 0 13 6 13 13l4 9h-5v7h-9v5M14 15h13M20 10v10"/><circle cx="20" cy="15" r="9" stroke-dasharray="31 4 17 4"/></g>
-<text x="927" y="275" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-size="21" letter-spacing="-0.43" font-weight="700" fill="#123147">Philosophy, psychology and</text>
-<text x="927" y="301" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-size="21" letter-spacing="-0.43" font-weight="700" fill="#123147">cognitive science of AI</text>
-<text x="927" y="331" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-size="19" letter-spacing="-0.32" font-weight="400" fill="#3e596b">Test how advice shapes judgement.</text>
-<path d="M871 356h382" fill="none" stroke="#cddcde" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="890" cy="403" r="26" fill="#f9ede5"/><g transform="translate(873 386) scale(.85)" stroke="#88411f" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round" fill="none"><circle cx="20" cy="11" r="5"/><circle cx="6" cy="18" r="4"/><circle cx="34" cy="18" r="4"/><path d="M10 35v-4a10 10 0 0 1 20 0v4M2 32v-2q0-5 6-5M38 32v-2q0-5-6-5"/></g>
-<text x="927" y="398" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-size="21" letter-spacing="-0.43" font-weight="700" fill="#123147">Human-centred AI and</text>
-<text x="927" y="424" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-size="21" letter-spacing="-0.43" font-weight="700" fill="#123147">collective learning</text>
-<text x="927" y="454" text-anchor="start" font-family="Arial, Liberation Sans, sans-serif" font-size="19" letter-spacing="-0.32" font-weight="400" fill="#3e596b">Share lessons and revise procedures.</text>
-<path d="M1062 481v28q0 21-21 21H239q-21 0-21-21v-28M209 491l9-10 9 10" fill="none" stroke="#006c68" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="280" y="506" width="720" height="48" rx="24" fill="#fbfcfa"/>
-<text x="640" y="537" text-anchor="middle" font-family="Arial, Liberation Sans, sans-serif" font-size="21" letter-spacing="-0.35" font-weight="700" fill="#006c68">What teams learn changes what they measure and when they intervene.</text>
+<g font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="16">
+  <text x="22" y="28" letter-spacing="2.1" fill="#006c68">KIM PHUC TRAN</text>
+  <text x="1258" y="28" text-anchor="end" letter-spacing="1.8" fill="#3e596b">RESEARCH PROGRAMME</text>
+  <path d="M222 22H1014" fill="none" stroke="#bacecd" stroke-width="1.5" stroke-linecap="round"/>
+</g>
+<g text-anchor="middle" font-family="Georgia, Liberation Serif, serif" font-size="38" letter-spacing="-0.45" font-weight="400" fill="#123147">
+  <text x="640" y="83">How can AI improve decisions under uncertainty while people</text>
+  <text x="640" y="128">and organisations retain the judgement and authority to change course?</text>
+</g>
+<g fill="none" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M417 216h19m-6 -6 6 6-6 6M839 216h19m-6 -6 6 6-6 6" stroke="#123147" stroke-width="2.4"/>
+  <path d="M429 289V460M851 289V460" stroke="#c6d6d7" stroke-width="1.4"/>
+  <path d="M27 362h382M449 362h382M871 362h382" stroke="#cddcde" stroke-width="1.3"/>
+</g>
+<g font-family="Arial, Liberation Sans, sans-serif" font-weight="700" letter-spacing="-.35">
+  <g id="business">
+    <rect x="19" y="164" width="398" height="104" rx="26" fill="#006c68"/>
+    <text text-anchor="middle" font-size="25" fill="#fff">
+      <tspan x="218" y="209">AI for business,</tspan>
+      <tspan x="218" y="240">innovation and strategy</tspan>
+    </text>
+    <circle cx="66" cy="315" r="28" fill="#e0f2ee"/>
+    <g transform="translate(48 297) scale(.9)" stroke="#006c68" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round" fill="none">
+      <path d="M3 36h35M6 32V22h6v10M18 32V13h6v19M30 32V5h6v27M5 14 23 3M16 2h7v7"/>
+    </g>
+    <text x="114" y="309" font-size="23" fill="#123147">
+      <tspan x="114" y="309">When should a firm</tspan>
+      <tspan x="114" y="336">scale an AI pilot?</tspan>
+    </text>
+    <text x="218" text-anchor="middle" font-size="21" font-weight="400" fill="#3e596b">
+      <tspan x="218" y="392">Compare the value of expanding</tspan>
+      <tspan x="218" y="418">now with the value of waiting</tspan>
+      <tspan x="218" y="444">for better evidence.</tspan>
+    </text>
+  </g>
+  <g id="knowledge">
+    <rect x="441" y="164" width="398" height="104" rx="26" fill="#2d54a0"/>
+    <text text-anchor="middle" font-size="25" fill="#fff">
+      <tspan x="640" y="195">Human-centred AI for</tspan>
+      <tspan x="640" y="224">knowledge discovery and</tspan>
+      <tspan x="640" y="253">collective learning</tspan>
+    </text>
+    <circle cx="488" cy="315" r="28" fill="#e8eefb"/>
+    <g transform="translate(470 297) scale(.9)" stroke="#2d54a0" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round" fill="none">
+      <circle cx="20" cy="11" r="5"/><circle cx="6" cy="18" r="4"/><circle cx="34" cy="18" r="4"/>
+      <path d="M10 35v-4a10 10 0 0 1 20 0v4M2 32v-2q0-5 6-5M38 32v-2q0-5-6-5"/>
+    </g>
+    <text x="536" y="309" font-size="23" fill="#123147">
+      <tspan x="536" y="309">What evidence would</tspan>
+      <tspan x="536" y="336">change a team’s mind?</tspan>
+    </text>
+    <text x="640" text-anchor="middle" font-size="21" font-weight="400" fill="#3e596b">
+      <tspan x="640" y="392">Use domain expertise to test</tspan>
+      <tspan x="640" y="418">rival explanations and share</tspan>
+      <tspan x="640" y="444">what the team learns.</tspan>
+    </text>
+  </g>
+  <g id="industry">
+    <rect x="863" y="164" width="398" height="104" rx="26" fill="#88411f"/>
+    <text text-anchor="middle" font-size="25" fill="#fff">
+      <tspan x="1062" y="195">Industrial AI,</tspan>
+      <tspan x="1062" y="224">decision intelligence</tspan>
+      <tspan x="1062" y="253">and reliable systems</tspan>
+    </text>
+    <circle cx="910" cy="315" r="28" fill="#f9ede5"/>
+    <g transform="translate(892 297) scale(.9)" stroke="#88411f" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round" fill="none">
+      <path d="M1 22h7l4-9 5 18 7-25 5 16h10"/><path d="M1 35h38M1 6h12" opacity=".45"/><circle cx="24" cy="6" r="3" fill="white"/>
+    </g>
+    <text x="958" y="309" font-size="23" fill="#123147">
+      <tspan x="958" y="309">When should an alarm</tspan>
+      <tspan x="958" y="336">stop production?</tspan>
+    </text>
+    <text x="1062" text-anchor="middle" font-size="21" font-weight="400" fill="#3e596b">
+      <tspan x="1062" y="392">Trace the alert to its source and</tspan>
+      <tspan x="1062" y="418">weigh the cost of a missed fault</tspan>
+      <tspan x="1062" y="444">against a shutdown.</tspan>
+    </text>
+  </g>
+  <path d="M1062 481v28q0 21-21 21H239q-21 0-21-21v-28M209 491l9-10 9 10" fill="none" stroke="#006c68" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="280" y="506" width="720" height="48" rx="24" fill="#fbfcfa"/>
+  <text x="640" y="537" text-anchor="middle" font-size="21" fill="#006c68">What teams learn changes what they measure and when they intervene.</text>
+</g>
 </svg>

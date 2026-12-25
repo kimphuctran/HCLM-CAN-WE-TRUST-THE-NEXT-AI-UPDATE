@@ -56,11 +56,6 @@
   "Onderzoek in 32 figuren",
   "Nghiên cứu qua 32 hình minh họa"
  ],
- "Explore the six research areas": [
-  "Explorer les six axes de recherche",
-  "Verken de zes onderzoeksgebieden",
-  "Khám phá sáu hướng nghiên cứu"
- ],
  "ERP application": [
   "Application ERP",
   "ERP-toepassing",
@@ -131,90 +126,10 @@
   "Alle 32 figuren",
   "Xem cả 32 hình"
  ],
- "Assess the evidence": [
-  "Évaluer les données",
-  "Beoordeel het bewijs",
-  "Đánh giá bằng chứng"
- ],
- "Industrial monitoring and explainable anomaly detection": [
-  "Surveillance industrielle et détection explicable d’anomalies",
-  "Industriële bewaking en uitlegbare anomaliedetectie",
-  "Giám sát công nghiệp và phát hiện bất thường có giải thích"
- ],
- "Trace an alarm to its source.": [
-  "Remonter à l’origine d’une alerte.",
-  "Ga na waar een alarm vandaan komt.",
-  "Truy tìm nguồn gốc của cảnh báo."
- ],
- "Cybersecurity, federated learning and digital health": [
-  "Cybersécurité, apprentissage fédéré et santé numérique",
-  "Cyberbeveiliging, federaal leren en digitale gezondheid",
-  "An ninh mạng, học liên kết và y tế số"
- ],
- "Test the reliability of shared signals.": [
-  "Vérifier la fiabilité des signaux partagés.",
-  "Toets de betrouwbaarheid van gedeelde signalen.",
-  "Kiểm tra độ tin cậy của tín hiệu được chia sẻ."
- ],
- "Choose an action": [
-  "Choisir une action",
-  "Kies een actie",
-  "Lựa chọn hành động"
- ],
- "Decision theory, optimisation and control": [
-  "Théorie de la décision, optimisation et commande",
-  "Besliskunde, optimalisatie en regeltechniek",
-  "Lý thuyết quyết định, tối ưu hóa và điều khiển"
- ],
- "Find actions within safety limits.": [
-  "Repérer les actions respectant les limites de sécurité.",
-  "Zoek acties binnen de veiligheidsgrenzen.",
-  "Tìm hành động đáp ứng giới hạn an toàn."
- ],
- "Business analytics, supply chains and public investment": [
-  "Analyse de gestion, chaînes logistiques et investissement public",
-  "Bedrijfsanalyse, toeleveringsketens en overheidsinvesteringen",
-  "Phân tích kinh doanh, chuỗi cung ứng và đầu tư công"
- ],
- "Allocate limited time and capital.": [
-  "Répartir le temps et le capital disponibles.",
-  "Verdeel de beschikbare tijd en middelen.",
-  "Phân bổ thời gian và nguồn vốn hữu hạn."
- ],
- "Learn from outcomes": [
-  "Tirer les leçons des résultats",
-  "Leer van de resultaten",
-  "Học từ kết quả"
- ],
- "Philosophy, psychology and cognitive science of AI": [
-  "Philosophie, psychologie et sciences cognitives de l’IA",
-  "Filosofie, psychologie en cognitiewetenschap van AI",
-  "Triết học, tâm lý học và khoa học nhận thức về AI"
- ],
- "Test how advice shapes judgement.": [
-  "Étudier comment un conseil modifie le jugement.",
-  "Onderzoek hoe advies het oordeel beïnvloedt.",
-  "Kiểm tra ảnh hưởng của lời khuyên đến phán đoán."
- ],
- "Human-centred AI and collective learning": [
-  "IA centrée sur l’humain et apprentissage collectif",
-  "Mensgerichte AI en collectief leren",
-  "AI lấy con người làm trung tâm và học tập tập thể"
- ],
- "Share lessons and revise procedures.": [
-  "Partager les enseignements et revoir les procédures.",
-  "Deel inzichten en pas procedures aan.",
-  "Chia sẻ bài học và điều chỉnh quy trình."
- ],
  "What teams learn changes what they measure and when they intervene.": [
   "L’expérience des équipes modifie ce qu’elles mesurent et le moment où elles interviennent.",
   "Wat teams leren verandert wat ze meten en wanneer ze ingrijpen.",
   "Những gì nhóm học được sẽ thay đổi cách chọn đại lượng đo và thời điểm can thiệp."
- ],
- "Select a research area to open its projects. The return path shows how experience changes the next decision.": [
-  "Choisissez un axe de recherche pour voir ses projets. La boucle montre comment l’expérience éclaire la décision suivante.",
-  "Kies een onderzoeksgebied om de projecten te bekijken. De terugkoppeling laat zien hoe ervaring de volgende beslissing beïnvloedt.",
-  "Chọn một hướng nghiên cứu để xem các dự án. Vòng phản hồi cho thấy kinh nghiệm tác động đến quyết định tiếp theo như thế nào."
  ],
  "Open ERP demo": [
   "Démo ERP",
@@ -271,16 +186,6 @@
   "Controle van ERP-betalingen",
   "Rà soát thanh toán ERP"
  ],
- "Explore six research areas and 32 figures on HCLM, explainable AI, health, cognition, business analytics, innovation, strategy and cybersecurity.": [
-  "Six axes de recherche et 32 figures sur HCLM, l’IA explicable, la santé, la cognition, la stratégie, l’innovation, la gestion et la cybersécurité.",
-  "Zes onderzoeksgebieden en 32 figuren over HCLM, uitlegbare AI, gezondheid, cognitie, strategie, innovatie, bedrijfsanalyse en cyberbeveiliging.",
-  "Sáu hướng nghiên cứu và 32 hình về HCLM, AI có thể giải thích, sức khỏe, nhận thức, chiến lược, đổi mới, kinh doanh và an ninh mạng."
- ],
- "A factory alarm, a payment flagged for review and an unusual ECG reading pose a common problem. Someone must judge whether the evidence is reliable, decide whether to intervene and retain the authority to change course. I study how the consequences of that choice can improve the next decision. Human-Centered Learning Mechanics gives me a way to study when a model should update under explicit risk limits.": [
-  "Une alerte en usine, un paiement signalé et un ECG inhabituel posent la même question. Qui évalue la fiabilité des éléments disponibles, décide d’intervenir et peut revenir sur cette décision à la lumière des résultats ?",
-  "Bij een fabrieksalarm, een verdachte betaling en een afwijkend ECG speelt dezelfde vraag. Wie weegt het bewijs, beslist over ingrijpen en kan die beslissing herzien op grond van de resultaten?",
-  "Cảnh báo tại nhà máy, khoản thanh toán cần rà soát và điện tâm đồ bất thường đều đặt ra cùng một câu hỏi. Ai đánh giá độ tin cậy của bằng chứng, quyết định can thiệp và có quyền điều chỉnh sau khi thấy kết quả?"
- ],
  "How can AI improve decisions under uncertainty while people and organisations retain the judgement and authority to change course?": [
   "Comment l’IA peut-elle améliorer les décisions dans l’incertitude tout en laissant aux personnes et aux organisations la capacité de juger et de changer de cap ?",
   "Hoe kan AI beslissingen onder onzekerheid verbeteren terwijl mensen en organisaties zelf kunnen oordelen en bijsturen?",
@@ -290,11 +195,6 @@
   "Langue",
   "Taal",
   "Ngôn ngữ"
- ],
- "Six themes": [
-  "Six thèmes",
-  "Zes thema’s",
-  "Sáu chủ đề"
  ],
  "Research interests": [
   "Axes de recherche",
@@ -330,6 +230,106 @@
   "Explication originale en anglais",
   "Oorspronkelijke uitleg in het Engels",
   "Giải thích gốc bằng tiếng Anh"
+ ],
+ "AI for business, innovation and strategy": [
+  "IA pour les entreprises, l’innovation et la stratégie",
+  "AI voor ondernemingen, innovatie en strategie",
+  "AI cho kinh doanh, đổi mới sáng tạo và chiến lược"
+ ],
+ "Human-centred AI for knowledge discovery and collective learning": [
+  "IA centrée sur l’humain pour la découverte de connaissances et l’apprentissage collectif",
+  "Mensgerichte AI voor kennisontdekking en collectief leren",
+  "AI lấy con người làm trung tâm trong khám phá tri thức và học hỏi tập thể"
+ ],
+ "Industrial AI, decision intelligence and reliable systems": [
+  "IA industrielle, aide à la décision et systèmes fiables",
+  "Industriële AI, beslissingsondersteuning en betrouwbare systemen",
+  "AI công nghiệp, hỗ trợ ra quyết định và hệ thống đáng tin cậy"
+ ],
+ "Business, innovation and strategy": [
+  "Entreprises, innovation et stratégie",
+  "Ondernemerschap, innovatie en strategie",
+  "Kinh doanh, đổi mới sáng tạo và chiến lược"
+ ],
+ "Knowledge discovery and collective learning": [
+  "Découverte de connaissances et apprentissage collectif",
+  "Kennisontdekking en collectief leren",
+  "Khám phá tri thức và học hỏi tập thể"
+ ],
+ "Industrial AI and reliable systems": [
+  "IA industrielle et systèmes fiables",
+  "Industriële AI en betrouwbare systemen",
+  "AI công nghiệp và hệ thống đáng tin cậy"
+ ],
+ "When should a firm scale an AI pilot?": [
+  "Quand une entreprise devrait-elle déployer un projet pilote d’IA à grande échelle ?",
+  "Wanneer moet een bedrijf een AI-proefproject uitbreiden?",
+  "Khi nào doanh nghiệp nên mở rộng một dự án AI thí điểm?"
+ ],
+ "What evidence would change a team’s mind?": [
+  "Quelles données feraient changer une équipe d’avis ?",
+  "Welk bewijs zou een team van mening doen veranderen?",
+  "Bằng chứng nào sẽ khiến một nhóm thay đổi nhận định?"
+ ],
+ "When should an alarm stop production?": [
+  "Quand une alerte justifie-t-elle un arrêt de la production ?",
+  "Wanneer moet een alarm de productie stilleggen?",
+  "Khi nào cần dừng sản xuất sau một cảnh báo?"
+ ],
+ "Compare the value of expanding now with the value of waiting for better evidence.": [
+  "Comparer les bénéfices d’un déploiement immédiat à ceux d’une attente qui permettrait de mieux évaluer les résultats.",
+  "Vergelijk de waarde van direct uitbreiden met die van wachten op overtuigender bewijs.",
+  "So sánh lợi ích của việc mở rộng ngay với lợi ích của việc chờ thêm bằng chứng."
+ ],
+ "Use domain expertise to test rival explanations and share what the team learns.": [
+  "S’appuyer sur l’expertise métier pour tester des hypothèses concurrentes et partager les enseignements de l’équipe.",
+  "Gebruik vakkennis om concurrerende verklaringen te toetsen en deel wat het team leert.",
+  "Dùng tri thức chuyên môn để kiểm chứng các giả thuyết cạnh tranh và chia sẻ điều cả nhóm học được."
+ ],
+ "Trace the alert to its source and weigh the cost of a missed fault against a shutdown.": [
+  "Remonter à l’origine de l’alerte et comparer le coût d’une défaillance non détectée à celui d’un arrêt.",
+  "Ga na wat het alarm veroorzaakte en weeg de kosten van een gemist defect af tegen die van een productiestop.",
+  "Truy tìm nguồn gốc cảnh báo và so sánh chi phí bỏ sót sự cố với chi phí dừng sản xuất."
+ ],
+ "Explore three research areas in 32 figures on AI for business, human-centred learning and reliable industrial systems.": [
+  "Découvrez trois axes de recherche en 32 figures sur l’IA en entreprise, l’apprentissage centré sur l’humain et les systèmes industriels fiables.",
+  "Ontdek drie onderzoekslijnen in 32 figuren over AI voor bedrijven, mensgericht leren en betrouwbare industriële systemen.",
+  "Khám phá ba trục nghiên cứu qua 32 hình về AI trong kinh doanh, học tập lấy con người làm trung tâm và hệ thống công nghiệp đáng tin cậy."
+ ],
+ "Three research areas": [
+  "Trois axes de recherche",
+  "Drie onderzoekslijnen",
+  "Ba trục nghiên cứu"
+ ],
+ "Explore the three research areas": [
+  "Explorer les trois axes de recherche",
+  "Verken de drie onderzoekslijnen",
+  "Khám phá ba trục nghiên cứu"
+ ],
+ "Select a research area to read about the work, or choose a figure to explore the evidence.": [
+  "Sélectionnez un axe pour découvrir les travaux ou une figure pour examiner les résultats.",
+  "Kies een onderzoekslijn om meer te lezen of een figuur om de resultaten te bekijken.",
+  "Chọn một trục để đọc về các nghiên cứu hoặc chọn một hình để xem bằng chứng."
+ ],
+ "A firm is considering extending an AI pilot to a second factory. Would fewer false alarms justify the investment? Engineers can test whether the same signals still indicate a fault. Teams can then decide which findings transfer to the second site and which decisions need local review.": [
+  "Une entreprise envisage d’étendre un projet pilote d’IA à une deuxième usine. Une réduction des fausses alertes justifierait-elle l’investissement ? Les ingénieurs peuvent vérifier si les mêmes signaux indiquent toujours une défaillance. Les équipes peuvent alors décider quelles conclusions restent valables sur le second site et quelles décisions exigent une vérification locale.",
+  "Een bedrijf overweegt een AI-proefproject in een tweede fabriek in te voeren. Rechtvaardigen minder valse alarmen de investering? Ingenieurs kunnen toetsen of dezelfde signalen nog op een storing wijzen. De teams kunnen dan beoordelen welke bevindingen ook in de tweede fabriek gelden en welke beslissingen lokaal moeten worden herzien.",
+  "Một doanh nghiệp đang cân nhắc mở rộng dự án AI thí điểm sang nhà máy thứ hai. Giảm báo động giả có đủ để đầu tư hay không? Kỹ sư có thể kiểm tra xem các tín hiệu cũ có còn báo hiệu sự cố. Từ đó, các nhóm xác định kết luận nào vẫn đúng ở nhà máy mới và quyết định nào cần được xem xét tại chỗ."
+ ],
+ "8 figures": [
+  "8 figures",
+  "8 figuren",
+  "8 hình"
+ ],
+ "11 figures": [
+  "11 figures",
+  "11 figuren",
+  "11 hình"
+ ],
+ "13 figures": [
+  "13 figures",
+  "13 figuren",
+  "13 hình"
  ]
 };
   const cards = {
@@ -1040,7 +1040,8 @@
         const data=activeData(section.id);
         img.alt=data ? data[1]+' '+data[2]+' '+data[3] : t(alt);
         section.setAttribute('aria-label',data ? data[1] : t(heading));
-        h.hidden=caption.hidden=locale==='en';
+        h.hidden=locale==='en';
+        caption.hidden=locale==='en'||!data;
         h.textContent=data ? data[1] : t(alt);
         caption.textContent=data ? data[2] : t(heading);
         if(paragraph){
@@ -1057,7 +1058,7 @@
     const data=activeData(byId('choice').value);
     if(idx<0) {
       for(const [,element] of overviewKeys)element.textContent=t(element.textContent);
-      byId('count').textContent=t('Six themes');
+      byId('count').textContent=t('Three research areas');
       document.title=t('Research overview · Kim Phuc Tran');
       more.hidden=true;
     } else {
@@ -1067,7 +1068,7 @@
         byId('message').textContent=data[2];
         byId('view').setAttribute('aria-label', data[2]+' '+data[3]);
         byId('description').textContent=data[3];
-        byId('count').textContent=t('Figure')+' '+(idx===6?31:idx===7?32:idx>7?idx-1:idx+1)+' / '+figures.length;
+        byId('count').textContent=t('Figure')+' '+figureNumber(idx)+' / '+figures.length;
         byId('source').textContent=t(byId('source').textContent);
         byId('lab').textContent=t('Open lab');
         document.title=data[0]+' · Kim Phuc Tran';
@@ -1087,9 +1088,9 @@
       const expanded=byId('more').open;
       for(const option of byId('choice').options) {
         const i=figures.findIndex(f=>f.id===option.value);
-        option.textContent=i<0?t('Research overview'):activeData(option.value)?.[0]??titles[i];
+        option.textContent=i<0?t('Research overview'):optionLabel(i,activeData(option.value)?.[0]??titles[i]);
       }
-      document.querySelectorAll('#choice optgroup').forEach((el,i)=>{el.label=t(Object.values(sections)[i]);});
+      document.querySelectorAll('#choice optgroup').forEach((el,i)=>{el.label=t(areas[i].title);});
       show(idx,false);
       byId('more').open=expanded;
       const frame=byId('erpFrame');
