@@ -231,70 +231,70 @@
   "Oorspronkelijke uitleg in het Engels",
   "Giải thích gốc bằng tiếng Anh"
  ],
+ "AI foundations for knowledge discovery and collective learning": [
+  "Fondements de l’IA pour la découverte de connaissances et l’apprentissage collectif",
+  "Grondslagen van AI voor kennisontdekking en collectief leren",
+  "Nền tảng AI cho khám phá tri thức và học hỏi tập thể"
+ ],
  "AI for business, innovation and strategy": [
   "IA pour les entreprises, l’innovation et la stratégie",
   "AI voor ondernemingen, innovatie en strategie",
   "AI cho kinh doanh, đổi mới sáng tạo và chiến lược"
- ],
- "Human-centred AI for knowledge discovery and collective learning": [
-  "IA centrée sur l’humain pour la découverte de connaissances et l’apprentissage collectif",
-  "Mensgerichte AI voor kennisontdekking en collectief leren",
-  "AI lấy con người làm trung tâm trong khám phá tri thức và học hỏi tập thể"
  ],
  "Industrial AI, decision intelligence and reliable systems": [
   "IA industrielle, aide à la décision et systèmes fiables",
   "Industriële AI, beslissingsondersteuning en betrouwbare systemen",
   "AI công nghiệp, hỗ trợ ra quyết định và hệ thống đáng tin cậy"
  ],
+ "AI foundations and collective learning": [
+  "Fondements de l’IA et apprentissage collectif",
+  "Grondslagen van AI en collectief leren",
+  "Nền tảng AI và học hỏi tập thể"
+ ],
  "Business, innovation and strategy": [
   "Entreprises, innovation et stratégie",
   "Ondernemerschap, innovatie en strategie",
   "Kinh doanh, đổi mới sáng tạo và chiến lược"
- ],
- "Knowledge discovery and collective learning": [
-  "Découverte de connaissances et apprentissage collectif",
-  "Kennisontdekking en collectief leren",
-  "Khám phá tri thức và học hỏi tập thể"
  ],
  "Industrial AI and reliable systems": [
   "IA industrielle et systèmes fiables",
   "Industriële AI en betrouwbare systemen",
   "AI công nghiệp và hệ thống đáng tin cậy"
  ],
- "When should a firm scale an AI pilot?": [
-  "Quand une entreprise devrait-elle déployer un projet pilote d’IA à grande échelle ?",
-  "Wanneer moet een bedrijf een AI-proefproject uitbreiden?",
-  "Khi nào doanh nghiệp nên mở rộng một dự án AI thí điểm?"
- ],
  "What evidence would change a team’s mind?": [
   "Quelles données feraient changer une équipe d’avis ?",
   "Welk bewijs zou een team van mening doen veranderen?",
   "Bằng chứng nào sẽ khiến một nhóm thay đổi nhận định?"
+ ],
+ "When should a firm scale an AI pilot?": [
+  "Quand une entreprise devrait-elle déployer un projet pilote d’IA à grande échelle ?",
+  "Wanneer moet een bedrijf een AI-proefproject uitbreiden?",
+  "Khi nào doanh nghiệp nên mở rộng một dự án AI thí điểm?"
  ],
  "When should an alarm stop production?": [
   "Quand une alerte justifie-t-elle un arrêt de la production ?",
   "Wanneer moet een alarm de productie stilleggen?",
   "Khi nào cần dừng sản xuất sau một cảnh báo?"
  ],
+ "Human-centred AI helps experts test rival explanations and share what they learn.": [
+  "L’IA centrée sur l’humain aide les spécialistes à tester des hypothèses concurrentes et à partager leurs découvertes.",
+  "Mensgerichte AI helpt vakexperts om concurrerende verklaringen te toetsen en hun inzichten te delen.",
+  "AI lấy con người làm trung tâm giúp chuyên gia kiểm chứng các giả thuyết cạnh tranh và chia sẻ điều họ học được."
+ ],
  "Compare the value of expanding now with the value of waiting for better evidence.": [
   "Comparer les bénéfices d’un déploiement immédiat à ceux d’une attente qui permettrait de mieux évaluer les résultats.",
   "Vergelijk de waarde van direct uitbreiden met die van wachten op overtuigender bewijs.",
   "So sánh lợi ích của việc mở rộng ngay với lợi ích của việc chờ thêm bằng chứng."
- ],
- "Use domain expertise to test rival explanations and share what the team learns.": [
-  "S’appuyer sur l’expertise métier pour tester des hypothèses concurrentes et partager les enseignements de l’équipe.",
-  "Gebruik vakkennis om concurrerende verklaringen te toetsen en deel wat het team leert.",
-  "Dùng tri thức chuyên môn để kiểm chứng các giả thuyết cạnh tranh và chia sẻ điều cả nhóm học được."
  ],
  "Trace the alert to its source and weigh the cost of a missed fault against a shutdown.": [
   "Remonter à l’origine de l’alerte et comparer le coût d’une défaillance non détectée à celui d’un arrêt.",
   "Ga na wat het alarm veroorzaakte en weeg de kosten van een gemist defect af tegen die van een productiestop.",
   "Truy tìm nguồn gốc cảnh báo và so sánh chi phí bỏ sót sự cố với chi phí dừng sản xuất."
  ],
- "Explore three research areas in 32 figures on AI for business, human-centred learning and reliable industrial systems.": [
-  "Découvrez trois axes de recherche en 32 figures sur l’IA en entreprise, l’apprentissage centré sur l’humain et les systèmes industriels fiables.",
-  "Ontdek drie onderzoekslijnen in 32 figuren over AI voor bedrijven, mensgericht leren en betrouwbare industriële systemen.",
-  "Khám phá ba trục nghiên cứu qua 32 hình về AI trong kinh doanh, học tập lấy con người làm trung tâm và hệ thống công nghiệp đáng tin cậy."
+ "Explore three research areas in 32 figures on AI foundations, business strategy and reliable industrial systems.": [
+  "Découvrez trois axes de recherche en 32 figures sur les fondements de l’IA, la stratégie d’entreprise et les systèmes industriels fiables.",
+  "Ontdek drie onderzoekslijnen in 32 figuren over de grondslagen van AI, bedrijfsstrategie en betrouwbare industriële systemen.",
+  "Khám phá ba trục nghiên cứu qua 32 hình về nền tảng AI, chiến lược kinh doanh và hệ thống công nghiệp đáng tin cậy."
  ],
  "Three research areas": [
   "Trois axes de recherche",
@@ -316,15 +316,15 @@
   "Een bedrijf overweegt een AI-proefproject in een tweede fabriek in te voeren. Rechtvaardigen minder valse alarmen de investering? Ingenieurs kunnen toetsen of dezelfde signalen nog op een storing wijzen. De teams kunnen dan beoordelen welke bevindingen ook in de tweede fabriek gelden en welke beslissingen lokaal moeten worden herzien.",
   "Một doanh nghiệp đang cân nhắc mở rộng dự án AI thí điểm sang nhà máy thứ hai. Giảm báo động giả có đủ để đầu tư hay không? Kỹ sư có thể kiểm tra xem các tín hiệu cũ có còn báo hiệu sự cố. Từ đó, các nhóm xác định kết luận nào vẫn đúng ở nhà máy mới và quyết định nào cần được xem xét tại chỗ."
  ],
- "8 figures": [
-  "8 figures",
-  "8 figuren",
-  "8 hình"
- ],
  "11 figures": [
   "11 figures",
   "11 figuren",
   "11 hình"
+ ],
+ "8 figures": [
+  "8 figures",
+  "8 figuren",
+  "8 hình"
  ],
  "13 figures": [
   "13 figures",
